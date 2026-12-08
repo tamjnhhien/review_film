@@ -25,7 +25,8 @@ const act = z.object({
 });
 
 const films = defineCollection({
-  loader: glob({ pattern: 'p*.json', base: './data' }),
+  // mọi file .json trực tiếp trong data/ trừ danh mục films.json
+  loader: glob({ pattern: ['*.json', '!films.json'], base: './data' }),
   schema: z.object({
     id: z.string(),
     title: z.string(),

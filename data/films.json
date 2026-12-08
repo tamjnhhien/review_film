@@ -1,4 +1,14 @@
 {
+ "series": [
+  {
+   "id": "harry-potter",
+   "name": "Harry Potter"
+  },
+  {
+   "id": "dune",
+   "name": "Dune"
+  }
+ ],
  "films": [
   {
    "id": "p1",
@@ -23,6 +33,16 @@
    "year": 2004,
    "part": 3,
    "series": "harry-potter"
+  },
+  {
+   "id": "dune-2021",
+   "title": "Dune: Hành Tinh Cát",
+   "short": "Dune: Hành Tinh Cát",
+   "nav": "Dune (2021)",
+   "year": 2021,
+   "part": 1,
+   "series": "dune",
+   "audioPrefix": "Dune, Hành Tinh Cát"
   }
  ]
 }

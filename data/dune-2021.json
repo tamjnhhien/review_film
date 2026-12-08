@@ -1,0 +1,1346 @@
+{
+ "id": "dune-2021",
+ "title": "Dune: Hành Tinh Cát",
+ "meta": "Dune: Part One · 2021 · đạo diễn Denis Villeneuve · kịch bản Jon Spaihts, Denis Villeneuve, Eric Roth · nhạc Hans Zimmer · dựa trên tiểu thuyết của Frank Herbert (1965)",
+ "lede": "Một gia tộc được Hoàng đế trao cho hành tinh giàu nhất vũ trụ, và biết rõ đó là một cái bẫy. Dune là phim về tài nguyên, đế chế và một lời tiên tri được trồng sẵn, kể bằng hình ảnh và âm thanh nhiều hơn bằng lời: chỉ một phần tư thời lượng phim có thoại trên màn hình.",
+ "figs": [
+  [
+   "~45 phút",
+   "thời gian đọc trang này"
+  ],
+  [
+   "1.300",
+   "câu thoại, cộng 410 mô tả âm thanh"
+  ],
+  [
+   "36 phút",
+   "có thoại trên ~147 phút phim"
+  ],
+  [
+   "6.539",
+   "từ tiếng Anh được nói ra"
+  ]
+ ],
+ "chartSub": "Chỉ đếm câu có lời; mô tả âm thanh và nhãn người nói trong ngoặc vuông được tách riêng.",
+ "chartNote": "Đỉnh 172 câu ở phút 50–60: buổi họp chiến lược, Duncan trở về cùng Stilgar, Kynes giảng về bộ đồ chưng cất. Đáy là phút 80–90 (38 câu): đêm Arrakeen sụp đổ gần như chỉ có tiếng nổ và nhạc. Sau phút 140 là đoạn kết và danh đề.",
+ "summary": [
+  "Hoàng đế Shaddam IV tước quyền cai quản hành tinh sa mạc Arrakis của nhà Harkonnen và trao cho nhà Atreides. Arrakis là nơi duy nhất có hương dược, chất kéo dài sự sống và là thứ giúp tàu vũ trụ tìm đường giữa các vì sao: ai giữ hương dược là giữ huyết mạch của Đế chế. Công tước Leto Atreides biết đây là cái bẫy: Hoàng đế ghen tị với uy tín ngày càng lớn của ông. Ông vẫn nhận, với hy vọng liên minh được với người Fremen bản địa, thứ ông gọi là “sức mạnh sa mạc”.",
+  "Con trai ông, cậu thiếu niên Paul, được mẹ là phu nhân Jessica bí mật huấn luyện theo cách của dòng nữ tu Bene Gesserit, những người đã giật dây chính trị và lai tạo dòng máu suốt hàng nghìn năm để tạo ra một siêu nhân gọi là Kwisatz Haderach. Paul mơ thấy sa mạc và một cô gái Fremen. Đến Arrakis, cậu nghe dân chúng gọi mình là Lisan al-Gaib, đấng cứu thế mà Bene Gesserit đã gieo vào tín ngưỡng của họ từ nhiều thế kỷ trước.",
+  "Nhà Atreides bị phá hoại từ trong ra ngoài: máy móc cũ nát, gián điệp trong tường, và một kẻ phản bội ngay bên cạnh. Khi Harkonnen quay lại, đi cùng là quân Sardaukar của chính Hoàng đế. Paul và Jessica phải trốn vào sa mạc, nơi hương dược đánh thức trong Paul những thị kiến về một cuộc thánh chiến nhân danh cậu, và nơi người Fremen phải quyết định có nhận hai kẻ ngoài hành tinh này hay lấy nước trong cơ thể họ.",
+  "Phim kể nửa đầu tiểu thuyết Dune của Frank Herbert và dừng lại giữa chừng. Phần hai ra mắt năm 2024."
+ ],
+ "tldr": [
+  [
+   "Thể loại",
+   "Khoa học viễn tưởng sử thi, chính trị, chiến tranh, phim trưởng thành"
+  ],
+  [
+   "Hợp với ai",
+   "Từ khoảng 13 tuổi; bạo lực bằng dao và chiến tranh, ít máu nhưng nặng nề"
+  ],
+  [
+   "Cảm xúc chính",
+   "Choáng ngợp, bất an, tang thương, rồi một lời hứa còn bỏ ngỏ"
+  ],
+  [
+   "Điểm của trang này",
+   "8,5/10 · đẹp và hùng vĩ bậc nhất, nhưng chỉ là nửa câu chuyện"
+  ],
+  [
+   "Nên xem tiếp",
+   "Dune: Phần Hai (2024), cùng đạo diễn và dàn diễn viên"
+  ]
+ ],
+ "castIntro": "Số bên phải là số lần tên nhân vật được nhắc trong thoại (không phân biệt hoa thường; phụ đề này viết thường hầu hết tên riêng). Paul được gọi tên 34 lần; Jessica chỉ 3 lần dù có 18 nhãn người nói, vì ai cũng gọi bà là “my lady”. Leto được gọi tên 3 lần nhưng “Duke” 11 lần. Chani, người kể chuyện mở đầu, chỉ được gọi tên 2 lần. Tên diễn viên lấy từ thông tin phim, không có trong phụ đề.",
+ "plotIntro": "Mốc thời gian lấy từ phụ đề SDH (giờ:phút). Phim được chia 12 hồi theo địa điểm và bước ngoặt. Nhãn <span class=\"vis\">ngoài phụ đề</span> đánh dấu chi tiết lấy từ hình ảnh hoặc hiểu biết về phim và tiểu thuyết chứ không có trong lời thoại; với Dune, rất nhiều thứ quan trọng chỉ có trên hình. Bấm vào nhãn để xem chi tiết đó là gì.",
+ "acts": [
+  {
+   "label": "Hồi 1",
+   "from": "00:00",
+   "to": "00:07",
+   "fromMin": 0,
+   "toMin": 7,
+   "color": "#c9873a",
+   "name": "Lời Chani, giọng nói",
+   "title": "Một hành tinh bị cướp và một cậu bé tập ra lệnh cho cốc nước",
+   "paras": [
+    {
+     "ts": "00:00",
+     "html": "Phim mở bằng một câu chữ lạ, nói bằng thứ tiếng của quân Sardaukar, rồi giọng một cô gái kể bằng tiếng Anh. Cô gọi Arrakis là “hành tinh của tôi”, đẹp nhất lúc mặt trời xuống thấp, khi có thể thấy hương dược (spice) bay lơ lửng trong không khí. Đêm xuống, những cỗ máy thu hoạch hạ cánh; người ngoài hành tinh chạy đua với thời gian để tránh cái nóng ban ngày."
+    },
+    {
+     "ts": "00:01",
+     "html": "Những kẻ ngoài hành tinh đó là nhà Harkonnen. Họ đến từ trước khi cô ra đời, nắm độc quyền khai thác hương dược và trở nên giàu “một cách bẩn thỉu”, giàu hơn cả Hoàng đế. Chiến binh của cô đánh không nổi. Rồi một ngày, chỉ bằng một sắc lệnh của Hoàng đế, nhà Harkonnen ra đi. Cô kết thúc bằng hai câu hỏi: vì sao Hoàng đế chọn con đường này, và ai sẽ là kẻ áp bức tiếp theo.",
+     "vis": "Người kể là Chani, nhưng phim không gọi tên cô ở đây; khuôn mặt cô chỉ hiện trên hình, và tên Chani chỉ được nói ra hai lần trong cả phim."
+    },
+    {
+     "ts": "00:03",
+     "html": "Ở hành tinh Caladan xanh mướt, Paul Atreides thức dậy sau một giấc mơ về sa mạc. Mẹ cậu, phu nhân Jessica, nhắc cha muốn cậu mặc lễ phục trước khi sứ giả của Hoàng đế đến. Paul hỏi sao phải làm lễ khi mọi chuyện đã quyết rồi. Jessica đáp một chữ: “Nghi lễ.”"
+    },
+    {
+     "ts": "00:04",
+     "html": "Rồi bà bắt Paul luyện Giọng nói (the Voice), kỹ năng của dòng nữ tu Bene Gesserit, dùng âm điệu để buộc người khác vâng lời. Bài tập: ra lệnh cho bà đưa cốc nước. “Cái cốc không nghe con được. Ra lệnh cho mẹ.” Lần thử thứ hai, giọng Paul méo đi và trầm xuống. Jessica chỉ khen: “Gần được.” Kỹ năng Bene Gesserit cần nhiều năm. Rồi bà hỏi: “Lại mơ nữa à?”"
+    },
+    {
+     "ts": "00:05",
+     "html": "Paul xem một cuốn phim tư liệu về Arrakis. Ngoài các thành phố là nhiệt độ cực đoan và bão cát đủ sức cắt kim loại. Chỉ bộ tộc bản địa Fremen thích nghi được; họ sống ở vùng sa mạc sâu cùng những con sâu cát khổng lồ mà họ gọi là Shai-Hulud. Tiếp xúc lâu với hương dược khiến mắt họ xanh thẫm, gọi là “mắt Ibad”. Phim tư liệu kết luận Fremen “nguy hiểm và không đáng tin”. Với Fremen, hương dược là thứ thiêng giúp kéo dài sự sống; với Đế chế, nó là thứ giúp hoa tiêu của Hội Không gian tìm đường giữa các vì sao. Không có hương dược thì không có du hành liên sao: đây là chất quý nhất vũ trụ."
+    }
+   ],
+   "why": "Bảy phút đầu đặt sẵn ba thứ cả phim xoay quanh: hương dược là dầu mỏ của vũ trụ, Fremen bị người ngoài coi thường, và Paul được mẹ huấn luyện một thứ năng lực không ai cho phép. Lời kể của Chani còn cài một câu hỏi mà cả phim trả lời: kẻ áp bức tiếp theo là ai, và liệu có phải chính nhà Atreides.",
+   "audio": "audio/dune-2021-hoi-1.mp3"
+  },
+  {
+   "label": "Hồi 2",
+   "from": "00:07",
+   "to": "00:19",
+   "fromMin": 7,
+   "toMin": 19,
+   "color": "#4f7a9e",
+   "name": "Caladan",
+   "title": "Nhận thái ấp, những giấc mơ và “sức mạnh sa mạc”",
+   "paras": [
+    {
+     "ts": "00:07",
+     "html": "Trên bãi đáp, Gurney Halleck được dặn phải cười. “Tôi đang cười đây.” Ông tính nhẩm: ba hoa tiêu của Hội, tổng cộng 1,46 triệu solaris một chuyến khứ hồi, chỉ để làm một thủ tục. Sứ giả của Hoàng đế Shaddam IV nhà Corrino tuyên đọc trước các thành viên triều đình, đại diện Hội Không gian và một nữ tu Bene Gesserit: nhà Atreides lập tức tiếp quản Arrakis và làm người quản lý ở đó."
+    },
+    {
+     "ts": "00:09",
+     "html": "Công tước Leto đáp bằng câu cửa miệng của dòng họ: không có lời gọi nào nhà Atreides không trả lời, không có niềm tin nào nhà Atreides phản bội. Hoàng đế nhờ họ mang hòa bình đến Arrakis; nhà Atreides chấp nhận. Binh lính hô vang “Atreides!”. Sau lễ, Jessica hỏi khẽ: “Vậy là xong rồi?” Leto: “Xong rồi.”"
+    },
+    {
+     "ts": "00:10",
+     "html": "Duncan Idaho, kiếm sư của nhà Atreides, sắp dẫn đội tiền trạm đi Arrakis. Paul xin đi cùng; Duncan từ chối: “Cậu muốn tôi ra tòa án binh à?” Paul tâm sự mình mơ thấy Arrakis và người Fremen, thấy Duncan đứng cùng Fremen, rồi thấy Duncan nằm chết giữa trận, và cảm giác nếu mình có mặt thì Duncan đã sống. Duncan gạt đi: giấc mơ làm nên chuyện hay, nhưng mọi thứ quan trọng xảy ra lúc ta tỉnh."
+    },
+    {
+     "ts": "00:13",
+     "html": "Paul xin cha cho đi trước, viện cớ mình đã học tiếng Fremen. Leto từ chối: Paul là tương lai của nhà Atreides. Ông giải thích mối nguy thật không phải sa mạc mà là chính trị. Các Đại gia tộc trông vào nhà Atreides, và điều đó đe dọa Hoàng đế. Lấy Arrakis từ tay Harkonnen trao cho Atreides là dựng sân khấu cho một cuộc chiến làm suy yếu cả hai nhà. Nhưng nếu đứng vững và khai thác được “sức mạnh thật” của Arrakis, họ sẽ mạnh hơn bao giờ hết. Paul hỏi: khai thác hương dược, giữ Fremen ở yên chỗ của họ? Thế thì có khác gì Harkonnen. Leto đáp: không, là liên minh với Fremen. Ở Caladan họ cai trị bằng sức mạnh trên không và trên biển; ở Arrakis phải vun đắp “sức mạnh sa mạc”."
+    },
+    {
+     "ts": "00:15",
+     "html": "Paul hỏi: nếu con không phải là tương lai đó thì sao? Leto kể chính ông từng nói với cha mình như vậy; ông từng muốn làm phi công. Ông nội Paul dạy: người vĩ đại không tìm cách lãnh đạo, mà được gọi và trả lời. Nếu câu trả lời của Paul là không, Paul vẫn là thứ duy nhất ông cần: con trai ông. Ông tự tìm ra con đường của mình; có lẽ Paul cũng sẽ tìm ra.",
+     "vis": "Cuộc trò chuyện diễn ra bên mộ tổ tiên nhà Atreides nhìn ra biển; khung cảnh chỉ thấy trên hình."
+    },
+    {
+     "ts": "00:16",
+     "html": "Gurney, kiếm sư tạm thời, tập kiếm với Paul trong khiên năng lượng. Luật của khiên: đòn nhanh bị chặn, chỉ lưỡi dao chậm mới xuyên qua. Paul uể oải vì “không có hứng”; Gurney quát: có cần thì đánh, bất kể hứng. Paul dồn Gurney vào thế thua, nhưng Gurney chỉ xuống: dao của ông cũng đang kề bụng Paul. Rồi ông nói nghiêm: suốt 80 năm Arrakis thuộc về Harkonnen, hãy tưởng tượng khối của cải đó. “Ta đã gặp Harkonnen. Chúng không phải người.”"
+    }
+   ],
+   "why": "Hồi này dựng Leto như một người cai trị tử tế và tỉnh táo: ông biết đây là cái bẫy mà vẫn bước vào. Ba lời dự báo được rải sẵn: giấc mơ về cái chết của Duncan, khái niệm “sức mạnh sa mạc”, và bài học lưỡi dao chậm xuyên khiên.",
+   "audio": "audio/dune-2021-hoi-2.mp3"
+  },
+  {
+   "label": "Hồi 3",
+   "from": "00:19",
+   "to": "00:32",
+   "fromMin": 19,
+   "toMin": 32,
+   "color": "#7a3b4e",
+   "name": "Giedi Prime, gom jabbar",
+   "title": "Món quà không phải quà, và chiếc hộp đau đớn",
+   "paras": [
+    {
+     "ts": "00:19",
+     "html": "Trên hành tinh Giedi Prime đen kịt, Rabban báo với chú là Nam tước Vladimir Harkonnen: những con tàu cuối cùng đã rời Arrakis. Rabban gào lên: sao Hoàng đế có thể lấy mọi thứ họ dựng nên trao cho Công tước kia? Nam tước đáp bằng một câu đố: “Khi nào một món quà không phải là quà?” Tiếng nói nhà Atreides đang lên, và Hoàng đế là một kẻ ghen tị nguy hiểm.",
+     "vis": "Nam tước ngâm mình trong bồn dầu đen và chỉ hiện ra từng phần; cả cảnh gần như không có ánh sáng."
+    },
+    {
+     "ts": "00:21",
+     "html": "Nửa đêm, Jessica đánh thức Paul. Mẹ Bề trên Gaius Helen Mohiam, thầy cũ của Jessica và nay là người Phán Chân Lý của chính Hoàng đế, muốn gặp cậu và muốn biết về những giấc mơ. Bác sĩ Yueh kiểm tra mạch cho Paul, thì thầm với Jessica bằng tiếng Quan Thoại rồi báo tim cậu vẫn khỏe. Mohiam đuổi Jessica ra và dùng Giọng nói bắt Paul quỳ xuống. Paul phản đối: bà dám dùng Giọng nói với ta?"
+    },
+    {
+     "ts": "00:25",
+     "html": "Bà bắt Paul đặt tay phải vào một chiếc hộp và kề kim độc gom jabbar vào cổ cậu. Rút tay ra là chết. Trong hộp là gì? “Đau đớn.” Con vật mắc bẫy sẽ gặm đứt chân mình để thoát; còn cậu sẽ làm gì? Bàn tay bắt đầu cháy. Paul run rẩy đọc kinh chống sợ hãi: ta không được sợ, sợ hãi là kẻ giết trí óc, là cái chết nhỏ mang lại sự hủy diệt; ta sẽ đối mặt với nó, để nó đi qua người ta, và khi nó đi rồi, chỉ còn lại ta. “Đủ rồi.” Bàn tay lành lặn.",
+     "vis": "Bàn tay Paul trong ảo giác như cháy rụi da thịt; khi rút ra nó vẫn nguyên vẹn. Chi tiết này chỉ thấy trên hình."
+    },
+    {
+     "ts": "00:27",
+     "html": "Mohiam giải thích: như sàng cát qua lưới, họ sàng lọc con người. Không kiểm soát được bản năng như con thú thì không được sống. Paul thừa hưởng quá nhiều quyền lực, không phải vì là con Công tước mà vì là con của Jessica. Bà hỏi về giấc mơ. Paul mơ thấy một cô gái trên Arrakis, nhiều lần. Những gì cậu mơ có thành sự thật không? “Không hẳn.”"
+    },
+    {
+     "ts": "00:29",
+     "html": "Sau cửa, Mohiam trách Jessica: dòng tu đã bảo cô chỉ sinh con gái, nhưng cô kiêu ngạo nghĩ mình có thể sinh ra Kwisatz Haderach. “Con đã sai sao?” Mohiam: nếu cậu ta là người đó thì còn đường dài, thị kiến mới chớm thức tỉnh và giờ cậu ta đi vào lửa. Nhưng kế hoạch của dòng tu tính bằng thế kỷ; họ có ứng viên khác. Trên Arrakis, họ đã làm hết sức: một con đường đã được dọn sẵn."
+    },
+    {
+     "ts": "00:30",
+     "html": "Jessica giải thích cho Paul: Bene Gesserit là đối tác của các Đại gia tộc nhưng cũng giật dây chính trị Đế chế từ trong bóng tối. Hàng nghìn năm họ lai tạo các dòng máu để tạo ra một trí óc đủ mạnh bắc cầu qua không gian và thời gian, quá khứ và tương lai. Họ nghĩ đã rất gần. “Một số người tin rằng người đó ở đây.”"
+    }
+   ],
+   "why": "Bài thử gom jabbar định nghĩa con người theo cách của Dune: không phải là sinh vật thông minh, mà là sinh vật chịu được đau để không hành động theo bản năng. Cùng lúc, phim cho biết Paul không chỉ là con một Công tước mà là sản phẩm của một chương trình lai giống, và “con đường đã dọn sẵn” trên Arrakis sẽ hiện ra ngay ở hồi sau.",
+   "audio": "audio/dune-2021-hoi-3.mp3"
+  },
+  {
+   "label": "Hồi 4",
+   "from": "00:32",
+   "to": "00:49",
+   "fromMin": 32,
+   "toMin": 49,
+   "color": "#b8863b",
+   "name": "Arrakeen",
+   "title": "Lisan al-Gaib, con dao răng sâu và cỗ máy săn người",
+   "paras": [
+    {
+     "ts": "00:34",
+     "html": "Đoàn nhà Atreides hạ cánh xuống Arrakeen, giữa tiếng kèn túi và nhạc diễu hành. Thufir Hawat, người phụ trách an ninh, báo đội tiền trạm đã giữ được thành phố. Một phụ nữ trong đám đông hét lên “Lisan al-Gaib!”, rồi cả đám đông hô theo, chỉ vào Paul và Jessica. Thufir dội nước lạnh: đừng bị lừa bởi màn chào đón, họ vẫn theo luật của chủ cũ, có mặt là bắt buộc. “Đó là tình yêu kiểu Harkonnen.”"
+    },
+    {
+     "ts": "00:37",
+     "html": "Trên chuyên cơ, Jessica dịch: Lisan al-Gaib nghĩa là “giọng nói từ thế giới bên ngoài”, tên gọi Đấng Cứu thế của họ. Điều đó có nghĩa Bene Gesserit đã đến đây trước, gieo mê tín, dọn đường. Những người này đã chờ hàng thế kỷ; họ nhìn Paul và thấy các dấu hiệu. Paul nói câu mà cả phim xoay quanh: “Họ thấy những gì họ đã được dạy để thấy.”"
+    },
+    {
+     "ts": "00:39",
+     "html": "Bức tường khiên che thành phố khỏi bão và sâu cát. Khối đá lớn nhất được dân địa phương gọi là Bàn Tay Chúa, và nó đang phá sóng liên lạc của họ. Leto chỉ cho Gurney hai điểm yếu nhất: sân bay và nhà máy tinh chế hương dược. Không tinh chế và chở hương dược ra khỏi hành tinh được thì họ chết ở đây. Mặt trời lên cao, phải đóng cửa. Gurney nhắc câu người ta nói về chốn này: muốn tắm thì kỳ mông bằng cát."
+    },
+    {
+     "ts": "00:41",
+     "html": "Jessica chọn quản gia. Bà giữ lại Shadout Mapes, nhận ra tên bà là một từ Chakobsa cổ nghĩa là “người múc giếng”, và vạch ra bà giấu vũ khí trong áo. Mapes nói vũ khí là một món quà, nếu Jessica thật sự là người đó. Đó là một con dao răng sâu (crysknife), làm từ răng của “kẻ tạo tác” ở sa mạc sâu. Mapes run rẩy: sống với lời tiên tri quá lâu thì khoảnh khắc nó thành sự thật là một cú sốc. “Lisan al-Gaib. Người mẹ và người con.”",
+     "vis": "Jessica và Paul trao đổi bằng ngôn ngữ ký hiệu tay của Bene Gesserit; phụ đề SDH chỉ ghi [In sign language], không dịch nội dung."
+    },
+    {
+     "ts": "00:43",
+     "html": "Ngoài sân, giữa tiếng Fremen hành hương hô “Lisan al-Gaib”, Paul gặp người làm vườn chăm hàng chà là. Mỗi cây uống lượng nước bằng năm người mỗi ngày: hai mươi cây là một trăm mạng người. Có nên chặt đi để tiết kiệm nước? Không, chúng là cây thiêng. “Một giấc mơ cũ.” Phim tư liệu tiếp tục: sâu cát dài tới 400 mét, bị thu hút bởi nhịp động đều; Fremen đi trên cát bằng bước đi lệch nhịp như điệu nhảy để bắt chước âm thanh tự nhiên của sa mạc."
+    },
+    {
+     "ts": "00:46",
+     "html": "Một cỗ máy săn người (hunter-seeker), mũi kim bay nhắm vào chuyển động, len vào phòng Paul. Cậu đứng im, rồi chộp lấy nó bằng tay trần. Thufir điều tra: một gián điệp Harkonnen đã được trát xi măng trong một hốc tường suốt sáu tuần, điều khiển cỗ máy qua đường ống nước. Thufir xin từ chức vì danh dự. Leto quát: chúng định giết con trai tôi, tôi không cần danh dự của ông. Muốn được tha thứ thì đi bắt gián điệp.",
+     "vis": "Mapes bước vào đúng lúc đó, cỗ máy lao về phía bà khi bà cử động, và Paul chộp lấy nó. Cả cảnh gần như không có thoại, chỉ có nhạc và tiếng thở."
+    },
+    {
+     "ts": "00:47",
+     "html": "Trên Giedi Prime, Mohiam đến gặp Nam tước. Bà đuổi người hầu ra ngoài bằng Giọng nói rồi bật màn chắn âm thanh. Nam tước khoe: trên Arrakis không có vệ tinh, nhà Atreides sẽ chết trong bóng tối. Mohiam nói Công tước không có ý nghĩa gì với dòng tu, nhưng vợ ông ta được bảo hộ, và con trai cũng vậy: hãy cho họ được lưu đày có phẩm giá. Nam tước hứa danh dự sẽ không làm hại họ. Khi bà đi, ông giải thích với Piter: ta hứa không làm hại, và ta sẽ không làm. Nhưng Arrakis là Arrakis, và sa mạc nuốt kẻ yếu. “Sa mạc của ta. Arrakis của ta. Dune của ta.”"
+    }
+   ],
+   "why": "Hồi dài nhất nửa đầu chồng ba lớp lên nhau: tôn giáo (lời tiên tri được trồng sẵn), sinh thái (nước quý đến mức cây là mạng người), và âm mưu (gián điệp đã nằm trong tường từ trước khi chủ mới đến). Lời hứa của Nam tước với Mohiam là một mẹo chơi chữ, và nó sẽ được giữ đúng từng chữ.",
+   "audio": "audio/dune-2021-hoi-4.mp3"
+  },
+  {
+   "label": "Hồi 5",
+   "from": "00:49",
+   "to": "00:57",
+   "fromMin": 49,
+   "toMin": 57,
+   "color": "#8a6d4b",
+   "name": "Hội đồng, Stilgar",
+   "title": "Sổ sách Harkonnen, sietch dưới lòng đất và một bãi nước bọt",
+   "paras": [
+    {
+     "ts": "00:49",
+     "html": "Buổi họp chiến lược đầu tiên của Paul bắt đầu bằng trò đùa của Gurney về người hùng bắt máy săn người bằng tay không. Thufir có được sổ sách của Harkonnen: họ rút từ đây 10 tỷ solaris mỗi năm. Gurney trích kinh thánh về kho báu giấu trong cát. Nhưng với máy móc Harkonnen để lại, nhà Atreides sẽ không có lãi như thế trong một thời gian dài. Mỗi 25 ngày chuẩn họ phải lấp đầy mọi thùng trong kho; Harkonnen phá hoại làm chậm mọi thứ."
+    },
+    {
+     "ts": "00:50",
+     "html": "Paul hỏi ai làm trọng tài cho cuộc chuyển giao. Thufir: tiến sĩ Liet Kynes, nhà sinh thái học của Đế chế, đã ở đây 20 năm, nghe nói lập dị. Leto muốn tận mắt xem bãi thu hoạch, mang theo Kynes: vừa đến hẹn gặp mặt, vừa có “một chút bảo hộ của Đế chế”. Gurney cười: một con tin, hay lắm."
+    },
+    {
+     "ts": "00:51",
+     "html": "Duncan trở về cùng các chiến binh Fremen, chào Paul như người nhà. Bốn tuần sống với Fremen, ông kể về sietch, những cộng đồng ẩn trong hang dưới lòng đất. Một sietch chừng 10.000 người, có hàng trăm sietch: hàng triệu Fremen, trong khi Harkonnen ước tính cả hành tinh chỉ có 50.000. Fremen đã nhìn ông tìm họ nhiều ngày mà ông không thấy họ; cuối cùng họ cử một chiến binh ra giết ông, và ông chưa bao giờ suýt chết như thế. Không có chiến binh nào giỏi hơn trong Đế chế. Leto: “Sức mạnh sa mạc.”"
+    },
+    {
+     "ts": "00:53",
+     "html": "Thủ lĩnh sietch là Stilgar bước vào, không chịu giao con dao răng sâu. Ông nói tôn trọng phẩm giá của người tôn trọng phẩm giá mình, rồi nhổ một bãi nước bọt lên bàn họp. Gurney rút kiếm; Duncan ngăn lại. Leto hiểu ra và cảm ơn Stilgar vì “món quà là nước trong cơ thể ông”. Stilgar nói thẳng: các người là người ngoài hành tinh, đến vì hương dược, lấy đi mà không trả gì. Leto thừa nhận: đúng vậy.",
+     "vis": "Bãi nước bọt chỉ thấy trên hình; phụ đề SDH chỉ ghi tiếng hít sâu và lời Duncan “Giữ yên.”"
+    },
+    {
+     "ts": "00:54",
+     "html": "Stilgar chỉ đòi một điều: đừng tìm sietch của Fremen, đừng xâm phạm đất của họ; khai thác xong thì quay về bên kia bức tường khiên và để sa mạc cho Fremen. Leto không thể hứa không vào sa mạc nếu bổn phận buộc ông, nhưng sietch của họ sẽ mãi là của họ và họ sẽ không bị săn đuổi khi ông còn cai trị. “Rất đáng kính.” Stilgar từ chối ở lại: danh dự buộc ông phải ở nơi khác. Ra khỏi phòng, ông nói thẳng: “Tôi không thích ông ta.” Leto nói với Jessica: kế hoạch đã ra trái, nhưng sẽ cần thời gian."
+    },
+    {
+     "ts": "00:55",
+     "html": "Duncan tặng Paul một chiếc la bàn đặc biệt: các mặt trăng của Arrakis có từ trường riêng nên kim la bàn thường không chỉ hướng bắc, phải có bộ máy đồng hồ khéo léo để bù trừ. Fremen làm ra nó, cùng bộ đồ chưng cất và đủ thứ tinh xảo. Gurney trêu Duncan đã thành dân bản địa. Duncan thừa nhận ông ngưỡng mộ họ: dữ dội nhưng trung thành, là một phần của sa mạc và sa mạc là một phần của họ. “Ngoài kia đẹp lắm.”"
+    }
+   ],
+   "why": "Hồi này cho thấy liên minh mà Leto cần có thật và lớn hơn mọi ước tính: Harkonnen sai số Fremen tới vài chục lần. Màn nhổ nước bọt là bài học văn hóa đầu tiên: trên hành tinh này, cho đi nước của mình là cử chỉ tôn trọng cao nhất. Ai hiểu điều đó thì sống được ở đây.",
+   "audio": "audio/dune-2021-hoi-5.mp3"
+  },
+  {
+   "label": "Hồi 6",
+   "from": "00:57",
+   "to": "01:10",
+   "fromMin": 57,
+   "toMin": 70,
+   "color": "#d0a05a",
+   "name": "Kynes, bãi gia vị",
+   "title": "Bộ đồ chưng cất, sâu cát đầu tiên và “Mặc kệ hương dược!”",
+   "paras": [
+    {
+     "ts": "00:56",
+     "html": "Loa phát thanh báo bình minh: hôm nay nhiệt độ lên tới 140 độ, mười phút nữa đạt 120. Tiến sĩ Liet Kynes, thẩm phán chuyển giao, chào Công tước. Bà kiểm tra bộ đồ chưng cất (stillsuit) cho từng người: một hệ lọc hiệu suất cao làm mát cơ thể và tái chế nước mồ hôi, chạy bằng chính cử động của người mặc. Trong mặt nạ có ống để uống lại nước đã lọc. Mặc đúng cách, bộ đồ chỉ mất một đê khâu nước mỗi ngày. Không có nó, sáng sớm thế này cũng không sống quá hai giờ."
+    },
+    {
+     "ts": "00:58",
+     "html": "Kynes nhìn Paul và ngạc nhiên: ủng sa mạc đã được buộc theo kiểu lỏng ở cổ chân. Ai dạy cậu? “Có vẻ đó là cách đúng.” Kynes thử Paul một câu bằng tiếng Chakobsa, rồi Paul hỏi lại: bà có phải Fremen? “Tôi được chấp nhận ở cả sietch lẫn làng.”",
+     "vis": "Phim gợi ý Paul đã biết cách mặc nhờ những giấc mơ; Kynes nhìn cậu với ánh mắt dò xét chỉ thấy trên hình."
+    },
+    {
+     "ts": "00:59",
+     "html": "Trên chuyên cơ cánh vỗ (ornithopter), Kynes chỉ cho họ một cỗ máy thu hoạch đang ăn vào một bãi hương dược giàu. Máy bay trinh sát canh dấu hiệu sâu: một làn sóng cát hướng về cỗ máy. Sâu cát luôn tới, vì chúng bị hút bởi nhịp động. Paul hỏi sao không bọc khiên cho cỗ máy. Kynes: ở sa mạc khiên là án tử, nó thu hút sâu và làm chúng điên cuồng giết chóc. Paul là người đầu tiên nhìn thấy làn sóng cát. “Con mắt tốt đấy.”"
+    },
+    {
+     "ts": "01:01",
+     "html": "Kynes báo động cho cỗ máy “delta ajax niner”: dấu hiệu sâu cách 3,7 km, va chạm trong năm phút. Phi hành đoàn khá bình thản; quy trình là gọi một chuyên cơ cẩu (carryall) nhấc cỗ máy lên, họ sẽ khai thác đến phút cuối. Nhưng khi chuyên cơ cẩu gắn móc, một mối neo nổ tung, thủy lực chết. Không ai đến được. Kynes chửi thề. Cỗ máy có 21 người; hai chuyên cơ của Leto chở sáu người mỗi chiếc, vẫn thiếu ba chỗ."
+    },
+    {
+     "ts": "01:03",
+     "html": "Leto ra lệnh hạ cánh và vứt máy phát khiên, mỗi cái nặng 100 kg, để có chỗ: bảy người mỗi chiếc. Trưởng cỗ máy cãi: có quy trình, bước ra ngoài là chết, và họ đang chở đầy hương dược. Leto quát: “Mặc kệ hương dược! Tôi muốn mọi người rời cỗ máy ngay!” Paul đứng ở cửa sau dẫn người lên."
+    },
+    {
+     "ts": "01:05",
+     "html": "Giữa lúc chạy, Paul đứng sững trên cát. Hương dược bay vào không khí, và cậu nghe những giọng vọng: “Kwisatz Haderach. Kwisatz Haderach thức tỉnh.” Gurney gọi mãi không được. Paul thì thầm: “Ta nhận ra tiếng bước chân ông, ông già.” Gurney lôi cậu chạy. Sâu cát nuốt trọn cỗ máy. Kynes đọc lời Fremen: chúc phúc cho Đấng Tạo Tác và nước của Ngài, chúc phúc sự đến và đi của Ngài.",
+     "vis": "Miệng sâu cát mở ra như một bông hoa răng dưới cỗ máy; con sâu chỉ được SDH ghi bằng một tiếng gầm."
+    },
+    {
+     "ts": "01:08",
+     "html": "Leto mắng Paul: con có trách nhiệm, không được liều như vậy. Rồi ông quay sang Kynes: bà thấy rồi đấy, mọi thứ chúng để lại đều đổ nát, chúng tôi bị dựng sẵn để thất bại. Kynes chỉ đáp: chuyên cơ cẩu đó chỉ là cũ, sa mạc không tử tế với máy móc. Bà không ở đây để bênh ai. Arrakis đã thấy những người như ông đến rồi đi. “Hãy chăm sóc gia đình ông cho tốt. Sa mạc cũng không tử tế với con người.”"
+    }
+   ],
+   "why": "Đây là hồi duy nhất cho thấy Leto ở đỉnh cao: ông vứt khiên và hàng để cứu thợ, đúng như một người cai trị mà Fremen có thể tin. Cũng ở đây hương dược lần đầu đánh thức Paul ngay trên cát. Câu cuối của Kynes nghe như lời từ chối, nhưng thật ra là một lời cảnh báo.",
+   "audio": "audio/dune-2021-hoi-6.mp3"
+  },
+  {
+   "label": "Hồi 7",
+   "from": "01:10",
+   "to": "01:22",
+   "fromMin": 70,
+   "toMin": 82,
+   "color": "#9b3d2e",
+   "name": "Thị kiến, phản bội",
+   "title": "“Mẹ đang mang thai”, nghi lễ máu và tấm khiên tắt",
+   "paras": [
+    {
+     "ts": "01:09",
+     "html": "Bác sĩ Yueh nói hương dược là chất tác động thần kinh và Paul có vẻ nhạy cảm với nó. Khi ông đi, Paul nói với mẹ: đó không phải dị ứng. Con đã thấy một thị kiến, mắt mở trừng trừng. Mọi thứ rối rắm: con tưởng thấy cái chết của mình nhưng không phải. Con biết một con dao là quan trọng; ai đó sẽ trao cho con một lưỡi dao, nhưng không biết ai, khi nào, ở đâu. Có vài điều rõ như pha lê. “Con biết mẹ đang mang thai.” Jessica sững người: con không thể biết, chính mẹ còn chưa chắc, mới vài tuần thôi.",
+     "vis": "Thị kiến của Paul là chuỗi hình ảnh không lời: Chani, Jamis, đám đông Fremen; phụ đề chỉ ghi tiếng giọng vọng “Con có thể thấy.”"
+    },
+    {
+     "ts": "01:12",
+     "html": "Trên một hành tinh khác, một thầy tế hát giọng hầu trong một nghi lễ của quân Sardaukar, lực lượng cận vệ tinh nhuệ nhất của Hoàng đế. Piter, Mentat của Nam tước, nói quân đoàn Atreides là giỏi nhất Đế chế, được Gurney và Duncan huấn luyện. Viên chỉ huy Sardaukar đáp: ba tiểu đoàn, như đã thỏa thuận.",
+     "vis": "Hành tinh này là Salusa Secundus theo tiểu thuyết; phim không nêu tên. Nghi lễ có treo người và máu, chỉ thấy trên hình."
+    },
+    {
+     "ts": "01:14",
+     "html": "Jessica muốn nói điều gì đó về Paul; Leto ngắt lời: ông không muốn biết. Từ ngày Paul ra đời ông chưa bao giờ nghi ngờ bà, kể cả khi bà đi trong bóng tối. Giờ ông chỉ xin một điều: nếu có chuyện gì, bà sẽ bảo vệ con trai chứ? “Bằng mạng sống của em.” Ông nói: tôi không hỏi mẹ của nó. Tôi hỏi Bene Gesserit. Jessica hỏi sao ông lại nghĩ như vậy. “Ta tưởng chúng ta sẽ có nhiều thời gian hơn.” Nằm cạnh nhau, ông nói: “Lẽ ra ta nên cưới em.”"
+    },
+    {
+     "ts": "01:16",
+     "html": "Đêm đó có tiếng bước chân và tiếng súng. Lính gác ngã xuống. Tấm khiên năng lượng của dinh thự tắt. Leto gọi Hawat, gọi an ninh, không ai trả lời. Một mũi phi tiêu bắn vào ông, lách qua khiên cá nhân. Ông gục xuống.",
+     "vis": "Người tắt khiên và bắn phi tiêu là bác sĩ Yueh; khán giả thấy ông đi qua hành lang trước khi phụ đề nhắc tên ông ở 01:22."
+    },
+    {
+     "ts": "01:18",
+     "html": "Ở trại lính, một trung úy báo với Gurney: khiên đã sập. Còi báo động rú. “Lạy Chúa trên trời.” Gurney ra lệnh đưa mọi thứ có súng lên trời. Tên lửa Harkonnen rơi xuống thành phố, phá hủy cả đội chuyên cơ đang đậu. Quân Atreides xếp hàng hô vang tên dòng họ, rồi nhận ra trước mặt không chỉ là Harkonnen: “Sardaukar! Sardaukar!”",
+     "vis": "Cảnh tàu Harkonnen hạ xuống trong đêm và đội hình Sardaukar bay khỏi tàu chỉ thấy trên hình; đoạn 80–90 phút có ít thoại nhất phim (38 câu)."
+    }
+   ],
+   "why": "Từ đây phim bước vào nửa sau. Lời cảnh báo của Kynes, câu đố “món quà không phải quà” của Nam tước và sự bất lực của Thufir trước gián điệp cùng được trả lời trong một đêm: kẻ phản bội ở ngay trong nhà, và Hoàng đế đã đứng về một phía.",
+   "audio": "audio/dune-2021-hoi-7.mp3"
+  },
+  {
+   "label": "Hồi 8",
+   "from": "01:22",
+   "to": "01:36",
+   "fromMin": 82,
+   "toMin": 96,
+   "color": "#5a2a2a",
+   "name": "Đêm Arrakeen",
+   "title": "Chiếc răng độc, Giọng nói trong khoang tàu và cái chết của Công tước",
+   "paras": [
+    {
+     "ts": "01:22",
+     "html": "Leto tỉnh dậy, bị trói. Yueh xin lỗi: ông đã mặc cả với Nam tước. Ông không có lựa chọn, bọn Harkonnen bắt vợ ông, Wanna, và “tháo rời cô ấy như một con búp bê”. Ông sẽ chuộc tự do cho vợ, và Leto là cái giá. Vì Paul, ông sẽ làm những gì có thể. Còn Leto sẽ giết một người giúp ông."
+    },
+    {
+     "ts": "01:23",
+     "html": "Yueh thay chiếc răng giả của Leto bằng một chiếc răng chứa độc. Cắn mạnh, răng vỡ; thở ra, không khí sẽ đầy khí độc. Đó sẽ là hơi thở cuối của Leto. Nhưng nếu chọn đúng thời điểm, nó cũng là hơi thở cuối của Nam tước."
+    },
+    {
+     "ts": "01:24",
+     "html": "Jessica và Paul bị bắt, trói và nhét giẻ vào miệng, ném lên một chuyên cơ cánh vỗ. Ở nơi khác Duncan chém giết quân Harkonnen, hét “Xuống địa ngục đi, lũ chó!” rồi trốn thoát bằng một chiếc chuyên cơ. Trên khoang, hai lính Harkonnen bàn bạc: thả thằng bé cho sâu ăn, và “tiễn biệt bà ta thật lâu”. Paul gằn: đừng hòng chạm vào mẹ ta.",
+     "vis": "Jessica ra hiệu cho Paul bằng ngôn ngữ ký hiệu: phải dùng Giọng nói. Phụ đề SDH chỉ ghi [In sign language]."
+    },
+    {
+     "ts": "01:29",
+     "html": "Paul hít sâu và ra lệnh bằng Giọng nói: “Tháo giẻ cho bà ấy.” Lần này nó có tác dụng. Jessica lập tức dùng Giọng nói bắt tên lính thứ nhất giết tên phi công, rồi bắt hắn cắt dây trói và đưa dao. Bà giết hắn. Rồi bà nhận xét bài tập của con trai, như ở Caladan: “Cao độ của con hơi gượng.”"
+    },
+    {
+     "ts": "01:30",
+     "html": "Trong khoang có một bộ dụng cụ sinh tồn Fremen (fremkit) mà Yueh để lại, cùng mẩu giấy viết tay: nếu có ai thoát khỏi Arrakeen, trong bộ đồ có đèn hiệu Atreides; xin Chúa cho họ tìm được các người. Họ hạ cánh khi động cơ bị phá hỏng. Trong bộ có một cái thumper, nhưng không có bộ đồ chưng cất, thứ duy nhất họ thật sự cần."
+    },
+    {
+     "ts": "01:32",
+     "html": "Ở dinh thự, Nam tước ăn uống giữa đống đổ nát và khen Leto: anh có một nhà bếp tuyệt vời, người anh em họ. Yueh đến đòi thưởng: ông đã phá liên lạc, hạ khiên, giao Công tước và gia đình. Ông chỉ xin giải thoát vợ khỏi đau đớn. Nam tước đáp đúng từng chữ: ta đã nói sẽ giải thoát cô ta, rằng ngươi có thể gặp lại cô ta. “Vậy thì đi gặp cô ta đi.” Piter đâm chết Yueh."
+    },
+    {
+     "ts": "01:34",
+     "html": "Nam tước nói với Leto: hàng trăm năm hai nhà đổi máu lấy máu, nhưng sẽ không còn nữa. Con trai ngươi đã chết, thê thiếp của ngươi đã chết, đêm nay nhà Atreides sụp đổ và dòng máu của ngươi chấm dứt vĩnh viễn. Leto thì thầm điều gì đó. Nam tước cúi lại gần: ngươi nói gì? “Ta ở đây. Ta vẫn ở đây.” Leto cắn vỡ răng. Khí độc lan ra. Piter ho sặc rồi chết. Nam tước thoát được.",
+     "vis": "Nam tước dùng thiết bị lơ lửng (suspensor) bay vọt lên để thoát khí độc; chỉ thấy trên hình."
+    }
+   ],
+   "why": "Hồi này xếp hai bộ đôi song song: Yueh và Leto, hai người bị Nam tước lừa bằng chính những lời hứa đúng từng chữ; Jessica và Paul, hai người sống sót nhờ một bài tập đã làm ở hồi 1. Câu “Ta ở đây, ta vẫn ở đây” là câu cuối của Leto và là cách ông giữ lời “không phản bội niềm tin nào”.",
+   "audio": "audio/dune-2021-hoi-8.mp3"
+  },
+  {
+   "label": "Hồi 9",
+   "from": "01:36",
+   "to": "01:45",
+   "fromMin": 96,
+   "toMin": 105,
+   "color": "#6c5a8e",
+   "name": "Cái lều, thị kiến",
+   "title": "Thánh chiến mang tên mình, và “Cha con đã chết”",
+   "paras": [
+    {
+     "ts": "01:36",
+     "html": "Duncan tìm Kynes giữa cảnh hỗn loạn. Bà sẽ nói với các Đại gia tộc của Hội đồng Landsraad rằng nhà Atreides bị phản bội, rằng những người giỏi nhất của họ bị sát hại chứ? Kynes đáp: bà được lệnh không nói gì, không thấy gì. Duncan hiểu: “Hoàng đế đưa chúng tôi đến đây để chết.”"
+    },
+    {
+     "ts": "01:37",
+     "html": "Trong căn lều sinh tồn giữa sa mạc, không khí đặc hương dược. Paul ho sặc và thị kiến ập đến. Cậu thấy một đội quân đổ xuống, một cuộc thánh chiến lan khắp vũ trụ như lửa không dập tắt được. Jessica thấy con sợ, cầu xin con nói ra. Paul gào lên: một tôn giáo chiến binh phất cờ Atreides nhân danh cha con, những đạo quân cuồng tín thờ phụng trước điện thờ hộp sọ của cha con. Một cuộc chiến mang tên con. Ai cũng hét tên con.",
+     "vis": "Thị kiến là chuỗi hình ảnh về chiến tranh, đám đông Fremen và Chani; không câu nào trong đó được nói ra."
+    },
+    {
+     "ts": "01:40",
+     "html": "Jessica cố kéo con lại: con là con của cha con, là con của mẹ, con là Công tước Paul Atreides. Con biết con là ai. Paul đẩy bà ra bằng Giọng nói: “Tránh ra!” Rồi cậu ném vào mặt bà: “Chính mẹ làm con thành thế này! Các người Bene Gesserit biến con thành một quái vật!” Một lúc lâu im lặng. Rồi Paul nói, rất khẽ: “Cha con đã chết.” Cậu bật khóc."
+    },
+    {
+     "ts": "01:42",
+     "html": "Thiết bị báo có người đến gần. Paul bảo mẹ phải uống nước, nước tái chế từ chiếc lều. Jessica nếm: “Mồ hôi và nước mắt.” Họ thoát ra khi lính Harkonnen bao vây, dùng khiên chặn các mảnh cắt. Một chiếc chuyên cơ hạ xuống. “Đó là Duncan.” Duncan cúi đầu chia buồn; họ đã biết. Rồi ông gọi Paul bằng tước hiệu mới: “Thưa Công tước.”"
+    },
+    {
+     "ts": "01:44",
+     "html": "Duncan báo: Harkonnen đánh mọi trung tâm dân cư cùng lúc, có lẽ mười quân đoàn, hàng trăm tàu, và có Sardaukar, ít nhất hai tiểu đoàn. Đã đấu kiếm với Sardaukar thì biết ngay. Jessica: vậy là Hoàng đế đã chọn phe. Kynes, người cứu họ cùng Duncan, nói Hoàng đế cấm bà nói bất cứ điều gì. Jessica: vậy mà bà vẫn liều mạng giúp chúng tôi."
+    }
+   ],
+   "why": "Đây là trung tâm cảm xúc của phim và là lúc Paul trở thành Kwisatz Haderach theo nghĩa đáng sợ nhất: cậu nhìn thấy tương lai trước khi kịp khóc cha. Thứ cậu sợ không phải cái chết mà là cuộc thánh chiến nhân danh mình. Câu “Cha con đã chết” đến sau thị kiến, như thể cậu phải đi qua cả vũ trụ mới quay về được nỗi đau của một đứa con.",
+   "audio": "audio/dune-2021-hoi-9.mp3"
+  },
+  {
+   "label": "Hồi 10",
+   "from": "01:45",
+   "to": "01:56",
+   "fromMin": 105,
+   "toMin": 116,
+   "color": "#3f6f73",
+   "name": "Trạm sinh thái",
+   "title": "Lời đề nghị lên ngôi, và trận chiến cuối của Duncan",
+   "paras": [
+    {
+     "ts": "01:45",
+     "html": "Bão sắp tới; họ trú trong một trạm thử nghiệm sinh thái cũ. Kynes kể: nơi này được lập để thuần hóa hành tinh, giải phóng nước bị khóa dưới cát. Arrakis lẽ ra đã thành thiên đường. Công việc đã bắt đầu, rồi người ta phát hiện ra hương dược, và bỗng nhiên không ai muốn sa mạc biến mất nữa. Bà gọi người của mình tìm đồ chưng cất cho khách, pha cà phê. Họ gọi bà là Liet. Jessica hỏi: bà là gì đối với người Fremen?"
+    },
+    {
+     "ts": "01:47",
+     "html": "Paul nói với Kynes: các Đại gia tộc sợ nhất chính điều vừa xảy ra ở đây, Sardaukar đến và nhổ từng nhà một. Chỉ khi đứng cùng nhau họ mới có cơ hội. Bà có làm chứng không? Kynes: nếu họ tin bà, sẽ có chiến tranh toàn diện giữa các Đại gia tộc và Hoàng đế, hỗn loạn khắp Đế chế. Paul: giả sử ta đưa cho Hoàng đế một lựa chọn khác ngoài hỗn loạn. Hoàng đế không có con trai, các con gái chưa gả chồng."
+    },
+    {
+     "ts": "01:48",
+     "html": "Kynes nhìn cậu: cậu định tranh ngôi? Hoàng đế sợ nhà Atreides, đưa các người tới đây để giết, cậu không hiểu sao? Cậu chỉ là một cậu bé lạc đang trốn trong một cái lỗ. Paul đổi giọng: Fremen nói về Lisan al-Gaib, giọng nói từ thế giới bên ngoài sẽ dẫn họ tới thiên đường. “Mê tín,” Kynes nói. Paul tiếp: tôi biết bà yêu một chiến binh Fremen và mất người đó trong trận chiến. Tôi biết bà đi giữa hai thế giới và được biết bằng nhiều cái tên. Tôi đã thấy giấc mơ của bà. Làm Hoàng đế, tôi có thể biến Arrakis thành thiên đường bằng một cái phẩy tay."
+    },
+    {
+     "ts": "01:49",
+     "html": "Sardaukar tấn công. Duncan hô “Sardaukar!” và đẩy Paul, Jessica, Kynes ra phía sau rồi khóa cửa từ bên trong. Paul gào tên ông qua cánh cửa. Duncan một mình chiến đấu với cả toán Sardaukar trong khiên, giết từng tên, cho đến khi bị đâm gục. Kynes nói: “Ông ấy đi rồi. Chúng ta phải đi, không còn lựa chọn nào.”",
+     "vis": "Trận đánh của Duncan gần như không có lời, chỉ có tiếng khiên lách tách, tiếng kiếm và nhạc hợp xướng chậm; Duncan hạ nhiều tên Sardaukar trước khi gục."
+    },
+    {
+     "ts": "01:52",
+     "html": "Kynes dẫn họ tới một chuyên cơ hai chỗ. Cơn bão là cơ hội tốt nhất: trên 5.000 mét chủ yếu là bụi; leo lên, giữ ở trên đỉnh, bay về nam, tìm Fremen. Bà không đi cùng: bà sẽ tới trạm kế tiếp và báo vụ tấn công cho Landsraad. Jessica hỏi bằng cách nào. “Tôi là Fremen. Sa mạc là nhà tôi.”"
+    }
+   ],
+   "why": "Paul thử lần đầu dùng thị kiến như một vũ khí chính trị: cậu nói cho Kynes những điều không ai kể cho mình, và đề nghị một thứ thiên đường để đổi lấy lòng trung thành. Kynes gạt đi, nhưng sau đó vẫn chọn Paul. Duncan chết đúng như giấc mơ ở hồi 2, chỉ có điều Paul có mặt mà vẫn không cứu được ông.",
+   "audio": "audio/dune-2021-hoi-10.mp3"
+  },
+  {
+   "label": "Hồi 11",
+   "from": "01:56",
+   "to": "02:08",
+   "fromMin": 116,
+   "toMin": 128,
+   "color": "#a4532f",
+   "name": "Bão Coriolis",
+   "title": "Phán xét của Shai-Hulud, kinh chống sợ hãi lần hai",
+   "paras": [
+    {
+     "ts": "01:55",
+     "html": "Kynes bị một lính Sardaukar đâm từ sau lưng. Bị vây quanh, bà nói bằng tiếng Anh: tôi chỉ phục vụ một chủ nhân. “Tên Ngài là Shai-Hulud.” Bà đập tay xuống cát theo nhịp. Cát rung lên, rồi một con sâu khổng lồ trồi lên nuốt cả bà lẫn bọn sát thủ.",
+     "vis": "Kynes dùng nhịp đập tay như một cái thumper sống; con sâu chỉ được SDH ghi bằng tiếng gầm và tiếng thét."
+    },
+    {
+     "ts": "01:56",
+     "html": "Paul và Jessica cất cánh. Có lửa phản lực đuổi theo. Họ chưa đủ cao; tên lửa nổ ngay sau đuôi. Paul lao thẳng vào bão. Chiếc chuyên cơ rung lắc dữ dội, kim loại rít lên. Trong cơn hỗn loạn, Paul đọc lại kinh chống sợ hãi như ở bài thử gom jabbar: ta không được sợ, sợ hãi là kẻ giết trí óc. Rồi tiếng ồn tắt hẳn."
+    },
+    {
+     "ts": "01:58",
+     "html": "Trong sự im lặng giữa bão, cậu nghe những giọng thì thầm “Hãy thấy người bạn” và giọng một người Fremen tên Jamis: bí ẩn của sự sống không phải là một bài toán để giải mà là một thực tại để trải nghiệm. Một quá trình không thể hiểu được bằng cách dừng nó lại; ta phải đi theo dòng chảy. “Buông ra.” Paul thả cần lái, để chiếc chuyên cơ trôi theo gió.",
+     "vis": "Jamis hiện ra trong thị kiến như một người dẫn đường mỉm cười; lúc này Paul chưa gặp anh ta bao giờ."
+    },
+    {
+     "ts": "01:59",
+     "html": "Trên Giedi Prime, Rabban báo: họ đã đuổi hai mẹ con vào một cơn bão Coriolis, gió 800 km mỗi giờ, không gì sống nổi, chắc chắn đã chết. Nam tước thở ra: vậy là xong. Gửi tin về Giedi Prime bắt đầu bán kho dự trữ hương dược, nhưng bán chậm thôi, ta không muốn giá rớt. Ngươi không biết ta tốn bao nhiêu để mang được lực lượng này tới đây. Giờ ta chỉ cần một thứ: thu nhập. “Vắt đi, Rabban. Vắt thật mạnh.” Còn Fremen? “Giết hết.”"
+    },
+    {
+     "ts": "02:01",
+     "html": "Paul đưa chuyên cơ lên trên 5.000 mét, thoát khỏi bão, nhưng động cơ chết dần. Cậu lượn xuống và dặn mẹ: vừa chạm đất là chạy về phía đá. Họ ra khỏi xác máy, thở qua mặt nạ. “Giờ chúng ta phải tìm Fremen.”"
+    },
+    {
+     "ts": "02:06",
+     "html": "Trên dốc đá, Paul lại mơ. Một giọng gọi tên cậu: đừng sợ. Giọng cô gái: ngay cả một con chuột sa mạc nhỏ cũng sống được. Cậu sẽ phải đối mặt với nỗi sợ. Một người bạn sẽ giúp cậu; hãy đi theo người bạn. Jamis nói trong mơ: cậu còn nhiều điều phải học, ta sẽ chỉ cho cậu cách sống ở sa mạc. “Đi với ta.”",
+     "vis": "“Chuột sa mạc nhỏ” là nghĩa của chữ Muad'Dib, cái tên Paul sẽ nhận ở phần hai; phim không giải thích ở đây."
+    }
+   ],
+   "why": "Hồi này đặt cái chết của Kynes cạnh lời “vắt đi” của Nam tước: một người chết để giữ sa mạc, một kẻ chỉ coi sa mạc là kho hàng phải bán chậm cho khỏi rớt giá. Lần đọc kinh thứ hai khác lần đầu: Paul không còn chịu đựng nỗi sợ, mà học cách buông theo nó.",
+   "audio": "audio/dune-2021-hoi-11.mp3"
+  },
+  {
+   "label": "Hồi 12",
+   "from": "02:08",
+   "to": "02:27",
+   "fromMin": 128,
+   "toMin": 147,
+   "color": "#c8a25f",
+   "name": "Jamis, sa mạc",
+   "title": "Bước đi trên cát, luật amtal và lần đầu giết người",
+   "paras": [
+    {
+     "ts": "02:07",
+     "html": "Paul nhìn ra xa: sietch nơi Duncan từng sống ở hướng đó. Jessica thấy cây xanh, nghĩa là có Fremen. Họ sẽ băng qua sau khi trời tối, như Fremen. Vào vùng sâu, không được đi như người thường, phải đi bằng bước đi trên cát (sand walk), “ít nhất theo phim tư liệu ở nhà”. La bàn tích tắc. Paul đoán đúng hướng."
+    },
+    {
+     "ts": "02:10",
+     "html": "Họ dẫm lên “cát trống”, lớp cát vang như mặt trống. Gió lặng, rồi cát rung. “Chạy!” Một con sâu khổng lồ trồi lên ngay sau họ, rồi lặn xuống. Họ nằm im trên mỏm đá, thở dốc. Rồi một tiếng thumper vang đều từ xa: có ai đó cố ý gọi sâu đi chỗ khác. Con sâu quay về phía tiếng động. “Ai đó đã gọi nó.”",
+     "vis": "Con sâu ngóc đầu ngay trước mặt Paul rồi rút đi mà không ăn cậu; chi tiết chỉ thấy trên hình."
+    },
+    {
+     "ts": "02:13",
+     "html": "Fremen xuất hiện từ trong đá. Stilgar bảo đừng chạy: chạy chỉ phí nước trong cơ thể. Paul nhận ra ông từ buổi họp của cha. Jamis giục: còn chờ gì, chúng ta cần nước của họ. Stilgar ngăn lại: đây là cậu bé ta đã kể, không được động vào. Jamis: chúng là đồ yếu đuối, chính thumper của tôi cứu nó. Hãy tỉnh lại, Stilgar, nó không phải người đó."
+    },
+    {
+     "ts": "02:14",
+     "html": "Jessica hứa thưởng lớn nếu họ giúp hai mẹ con rời hành tinh về Caladan. Stilgar hỏi lại: của cải nào cô có thể cho ngoài nước trong da thịt cô? Ông quyết: cậu bé còn trẻ, có thể học cách sống của họ, cậu được che chở. Còn người đàn bà chưa được huấn luyện và quá già để học. Jessica lập tức hạ gục một chiến binh và kề dao vào cổ Stilgar. Stilgar bảo người của mình lùi lại: cô ta sẽ cắt cổ ta. Sao cô không nói mình là một phụ nữ phép thuật, lại còn biết đánh nhau? “Cuộc trò chuyện ngắn quá.” Ông nhận mình phán xét vội."
+    },
+    {
+     "ts": "02:16",
+     "html": "Một cô gái hạ súng, bước ra: cô sẽ không để hai mẹ con làm hại bạn mình. Đây là cô gái trong giấc mơ của Paul. Cô nói người ta bảo cậu là Mahdi, nhưng trông cậu như một cậu bé con, và cậu đã chọn đường khó nhất để leo lên. Stilgar thu khẩu súng maula Paul nhặt được: cậu sẽ có súng riêng khi xứng đáng. Ông giao hai người mới cho Chani."
+    },
+    {
+     "ts": "02:17",
+     "html": "Jamis không chịu: ông nói như một thủ lĩnh, nhưng kẻ mạnh nhất mới được dẫn đầu, và bà ta đã thắng ông. Hắn viện luật amtal, quyền thách đấu. Không được thách một sayyadina, nữ tu tế của Fremen; vậy ai sẽ đấu thay bà ta? Paul bước lên. Jamis chấp nhận. Trước trận, giọng vọng nói với Paul: Paul Atreides phải chết để Kwisatz Haderach trỗi dậy. Đừng sợ. Đừng kháng cự. Khi ngươi lấy một mạng, ngươi lấy chính mạng mình."
+    },
+    {
+     "ts": "02:19",
+     "html": "Chani trao cho Paul con dao răng sâu mà bà cô của cô để lại, làm từ răng của Shai-Hulud. Cô không tin cậu là Lisan al-Gaib, nhưng muốn cậu chết có danh dự. Jamis là chiến binh giỏi, sẽ không để cậu phải đau lâu. Đây chính là lưỡi dao Paul đã thấy trong thị kiến."
+    },
+    {
+     "ts": "02:21",
+     "html": "Jamis nguyền rủa: mong dao ngươi mẻ và vỡ vụn. Thế giới này sẽ giết ngươi, chết bằng dao ta còn nhanh hơn. Paul đánh như người được Gurney và Duncan dạy, nhiều lần dồn được Jamis rồi hỏi: ngươi chịu thua chưa? Stilgar giải thích: thằng bé không biết luật, dưới luật amtal không có chịu thua, chỉ cái chết mới là phép thử. Jessica nói với Stilgar rằng Paul chưa bao giờ giết người. Giọng vọng: Kwisatz Haderach. Leo lên. Trỗi dậy. Paul đâm Jamis. Jamis chết."
+    },
+    {
+     "ts": "02:25",
+     "html": "Stilgar nói: giờ cậu là người của chúng ta, một mạng đổi một mạng. Hãy cùng về sietch Tabr. Jessica vẫn muốn đưa con rời hành tinh bằng tàu buôn lậu. Paul nói không. Hoàng đế đưa họ đến đây, và cha cậu đến không vì hương dược, không vì của cải, mà vì sức mạnh của dân tộc này. Con đường của cậu dẫn vào sa mạc; cậu có thể thấy nó. Nếu họ chấp nhận, mẹ con cậu sẽ đi cùng. Đoàn người lên đường. Phía xa, một người Fremen cưỡi trên lưng sâu cát. Paul thì thầm: “Sức mạnh sa mạc.” Chani: “Đây mới chỉ là khởi đầu.”",
+     "vis": "Người Fremen cưỡi sâu cát chỉ thấy trên hình; đó là cảnh cuối và là lời hứa cho phần hai."
+    }
+   ],
+   "why": "Hồi cuối gom gần như mọi lời cài từ đầu phim: bước đi trên cát, chiếc la bàn, con dao răng sâu, cô gái trong mơ, câu “sức mạnh sa mạc” của Leto. Nhưng chiến thắng của Paul có giá: lần đầu giết người, cậu giết đúng người đã dẫn đường cho mình trong mơ. Và Paul nhận lời đi vào sa mạc dù vừa thấy chính con đường đó dẫn tới thánh chiến.",
+   "audio": "audio/dune-2021-hoi-12.mp3"
+  }
+ ],
+ "spoilerFrom": 6,
+ "bins": [
+  93,
+  142,
+  105,
+  69,
+  130,
+  172,
+  128,
+  55,
+  38,
+  48,
+  97,
+  46,
+  51,
+  87,
+  39
+ ],
+ "sdh": {
+  "title": "Một bộ phim kể bằng im lặng",
+  "intro": [
+   "Phụ đề SDH của Dune có 410 mô tả âm thanh thật (chưa tính 262 nhãn người nói và cách nói như [Lady Jessica] hay [Distorted voice]), gấp đôi Harry Potter phần 3 và gấp tám hai phần đầu. Ngược lại, thoại chỉ hiện trên màn hình khoảng 36 phút trên gần 147 phút, tức chừng một phần tư, trong khi cả ba phim Harry Potter đều gần một nửa. Số từ được nói ra cũng ít hơn một phần ba.",
+   "Phim còn đầy những thứ tiếng không được dịch: tiếng Sardaukar trong câu mở đầu và trong nghi lễ, tiếng Chakobsa của Fremen, tiếng Quan Thoại của Yueh, và tám lần ngôn ngữ ký hiệu tay của Bene Gesserit. Phụ đề chỉ ghi [In sign language] mà không dịch nội dung, nên người khiếm thính cũng như người nghe đều phải đọc nghĩa qua hành động. Hai nhãn đặc biệt [Distorted voice] và [Normal voice] đánh dấu Giọng nói: phụ đề cho người khiếm thính biết đúng lúc nào một câu là mệnh lệnh siêu nhiên."
+  ],
+  "table": {
+   "head": [
+    "Số liệu",
+    "Harry Potter 1",
+    "Harry Potter 2",
+    "Harry Potter 3",
+    "Dune"
+   ],
+   "rows": [
+    [
+     "Câu thoại",
+     "1.339",
+     "1.530",
+     "1.421",
+     "1.300"
+    ],
+    [
+     "Mô tả âm thanh",
+     "50",
+     "50",
+     "204",
+     "410"
+    ],
+    [
+     "Phút có thoại trên màn hình",
+     "74,0",
+     "76,5",
+     "64,6",
+     "35,7"
+    ],
+    [
+     "Tỷ lệ so với độ dài phim",
+     "47%",
+     "48%",
+     "46%",
+     "24%"
+    ],
+    [
+     "Số từ được nói",
+     "9.009",
+     "10.326",
+     "9.466",
+     "6.539"
+    ]
+   ]
+  },
+  "h3": [
+   "Bản đồ âm thanh theo phút phim",
+   "Ai được gắn nhãn người nói nhiều nhất"
+  ],
+  "notes": [
+   "Một số loại âm thanh chọn lọc, theo phút. Bấm một chấm để nhảy tới đoạn kể gần nhất.",
+   "Giọng vọng tụ thành ba cụm: bài thử gom jabbar (phút 20–30), bãi gia vị (66–70) và cái lều (98–100), đúng ba lần Paul bước sâu hơn vào năng lực của mình. Tiếng lạ dày nhất ở phút 85–90, khi Jessica và Paul nói với nhau bằng ký hiệu trong khoang tàu.",
+   "Nhãn PAUL có 41 lần, hơn gấp đôi người thứ hai là Jessica (18). Nhãn VLADIMIR chỉ 7: Nam tước nói ít, chậm và luôn được nghe trước khi được thấy."
+  ]
+ },
+ "lanes": [
+  [
+   "Giọng vọng",
+   "#8f6bb0",
+   [
+    21,
+    21,
+    22,
+    23,
+    30,
+    39,
+    66,
+    66,
+    70,
+    99,
+    100,
+    100
+   ]
+  ],
+  [
+   "Tiếng lạ, ký hiệu",
+   "#d6a23a",
+   [
+    0,
+    23,
+    23,
+    24,
+    42,
+    42,
+    42,
+    51,
+    55,
+    58,
+    73,
+    73,
+    73,
+    74,
+    74,
+    85,
+    86,
+    88,
+    89,
+    89,
+    90,
+    90,
+    109,
+    110,
+    112,
+    116,
+    116,
+    120,
+    133,
+    136,
+    137,
+    142,
+    142,
+    143,
+    145
+   ]
+  ],
+  [
+   "Sâu cát, rung",
+   "#c8322a",
+   [
+    68,
+    100,
+    105,
+    105,
+    115,
+    117,
+    118,
+    118,
+    125,
+    129,
+    130,
+    131,
+    131,
+    132,
+    132,
+    132,
+    132,
+    132,
+    132
+   ]
+  ],
+  [
+   "Khiên",
+   "#3f7ec2",
+   [
+    77,
+    78,
+    103,
+    103,
+    112,
+    113
+   ]
+  ],
+  [
+   "Nổ, tên lửa",
+   "#4f9a83",
+   [
+    3,
+    63,
+    76,
+    78,
+    79,
+    80,
+    91,
+    91,
+    110,
+    112,
+    118,
+    118
+   ]
+  ]
+ ],
+ "speakers": [
+  [
+   "PAUL",
+   41
+  ],
+  [
+   "LADY JESSICA",
+   18
+  ],
+  [
+   "LETO",
+   13
+  ],
+  [
+   "GURNEY",
+   13
+  ],
+  [
+   "DUNCAN",
+   11
+  ],
+  [
+   "STILGAR",
+   11
+  ],
+  [
+   "DR. KYNES",
+   9
+  ],
+  [
+   "VLADIMIR",
+   7
+  ],
+  [
+   "MOHIAM",
+   7
+  ],
+  [
+   "JAMIS",
+   7
+  ]
+ ],
+ "themesTitle": "Sáu chủ đề lớn",
+ "themesIntro": "Dune trông như phim về một cậu bé được chọn, nhưng gần như mọi chủ đề đều hỏi ngược lại: ai đã chọn cậu, vì sao, và việc được chọn sẽ khiến bao nhiêu người phải chết.",
+ "themes": [
+  {
+   "title": "1. Đấng cứu thế được trồng sẵn",
+   "html": "<p>Fremen hô “Lisan al-Gaib” khi Paul vừa đặt chân xuống, và Jessica giải thích ngay: Bene Gesserit đã gieo mê tín ở đây từ hàng thế kỷ. Câu then chốt của Paul ở 00:38 là: họ thấy những gì họ đã được dạy để thấy. Mapes, Stilgar, rồi Chani đều đọc Paul qua lời tiên tri; chỉ Jamis và Kynes nói thẳng đó là mê tín.</p><p>Phim không bảo lời tiên tri sai. Nó cho thấy lời tiên tri là một công cụ, và Paul dần học cách dùng nó, như khi cậu nhắc Lisan al-Gaib để thuyết phục Kynes.</p>"
+  },
+  {
+   "title": "2. Hương dược là dầu mỏ",
+   "html": "<p>Mười tỷ solaris mỗi năm, kho phải đầy sau mỗi 25 ngày, Nam tước bán dự trữ chậm để giữ giá: đây là ngôn ngữ của kinh tế tài nguyên. Arrakis bị nguyền vì giàu; Kynes nói rõ ở 01:45: hành tinh có thể thành thiên đường nếu người ta không phát hiện ra hương dược.</p><p>Người bản địa sống trên mỏ báu mà nghèo nhất, bị mô tả trong phim tư liệu của Đế chế là “nguy hiểm và không đáng tin”. Lời kể mở đầu của Chani đặt toàn bộ câu chuyện dưới góc nhìn của người bị khai thác.</p>"
+  },
+  {
+   "title": "3. Nước là đơn vị của sự sống",
+   "html": "<p>Mọi thứ trên Arrakis được tính bằng nước: hai mươi cây chà là là một trăm mạng người, bộ đồ chưng cất chỉ mất một đê khâu mỗi ngày, Stilgar nhổ nước bọt để tỏ lòng tôn trọng, Jessica uống “mồ hôi và nước mắt”. Câu hỏi lạnh nhất của Stilgar là: cô có thể cho của cải gì ngoài nước trong da thịt cô?</p><p>Vì thế khi Paul nói Fremen đã nhận mẹ con cậu, cái giá cũng được tính bằng nước: một mạng đổi một mạng.</p>"
+  },
+  {
+   "title": "4. Làm người là làm chủ nỗi sợ",
+   "html": "<p>Bài thử gom jabbar định nghĩa con người: con thú gặm đứt chân để thoát bẫy, con người chịu được đau. Kinh chống sợ hãi được đọc hai lần, mỗi lần một nghĩa: lần đầu để chịu đựng, lần sau trong cơn bão để buông theo.</p><p>Nhưng phim cũng cho Paul thất bại: trong cái lều, cậu gào vào mặt mẹ rằng Bene Gesserit đã biến cậu thành quái vật. Kiểm soát nỗi sợ không có nghĩa là không sợ.</p>"
+  },
+  {
+   "title": "5. Người cha và lời gọi",
+   "html": "<p>Leto kể ông từng muốn làm phi công, và ông nội Paul dạy: người vĩ đại không tìm cách lãnh đạo, mà được gọi và trả lời. Câu cuối của Leto, “Ta ở đây, ta vẫn ở đây”, là cách trả lời lời gọi đó tới tận cùng.</p><p>Paul kết phim bằng cách chọn con đường của cha: đến Arrakis không vì hương dược mà vì sức mạnh của dân tộc này. Điều đáng sợ là cậu chọn nó khi đã thấy nó dẫn tới thánh chiến.</p>"
+  },
+  {
+   "title": "6. Đế chế chia để trị",
+   "html": "<p>Hoàng đế không bao giờ xuất hiện. Ông chỉ hiện qua sứ giả, qua quân Sardaukar mặc áo Harkonnen, và qua lệnh cấm Kynes nói bất cứ điều gì. Kế hoạch đơn giản: để hai Đại gia tộc đánh nhau, rồi diệt nhà đang lên.</p><p>Paul nhìn thấu điều đó ở 01:47: các Đại gia tộc sợ nhất bị nhổ từng nhà một. Phim kết thúc trước khi ai kịp làm chứng, và để câu hỏi đó cho phần hai.</p>"
+  }
+ ],
+ "setupsIntro": "Dune gieo rất nhiều chi tiết trong nửa giờ đầu và trả lời phần lớn ngay trong phim. Vài chi tiết, như thánh chiến hay đứa con trong bụng Jessica, được để lại cho phần hai.",
+ "setups": [
+  [
+   "Paul tập Giọng nói với cốc nước, chỉ “gần được”",
+   "00:04",
+   "Paul dùng Giọng nói bắt lính Harkonnen tháo giẻ cho mẹ",
+   "01:29"
+  ],
+  [
+   "Phim tư liệu giải thích bước đi trên cát",
+   "00:45",
+   "Paul và Jessica đi lệch nhịp qua vùng sâu",
+   "02:08"
+  ],
+  [
+   "Paul mơ thấy Duncan chết trong trận",
+   "00:12",
+   "Duncan chết ở trạm sinh thái khi Paul đứng sau cánh cửa",
+   "01:51"
+  ],
+  [
+   "Leto nói về “sức mạnh sa mạc”",
+   "00:14",
+   "Paul thì thầm câu đó khi thấy người Fremen cưỡi sâu",
+   "02:26"
+  ],
+  [
+   "Gurney: lưỡi dao chậm xuyên qua khiên",
+   "00:17",
+   "Duncan và Sardaukar đánh nhau trong khiên; Paul đánh Jamis bằng lối đánh chậm",
+   "01:50"
+  ],
+  [
+   "Paul nhận ra Gurney qua tiếng bước chân",
+   "00:16",
+   "“Ta nhận ra tiếng bước chân ông” giữa cơn mê hương dược",
+   "01:06"
+  ],
+  [
+   "Nam tước: “Khi nào một món quà không phải là quà?”",
+   "00:20",
+   "Sardaukar của Hoàng đế xuất hiện; Jessica: Hoàng đế đã chọn phe",
+   "01:44"
+  ],
+  [
+   "Paul đọc kinh chống sợ hãi trong bài thử gom jabbar",
+   "00:26",
+   "Paul đọc lại trong cơn bão Coriolis",
+   "01:58"
+  ],
+  [
+   "Paul mơ thấy một cô gái trên Arrakis",
+   "00:28",
+   "Chani bước ra từ đá",
+   "02:16"
+  ],
+  [
+   "Mohiam: “Một con đường đã được dọn sẵn”",
+   "00:30",
+   "Đám đông hô Lisan al-Gaib, Mapes trao dao",
+   "00:36"
+  ],
+  [
+   "Yueh kiểm tra mạch cho Paul, được tin tưởng tuyệt đối",
+   "00:22",
+   "Yueh hạ khiên, bắn Leto bằng phi tiêu",
+   "01:16"
+  ],
+  [
+   "Thufir để lọt gián điệp; Leto: “Đi bắt gián điệp”",
+   "00:47",
+   "Kẻ phản bội là bác sĩ của chính gia đình",
+   "01:22"
+  ],
+  [
+   "Mapes trao con dao răng sâu, “răng của Shai-Hulud”",
+   "00:42",
+   "Chani trao con dao răng sâu cho Paul trước trận đấu",
+   "02:19"
+  ],
+  [
+   "Paul thấy “ai đó sẽ trao cho con một lưỡi dao”",
+   "01:11",
+   "Chani trao dao; Paul giết Jamis bằng nó",
+   "02:23"
+  ],
+  [
+   "Stilgar nhổ nước bọt: món quà là nước",
+   "00:53",
+   "Jamis: “Chúng ta cần nước của họ”",
+   "02:13"
+  ],
+  [
+   "Duncan tặng Paul chiếc la bàn Fremen",
+   "00:55",
+   "La bàn tích tắc khi Paul chọn hướng qua sa mạc",
+   "02:08"
+  ],
+  [
+   "Kynes: “Hãy chăm sóc gia đình ông cho tốt”",
+   "01:09",
+   "Kynes cứu Jessica và Paul, rồi chết để họ thoát",
+   "01:55"
+  ],
+  [
+   "Leto được thay răng độc",
+   "01:23",
+   "“Ta ở đây, ta vẫn ở đây”, Leto cắn răng, Piter chết",
+   "01:35"
+  ],
+  [
+   "Yueh để lại mẩu giấy về đèn hiệu trong fremkit",
+   "01:32",
+   "Duncan tìm thấy hai mẹ con",
+   "01:43"
+  ],
+  [
+   "Thị kiến: Paul thấy mình chết “nhưng không phải”",
+   "01:11",
+   "Paul sống, người chết là Jamis, người dẫn đường trong mơ",
+   "02:23"
+  ]
+ ],
+ "compare": {
+  "title": "Tiểu thuyết và phim: những gì được giữ, đổi, cắt",
+  "intro": "Phần này dựa trên hiểu biết về tiểu thuyết Dune của Frank Herbert, không có trong phụ đề. Phim kể khoảng nửa đầu cuốn sách, trung thành về cốt truyện nhưng đổi nhiều cách kể.",
+  "head": [
+   "Điểm",
+   "Tiểu thuyết (1965)",
+   "Phim (2021)"
+  ],
+  "rows": [
+   [
+    "Phạm vi",
+    "Ba phần, từ Caladan tới khi Paul thắng Hoàng đế",
+    "Dừng sau trận đấu với Jamis, khoảng nửa sách"
+   ],
+   [
+    "Mở đầu",
+    "Mỗi chương mở bằng trích dẫn của công chúa Irulan, con gái Hoàng đế",
+    "Giọng Chani kể về hành tinh của mình"
+   ],
+   [
+    "Liet Kynes",
+    "Đàn ông, cha của Chani",
+    "Phụ nữ (Sharon Duncan-Brewster); phim không nói quan hệ với Chani"
+   ],
+   [
+    "Cái chết của Kynes",
+    "Bị bỏ lại giữa sa mạc, chết trong một vụ nổ hương dược",
+    "Bị Sardaukar đâm, gọi sâu cát nuốt cả bọn sát thủ"
+   ],
+   [
+    "Nội tâm",
+    "Rất nhiều độc thoại nội tâm, nhất là của Paul và Jessica",
+    "Gần như không có; thay bằng hình ảnh, nhạc và ký hiệu tay"
+   ],
+   [
+    "Bữa tiệc ở Arrakeen",
+    "Một chương dài về chính trị trong bữa tiệc",
+    "Bị cắt"
+   ],
+   [
+    "Feyd-Rautha",
+    "Có mặt từ phần đầu",
+    "Vắng mặt, để dành cho phần hai"
+   ],
+   [
+    "Tên Fremen của Paul",
+    "Nhận tên Usul và Muad'Dib ngay sau trận đấu",
+    "Chỉ gợi qua “chuột sa mạc nhỏ”, để cho phần hai"
+   ]
+  ]
+ },
+ "reviewTitle": "Review: một nửa kiệt tác",
+ "review": [
+  "Denis Villeneuve làm Dune như một phim về quy mô. Tàu vũ trụ là những khối bê tông lơ lửng, cung điện là những bức tường không trang trí, con người luôn nhỏ xíu dưới kiến trúc và sa mạc. Phim thắng sáu giải Oscar, gồm quay phim, dựng phim, âm thanh, nhạc phim, thiết kế sản xuất và kỹ xảo, và sau khi xem thì khó cãi ở hạng mục nào.",
+  "Âm thanh là ngôn ngữ chính. Phụ đề cho thấy điều đó bằng số: 410 mô tả âm thanh, chỉ một phần tư thời lượng có thoại. Nhạc của Hans Zimmer dùng giọng hát gào và kèn túi thay cho dàn nhạc giao hưởng quen thuộc; tiếng sâu cát được báo trước bằng tiếng rung và sự im lặng. Những cảnh quan trọng nhất, như Leto cứu thợ trên bãi gia vị, đêm Arrakeen sụp đổ, Duncan chết, đều gần như không có lời.",
+  "Cái giá của lựa chọn đó là nhân vật. Paul của Timothée Chalamet lạnh và thu mình, đúng với một cậu bé được huấn luyện để kiểm soát cảm xúc, nhưng khán giả khó tới gần. Rebecca Ferguson có vai dày nhất, một người mẹ vừa yêu con vừa hiểu mình đã đặt lên vai con gánh nặng gì. Oscar Isaac làm Leto đáng mến chỉ trong vài cảnh. Ngược lại, Chani của Zendaya xuất hiện chủ yếu trong mơ, và Nam tước Harkonnen là một bóng ma đáng sợ hơn là một con người.",
+  "Phim cũng nhận một rủi ro lớn: dừng ở giữa sách. Cái kết với trận đấu Jamis là một cao trào nhỏ, không phải đích đến. Người chưa đọc sách có thể thấy hụt hẫng, nhất là khi phim dành nhiều thời gian dựng thế giới. Nhưng nhìn lại, hầu như mọi chi tiết đều được dùng, và câu cuối “Đây mới chỉ là khởi đầu” vừa là lời thoại vừa là lời hứa của nhà làm phim.",
+  "Điều hay nhất của Dune là nó không để khán giả yên tâm làm phe của người hùng. Paul được chọn, được tiên tri, được cứu nhiều lần, và chính cậu là người nhìn thấy tương lai đẫm máu đi theo mình. Đó là một phim về đấng cứu thế mà nghi ngờ chính khái niệm đấng cứu thế."
+ ],
+ "pros": [
+  "Hình ảnh và thiết kế ở tầm hiếm có; mọi khung hình đều cho thấy quy mô.",
+  "Âm thanh và nhạc kể chuyện thay cho lời thoại, đặc biệt ở các cảnh sâu cát.",
+  "Dựng thế giới phức tạp mà gần như không cần giải thích dài dòng.",
+  "Rebecca Ferguson và Oscar Isaac làm nên những cảnh cảm động nhất.",
+  "Đặt câu hỏi về đấng cứu thế thay vì tô hồng người hùng."
+ ],
+ "cons": [
+  "Chỉ là nửa câu chuyện; cái kết dừng ở một cao trào nhỏ.",
+  "Paul và Chani khó gần; nhân vật bị đặt sau thế giới.",
+  "Nam tước và Rabban mỏng, chủ yếu là bóng dáng đáng sợ.",
+  "Nhịp nửa đầu chậm với người không quen thể loại.",
+  "Nhiều thuật ngữ (Kwisatz Haderach, Mentat, Landsraad) được ném ra mà không giải thích."
+ ],
+ "score": [
+  [
+   "Dựng thế giới",
+   10
+  ],
+  [
+   "Hình ảnh",
+   10
+  ],
+  [
+   "Âm thanh và nhạc",
+   10
+  ],
+  [
+   "Diễn xuất",
+   8.5
+  ],
+  [
+   "Kịch bản và nhân vật",
+   7.5
+  ],
+  [
+   "Nhịp phim",
+   7.5
+  ],
+  [
+   "Cái kết",
+   7
+  ],
+  [
+   "Giá trị xem lại",
+   9
+  ]
+ ],
+ "verdict": "<b>Tổng kết 8,5/10.</b> Phim khoa học viễn tưởng đẹp và hùng vĩ bậc nhất thập niên, kể bằng hình và tiếng hơn bằng lời. Điểm trừ duy nhất đáng kể là nó chỉ là một nửa: cái kết với Jamis là lời hứa, không phải đích đến. Xem để choáng ngợp; xem lại để thấy mỗi giấc mơ của Paul đều đã báo trước điều gì.",
+ "verdictSafe": "<b>Tổng kết 8,5/10.</b> Phim khoa học viễn tưởng đẹp và hùng vĩ bậc nhất thập niên, kể bằng hình và tiếng hơn bằng lời. Hãy xem trên màn hình lớn với âm thanh tốt, và biết trước rằng đây chỉ là phần một.",
+ "quotes": [
+  [
+   "Fear is the mind-killer.",
+   "Paul, 00:26 · Kinh chống sợ hãi, đọc lại trong cơn bão ở 01:58."
+  ],
+  [
+   "They see what they've been told to see.",
+   "Paul, 00:38 · Về đám đông hô Lisan al-Gaib."
+  ],
+  [
+   "When is a gift not a gift?",
+   "Nam tước Harkonnen, 00:20 · Câu đố về món quà của Hoàng đế."
+  ],
+  [
+   "On Arrakis, we need to cultivate desert power.",
+   "Leto, 00:14 · Chiến lược liên minh với Fremen."
+  ],
+  [
+   "Here I am... Here I remain.",
+   "Leto, 01:35 · Câu cuối của Công tước."
+  ],
+  [
+   "My road leads into the desert.",
+   "Paul, 02:25 · Lựa chọn khép phim."
+  ],
+  [
+   "This is only the beginning.",
+   "Chani, 02:26 · Câu cuối của phim."
+  ]
+ ],
+ "questions": [
+  "Leto biết Arrakis là một cái bẫy mà vẫn nhận. Đó là danh dự, là kiêu ngạo, hay là lựa chọn duy nhất của một gia tộc trong Đế chế?",
+  "Paul thấy trước thánh chiến mà vẫn đi vào sa mạc. Nếu biết lựa chọn của mình dẫn tới chiến tranh, cậu có còn trách nhiệm với những gì xảy ra không?",
+  "Bene Gesserit gieo lời tiên tri để bảo vệ người của họ. Khi một tôn giáo được tạo ra có chủ đích, niềm tin của người Fremen có kém thật hơn không?",
+  "Yueh phản bội để cứu vợ và biết mình sẽ bị lừa. Phim có muốn khán giả thương ông không?",
+  "Lời kể mở đầu của Chani hỏi kẻ áp bức tiếp theo là ai. Nhà Atreides có phải câu trả lời không, dù họ tử tế hơn Harkonnen?"
+ ],
+ "cast": [
+  {
+   "name": "Paul Atreides",
+   "actor": "Timothée Chalamet",
+   "count": 34,
+   "desc": "Con trai Công tước, được mẹ dạy năng lực Bene Gesserit. Mơ thấy tương lai; sau đêm Arrakeen, mất cha và trở thành Công tước của một gia tộc gần như không còn gì, rồi chọn đi cùng Fremen.",
+   "safe": "Con trai Công tước, được mẹ dạy năng lực Bene Gesserit. Mơ thấy sa mạc và một cô gái Fremen."
+  },
+  {
+   "name": "Phu nhân Jessica",
+   "actor": "Rebecca Ferguson",
+   "count": 3,
+   "desc": "Thê thiếp của Leto, mẹ Paul, nữ tu Bene Gesserit đã cãi lệnh dòng tu để sinh con trai. Đang mang thai đứa con thứ hai. Được dân Arrakis gọi là sayyadina, nữ tu tế.",
+   "safe": "Thê thiếp của Leto, mẹ Paul, nữ tu Bene Gesserit đã cãi lệnh dòng tu để sinh con trai và dạy con những điều bị cấm."
+  },
+  {
+   "name": "Công tước Leto Atreides",
+   "actor": "Oscar Isaac",
+   "count": 14,
+   "desc": "Người cai trị Caladan, nhận Arrakis dù biết là bẫy. Chết ở đêm Arrakeen sau khi cắn chiếc răng độc trước mặt Nam tước.",
+   "safe": "Người cai trị Caladan, được lòng các Đại gia tộc; nhận Arrakis dù biết là một cái bẫy."
+  },
+  {
+   "name": "Duncan Idaho",
+   "actor": "Jason Momoa",
+   "count": 15,
+   "desc": "Kiếm sư, người anh lớn của Paul, sống bốn tuần với Fremen. Chết ở trạm sinh thái khi một mình chặn quân Sardaukar.",
+   "safe": "Kiếm sư, người anh lớn của Paul, được cử đi trước để kết thân với Fremen."
+  },
+  {
+   "name": "Gurney Halleck",
+   "actor": "Josh Brolin",
+   "count": 6,
+   "desc": "Kiếm sư thứ hai, lính già cộc cằn, hay trích kinh thánh. Mất tích trong đêm Arrakeen.",
+   "safe": "Kiếm sư thứ hai, lính già cộc cằn, hay trích kinh thánh và dạy Paul đánh kiếm trong khiên."
+  },
+  {
+   "name": "Thufir Hawat",
+   "actor": "Stephen McKinley Henderson",
+   "count": 4,
+   "desc": "Trưởng an ninh nhà Atreides, một Mentat (người tính toán thay máy). Để lọt gián điệp và xin từ chức."
+  },
+  {
+   "name": "Bác sĩ Wellington Yueh",
+   "actor": "Chang Chen",
+   "count": 5,
+   "desc": "Thầy thuốc của gia đình, được tin tuyệt đối. Phản bội để chuộc người vợ bị Harkonnen bắt, rồi bị chính Nam tước giết.",
+   "safe": "Thầy thuốc của gia đình, được tin tuyệt đối, người theo dõi sức khỏe của Paul."
+  },
+  {
+   "name": "Tiến sĩ Liet Kynes",
+   "actor": "Sharon Duncan-Brewster",
+   "count": 11,
+   "desc": "Nhà sinh thái học của Đế chế và thẩm phán chuyển giao, thật ra là người Fremen. Cứu mẹ con Paul rồi chết giữa sa mạc, gọi sâu cát nuốt bọn sát thủ.",
+   "safe": "Nhà sinh thái học của Đế chế, thẩm phán cuộc chuyển giao, được chấp nhận ở cả sietch lẫn làng."
+  },
+  {
+   "name": "Stilgar",
+   "actor": "Javier Bardem",
+   "count": 5,
+   "desc": "Thủ lĩnh sietch Tabr, không thích Leto nhưng tôn trọng ông. Nhận Paul và Jessica vào bộ tộc."
+  },
+  {
+   "name": "Chani",
+   "actor": "Zendaya",
+   "count": 2,
+   "desc": "Cô gái Fremen trong những giấc mơ của Paul, người kể chuyện mở đầu. Không tin Paul là Lisan al-Gaib nhưng trao cho cậu con dao của mình.",
+   "safe": "Cô gái Fremen trong những giấc mơ của Paul và là người kể chuyện mở đầu."
+  },
+  {
+   "name": "Jamis",
+   "actor": "Babs Olusanmokun",
+   "count": 4,
+   "desc": "Chiến binh Fremen, người dẫn đường trong mơ của Paul. Thách đấu theo luật amtal và trở thành người đầu tiên Paul giết.",
+   "safe": "Chiến binh Fremen nóng nảy, không tin vào lời tiên tri."
+  },
+  {
+   "name": "Nam tước Vladimir Harkonnen",
+   "actor": "Stellan Skarsgård",
+   "count": 4,
+   "desc": "Chủ nhà Harkonnen, khổng lồ, bay lơ lửng, giữ lời hứa đúng từng chữ để phá lời hứa."
+  },
+  {
+   "name": "Glossu Rabban",
+   "actor": "Dave Bautista",
+   "count": 2,
+   "desc": "Cháu Nam tước, kẻ thực thi tàn bạo, được giao “vắt” Arrakis."
+  },
+  {
+   "name": "Mẹ Bề trên Gaius Helen Mohiam",
+   "actor": "Charlotte Rampling",
+   "count": 1,
+   "desc": "Người Phán Chân Lý của Hoàng đế, thầy cũ của Jessica, người thử Paul bằng gom jabbar."
+  },
+  {
+   "name": "Shadout Mapes",
+   "actor": "Golda Rosheuvel",
+   "count": null,
+   "desc": "Quản gia Fremen trong dinh thự, người trao con dao răng sâu cho Jessica."
+  },
+  {
+   "name": "Piter de Vries",
+   "actor": "David Dastmalchian",
+   "count": null,
+   "desc": "Mentat của Nam tước, cầu nối với Sardaukar. Chết vì khí độc của Leto.",
+   "safe": "Mentat của Nam tước, cầu nối với quân Sardaukar."
+  }
+ ],
+ "vocab": [
+  {
+   "ts": "0:01:40",
+   "word": "ravage",
+   "vi": "tàn phá",
+   "ctx": "Chani kể Harkonnen tàn phá đất đai trước mắt dân bản địa."
+  },
+  {
+   "ts": "0:01:59",
+   "word": "obscenely rich",
+   "vi": "giàu một cách bẩn thỉu",
+   "ctx": "Harkonnen giàu nhờ độc quyền hương dược."
+  },
+  {
+   "ts": "0:03:04",
+   "word": "oppressor",
+   "vi": "kẻ áp bức",
+   "ctx": "Câu hỏi khép lời kể mở đầu."
+  },
+  {
+   "ts": "0:05:45",
+   "word": "treacherous",
+   "vi": "hiểm trở, phản trắc",
+   "ctx": "Phim tư liệu tả thời tiết Arrakis."
+  },
+  {
+   "ts": "0:06:32",
+   "word": "hallucinogen",
+   "vi": "chất gây ảo giác",
+   "ctx": "Hương dược với người Fremen."
+  },
+  {
+   "ts": "0:08:25",
+   "word": "herald",
+   "vi": "sứ giả",
+   "ctx": "Sứ giả của Hoàng đế tuyên đọc sắc lệnh."
+  },
+  {
+   "ts": "0:08:49",
+   "word": "steward",
+   "vi": "người quản lý thay chủ",
+   "ctx": "Vai trò của nhà Atreides trên Arrakis."
+  },
+  {
+   "ts": "0:11:15",
+   "word": "court-martial",
+   "vi": "đưa ra tòa án binh",
+   "ctx": "Duncan từ chối mang Paul theo."
+  },
+  {
+   "ts": "0:11:58",
+   "word": "omen",
+   "vi": "điềm báo",
+   "ctx": "Duncan coi giấc mơ của Paul là điềm tốt."
+  },
+  {
+   "ts": "0:13:30",
+   "word": "asset",
+   "vi": "người có ích, tài sản",
+   "ctx": "Paul xin đi Arrakis vì đã học tiếng Fremen."
+  },
+  {
+   "ts": "0:17:29",
+   "word": "penetrate",
+   "vi": "xuyên qua",
+   "ctx": "Lưỡi dao chậm xuyên qua khiên."
+  },
+  {
+   "ts": "0:22:27",
+   "word": "truthsayer",
+   "vi": "người phán chân lý (nhận biết lời nói dối)",
+   "ctx": "Chức vụ của Mohiam bên Hoàng đế."
+  },
+  {
+   "ts": "0:26:42",
+   "word": "obliteration",
+   "vi": "sự hủy diệt hoàn toàn",
+   "ctx": "Kinh chống sợ hãi."
+  },
+  {
+   "ts": "0:28:15",
+   "word": "birthright",
+   "vi": "quyền thừa kế từ khi sinh ra",
+   "ctx": "Mohiam: Paul có nhiều hơn một quyền thừa kế."
+  },
+  {
+   "ts": "0:30:05",
+   "word": "squander",
+   "vi": "phung phí",
+   "ctx": "Mohiam mong Paul không phung phí con đường đã dọn."
+  },
+  {
+   "ts": "0:37:57",
+   "word": "superstition",
+   "vi": "mê tín",
+   "ctx": "Jessica về lời tiên tri do Bene Gesserit gieo."
+  },
+  {
+   "ts": "0:41:37",
+   "word": "concealed",
+   "vi": "được giấu kín",
+   "ctx": "Jessica phát hiện vũ khí trong áo Mapes."
+  },
+  {
+   "ts": "0:47:16",
+   "word": "absolution",
+   "vi": "sự tha tội",
+   "ctx": "Leto bảo Thufir đi bắt gián điệp nếu muốn được tha."
+  },
+  {
+   "ts": "0:50:36",
+   "word": "arbitrate",
+   "vi": "phân xử, làm trọng tài",
+   "ctx": "Paul hỏi ai phân xử cuộc chuyển giao."
+  },
+  {
+   "ts": "0:54:34",
+   "word": "fief",
+   "vi": "thái ấp, đất phong",
+   "ctx": "Leto nói Arrakis là đất phong của ông."
+  },
+  {
+   "ts": "0:58:05",
+   "word": "thimbleful",
+   "vi": "lượng bằng một cái đê khâu",
+   "ctx": "Lượng nước bộ đồ chưng cất làm mất mỗi ngày."
+  },
+  {
+   "ts": "1:09:33",
+   "word": "psychoactive",
+   "vi": "tác động thần kinh",
+   "ctx": "Yueh nói về hương dược."
+  },
+  {
+   "ts": "1:39:46",
+   "word": "unquenchable",
+   "vi": "không thể dập tắt",
+   "ctx": "Thánh chiến như lửa trong thị kiến của Paul."
+  },
+  {
+   "ts": "2:14:21",
+   "word": "sanctuary",
+   "vi": "sự che chở, nơi ẩn náu",
+   "ctx": "Stilgar cho Paul được che chở."
+  },
+  {
+   "ts": "2:22:38",
+   "word": "yield",
+   "vi": "chịu thua, đầu hàng",
+   "ctx": "Paul hỏi Jamis có chịu thua không."
+  }
+ ],
+ "stats": {
+  "lines": 1300,
+  "cues": 410,
+  "dialogMin": 35.7,
+  "words": 6539,
+  "endMin": 146.9
+ }
+}

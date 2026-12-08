@@ -38,7 +38,8 @@ def main():
         path = os.path.join(ROOT, "data", f["id"] + ".json")
         d = json.load(open(path, encoding="utf-8"))
         for i, act in enumerate(d["acts"]):
-            text = "\n".join([f"Phần {NUM.get(f['part'], f['part'])}. {act['label']}. {act['title']}."]
+            prefix = f.get("audioPrefix") or f"Phần {NUM.get(f['part'], f['part'])}"
+            text = "\n".join([f"{prefix}. {act['label']}. {act['title']}."]
                              + [clean(p["html"]) for p in act["paras"]]
                              + ["Vì sao quan trọng. " + clean(act["why"])])
             out = f"audio/{f['id']}-hoi-{i+1}.mp3"

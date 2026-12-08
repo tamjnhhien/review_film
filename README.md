@@ -5,8 +5,8 @@ Thư viện tóm tắt và review phim bằng tiếng Việt, mỗi phim đọc 
 ## Cấu trúc
 
 ```
-data/films.json             danh sách phim trên kệ (thứ tự, tên ngắn, năm, loạt phim)
-data/p1.json, p2.json, …    nội dung từng phim (hồi, nhân vật, cài cắm, từ vựng, số liệu SDH…)
+data/films.json             danh sách loạt phim và phim trên kệ (thứ tự, tên ngắn, năm, loạt)
+data/<id>.json              nội dung từng phim (p1…p3 là Harry Potter, dune-2021 là Dune) (hồi, nhân vật, cài cắm, từ vựng, số liệu SDH…)
 data/series/<id>.json       trang mạch xuyên suốt của một loạt phim
 public/audio/               giọng đọc MP3 cho từng hồi
 src/content.config.ts       schema dữ liệu: build sẽ báo lỗi nếu file phim thiếu trường hoặc sai mốc
@@ -32,7 +32,7 @@ npm run build      # xuất ra dist/
 ## Thêm một phim
 
 1. Đếm số liệu: `python3 tools/srt_stats.py phim.srt --names Harry Ron … > stats.json`
-2. Tạo `data/<id>.json` theo khuôn của `data/p3.json`, thêm phim vào `data/films.json`.
+2. Tạo `data/<id>.json` theo khuôn của `data/dune-2021.json`, thêm phim vào `data/films.json`. Phim thuộc loạt mới thì khai báo loạt trong mảng `series` của file đó; trang loạt phim (`data/series/<loạt>.json`) là tùy chọn.
 3. (Tùy chọn) Tạo giọng đọc: `python3 tools/build_audio.py --model vi_VN-vais1000-medium.onnx --film <id>`
 4. Kiểm tra: `python3 tools/validate.py && npm run build`
 
