@@ -1,0 +1,46 @@
+---
+import '../styles/global.css';
+import { FILMS, url } from '../lib/site';
+
+interface Props { title: string; description: string; current?: string }
+const { title, description, current } = Astro.props;
+const shelf = [
+  ...FILMS.map(f => ({ href: url(`phim/${f.id}/`), label: `Phần ${f.part} · ${f.short} (${f.year})`, key: f.id })),
+  { href: url('loat-phim/harry-potter/'), label: 'Cả loạt', key: 'harry-potter' },
+];
+---
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:type" content="article">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap&subset=vietnamese" rel="stylesheet">
+  <script is:inline>try{if(JSON.parse(localStorage.getItem('p30.nospoil')))document.documentElement.classList.add('pre-nospoil')}catch(e){}</script>
+</head>
+<body>
+  <div id="bar"></div>
+  <div class="lib"><div class="wrap libin">
+    <div class="libl">
+      <a class="brand" href={url()}>Phim Trong 30 Phút</a>
+      <nav class="shelfnav" aria-label="Chọn phim">
+        {shelf.map(s => <a href={s.href} class:list={[{ on: s.key === current }]} aria-current={s.key === current ? 'page' : undefined}>{s.label}</a>)}
+      </nav>
+    </div>
+    <button class="switch" id="nospoil" role="switch" aria-checked="false"><i></i>Chưa xem phim</button>
+  </div></div>
+  <div class="resume" id="resume" hidden><span id="resumeText"></span><a class="go" id="resumeGo" href="#">Đọc tiếp</a><button id="resumeNo">Bỏ qua</button></div>
+  <div class="spoilbar">Đang bật chế độ <b>chưa xem phim</b>: chỉ hiện phần mở đầu, nhân vật, từ vựng và điểm số. Các hồi sau, bảng cài cắm và phần giải mã đã được ẩn.</div>
+  <slot />
+  <footer class="band"><div class="wrap">
+    <p><b style="color:#fff;font-family:Fraunces,serif;font-size:18px">Phim Trong 30 Phút</b> · Tóm tắt và nhận xét do trang tự viết, dựng từ phụ đề SDH tiếng Anh của từng phim. Số liệu đếm bằng cùng một script trên tệp phụ đề; mô tả âm thanh được tách khỏi phần thoại khi đếm. Phần 1 theo bản có cảnh bổ sung, dài khoảng 159 phút. Phim thuộc bản quyền của các chủ sở hữu.</p>
+    <p>Mã nguồn: <a href="https://github.com/tamjnhhien/review_film">github.com/tamjnhhien/review_film</a></p>
+  </div></footer>
+  <script>import '../scripts/app.ts';</script>
+</body>
+</html>

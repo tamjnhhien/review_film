@@ -1,40 +1,44 @@
 # Phim Trong 30 Phút
 
-Thư viện tóm tắt và review phim bằng tiếng Việt, mỗi phim đọc khoảng 30–40 phút, dựng từ phụ đề SDH tiếng Anh.
+Thư viện tóm tắt và review phim bằng tiếng Việt, mỗi phim đọc khoảng 30–40 phút, dựng từ phụ đề SDH tiếng Anh. Trang được dựng bằng [Astro](https://astro.build) thành HTML tĩnh và đăng lên GitHub Pages: https://tamjnhhien.github.io/review_film/
 
 ## Cấu trúc
 
 ```
-index.html            khung trang: giao diện, cách hiển thị, chuyển phim theo #p1, #p2, #loat-phim
-data/films.json       danh sách phim trên kệ
-data/p1.json, p2.json nội dung từng phim (hồi, nhân vật, cài cắm, từ vựng, số liệu SDH…)
-data/series.json      trang mạch xuyên suốt cả loạt
-audio/                giọng đọc MP3 cho từng hồi
-tools/srt_stats.py    đếm số liệu từ tệp .srt
-tools/validate.py     kiểm tra dữ liệu trước khi đưa lên
-tools/build_audio.py  tạo lại giọng đọc bằng Piper
+data/films.json             danh sách phim trên kệ (thứ tự, tên ngắn, năm, loạt phim)
+data/p1.json, p2.json, …    nội dung từng phim (hồi, nhân vật, cài cắm, từ vựng, số liệu SDH…)
+data/series/<id>.json       trang mạch xuyên suốt của một loạt phim
+public/audio/               giọng đọc MP3 cho từng hồi
+src/content.config.ts       schema dữ liệu: build sẽ báo lỗi nếu file phim thiếu trường hoặc sai mốc
+src/pages/index.astro       trang chủ (kệ phim)
+src/pages/phim/[id].astro   trang một phim → /phim/p1/
+src/pages/loat-phim/[id].astro  trang loạt phim → /loat-phim/harry-potter/
+src/layouts/Base.astro      khung chung: thanh kệ, công tắc “Chưa xem phim”, chân trang
+src/scripts/app.ts          tương tác: chế độ chưa xem phim, nhớ chỗ đọc, nghe audio
+src/styles/global.css       giao diện
+tools/srt_stats.py          đếm số liệu từ tệp .srt
+tools/validate.py           kiểm tra nhanh dữ liệu và file audio
+tools/build_audio.py        tạo giọng đọc bằng Piper
+```
+
+## Chạy trên máy
+
+```
+npm install
+npm run dev        # http://localhost:4321/review_film/
+npm run build      # xuất ra dist/
 ```
 
 ## Thêm một phim
 
 1. Đếm số liệu: `python3 tools/srt_stats.py phim.srt --names Harry Ron … > stats.json`
-2. Tạo `data/<id>.json` theo khuôn của `data/p2.json`, thêm phim vào `data/films.json`.
+2. Tạo `data/<id>.json` theo khuôn của `data/p3.json`, thêm phim vào `data/films.json`.
 3. (Tùy chọn) Tạo giọng đọc: `python3 tools/build_audio.py --model vi_VN-vais1000-medium.onnx --film <id>`
-4. Kiểm tra: `python3 tools/validate.py`
+4. Kiểm tra: `python3 tools/validate.py && npm run build`
 
-## Xem trên máy
+## Đăng trang
 
-Trang tải dữ liệu bằng `fetch`, nên cần chạy qua một máy chủ nhỏ thay vì mở thẳng tệp:
-
-```
-python3 -m http.server 8000
-```
-
-rồi mở http://localhost:8000.
-
-## Đăng lên GitHub Pages
-
-Workflow `.github/workflows/pages.yml` chạy `tools/validate.py` ở mỗi lần push và đăng trang khi nhánh `main` thay đổi. Trong Settings → Pages của repo, chọn Source là **GitHub Actions**.
+Workflow `.github/workflows/pages.yml` kiểm tra dữ liệu và dựng trang ở mọi pull request, và đăng lên GitHub Pages khi nhánh `main` thay đổi. Trong Settings → Pages của repo, Source phải là **GitHub Actions**.
 
 ## Bản quyền
 

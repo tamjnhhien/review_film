@@ -2,8 +2,10 @@
 *.srt
 *.vtt
 srt/
-# Tệp tạm
+# Tệp tạm và build
 *.wav
-index.tpl.html
+node_modules/
+dist/
+.astro/
 __pycache__/
 .DS_Store

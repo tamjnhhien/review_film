@@ -1,0 +1,1138 @@
+{
+ "id": "p3",
+ "title": "Harry Potter và Tên tù nhân ngục Azkaban",
+ "meta": "Harry Potter and the Prisoner of Azkaban · 2004 · đạo diễn Alfonso Cuarón · kịch bản Steve Kloves · nhạc John Williams",
+ "lede": "Năm thứ ba, một kẻ giết người vượt ngục để tìm Harry, và những cai ngục hút cạn hạnh phúc canh giữ quanh trường. Đây là phần đầu tiên không có Voldemort làm phản diện, và là phần đầu tiên mọi thứ người lớn kể cho Harry hóa ra đều sai.",
+ "figs": [
+  [
+   "~30 phút",
+   "thời gian đọc trang này"
+  ],
+  [
+   "1.421",
+   "câu thoại, cộng 204 mô tả âm thanh"
+  ],
+  [
+   "65 phút",
+   "có thoại trên ~142 phút phim"
+  ],
+  [
+   "9.466",
+   "từ tiếng Anh được nói ra"
+  ]
+ ],
+ "chartSub": "Chỉ đếm câu có lời; mô tả âm thanh trong ngoặc vuông được tách riêng.",
+ "chartNote": "Đỉnh 142 câu ở phút 10–20: Xe Đêm Hiệp Sĩ, Fudge và lời cảnh báo của ông Weasley. Khung thấp nhất là phút 100–110 (76 câu): người sói, hồ nước và giám ngục, gần như chỉ có âm thanh. Sau phút 130 là danh đề.",
+ "summary": [
+  "Mùa hè năm 13 tuổi, Harry lỡ tay thổi phồng cô Marge rồi bỏ nhà đi, và biết tin Sirius Black, kẻ giết người trung thành với Voldemort, vừa vượt ngục Azkaban để tìm mình. Giám ngục, những cai ngục hút cạn hạnh phúc, được cử đến canh quanh Hogwarts. Harry phản ứng với chúng mạnh hơn mọi người, vì chúng buộc cậu nghe lại tiếng thét của mẹ trong đêm bà bị giết. Thầy giáo mới, giáo sư Lupin, dạy cậu bùa Thần Hộ Mệnh để chống lại chúng.",
+  "Harry nghe lén được rằng Black là bạn thân của cha mẹ mình, là cha đỡ đầu của mình, và là người đã bán đứng họ cho Voldemort. Nhưng trong Lều Hét, sự thật đảo ngược: kẻ phản bội là Peter Pettigrew, người sống suốt mười hai năm trong hình dạng con chuột Scabbers của Ron. Pettigrew trốn thoát, Black bị bắt. Dùng chiếc Xoay Thời gian của Hermione, Harry quay ngược ba giờ để cứu cả Black lẫn con Bằng Mã Buckbeak, và hiểu ra người đã cứu mình bên hồ không phải bố, mà là chính mình."
+ ],
+ "tldr": [
+  [
+   "Thể loại",
+   "Phiêu lưu kỳ ảo, bí ẩn, du hành thời gian, phim trưởng thành"
+  ],
+  [
+   "Hợp với ai",
+   "Từ khoảng 11 tuổi; giám ngục và người sói đáng sợ hơn hai phần trước"
+  ],
+  [
+   "Cảm xúc chính",
+   "U ám, cô đơn, giận dữ, rồi nhẹ nhõm và ấm áp"
+  ],
+  [
+   "Điểm của trang này",
+   "8,5/10 · phần hay nhất trong ba phần đầu, nhưng lược bớt nhiều giải thích"
+  ]
+ ],
+ "castIntro": "Số bên phải là số lần tên nhân vật được nhắc trong thoại. Sirius được nhắc 34 lần, thêm 29 lần gọi bằng họ Black: một nhân vật gần như chỉ tồn tại qua lời đồn suốt 90 phút đầu. Hermione chỉ được gọi tên 13 lần nhưng có 51 nhãn người nói, nhiều thứ hai sau Harry. Tên diễn viên lấy từ thông tin phim, không có trong phụ đề.",
+ "plotIntro": "Mốc thời gian lấy từ phụ đề SDH (giờ:phút). Phần này chia 12 hồi: hồi 11 là cùng một đêm được kể lại lần thứ hai. Nhãn <span class=\"vis\">ngoài phụ đề</span> đánh dấu chi tiết lấy từ hình ảnh hoặc hiểu biết về phim chứ không có trong lời thoại; bấm vào nhãn để xem chi tiết đó là gì.",
+ "acts": [
+  {
+   "label": "Hồi 1",
+   "from": "00:00",
+   "to": "00:08",
+   "fromMin": 0,
+   "toMin": 8,
+   "color": "#8f6bb0",
+   "name": "Dì Marge",
+   "title": "Phép thuật dưới tấm chăn và người dì bay lên trời",
+   "paras": [
+    {
+     "ts": "00:00",
+     "html": "Phim mở bằng một hình ảnh lạ: Harry, giờ đã 13 tuổi, trùm chăn kín đầu trong phòng ngủ ở Privet Drive, thì thầm <i>Lumos Maxima</i> để cây đũa sáng lên, lén học phép thuật trong đêm. Lần đầu tiên Harry phạm luật một cách có ý thức, không phải do tai nạn."
+    },
+    {
+     "ts": "00:01",
+     "html": "Cô Marge, em gái dượng Vernon, đến chơi cùng con chó Ripper. Harry nhờ dượng ký giấy cho phép đi làng Hogsmeade; dượng hứa “để sau, nếu mày ngoan”. Trong bữa tối, Marge rót rượu cho chó, chê Harry được nhà Dursley “tử tế giữ lại”, nói đứa trẻ như vậy nên vào trại mồ côi, rằng Harry học ở một trường cho “trường hợp vô vọng” và đáng bị đánh roi. Harry nén giận."
+    },
+    {
+     "ts": "00:03",
+     "html": "Rồi Marge bắt đầu nói về cha mẹ Harry: bố cậu thất nghiệp, chắc là kẻ nghiện rượu. Harry cãi lại. Marge tiếp tục: mọi chuyện là do người mẹ, “con chó cái hỏng thì chó con cũng hỏng”. Harry hét lên bảo bà im. Ly rượu trong tay Marge vỡ tan, và người bà bắt đầu phồng lên như quả bóng, cúc áo bật tung, bay lơ lửng khỏi nhà ra bầu trời đêm, dượng Vernon bám theo không kịp."
+    },
+    {
+     "ts": "00:06",
+     "html": "Dượng Vernon đòi Harry đưa Marge xuống. Harry đáp: bà ta đáng bị như vậy. Cậu chĩa đũa vào dượng, nói chỗ nào cũng tốt hơn chỗ này, kéo rương bỏ đi trong đêm."
+    },
+    {
+     "ts": "00:07",
+     "html": "Ngồi một mình bên đường, Harry nghe tiếng động trong bụi rậm và thấy một đôi mắt, một bóng chó đen khổng lồ đang gầm gừ, ngay trước khi một chiếc xe buýt ba tầng màu tím lao tới.",
+     "vis": "Con chó đen trong bụi rậm chỉ thấy trên hình; phụ đề SDH chỉ ghi tiếng cành gãy và tiếng gầm gừ."
+    }
+   ],
+   "why": "Phần 3 mở bằng một Harry khác hẳn: tức giận, chủ động dùng phép, bỏ nhà đi. Phim báo trước đây là năm cậu bắt đầu trưởng thành, và đặt ngay từ phút thứ bảy một chi tiết then chốt mà khán giả chưa đủ dữ kiện để hiểu: con chó đen.",
+   "audio": "audio/p3-hoi-1.mp3"
+  },
+  {
+   "label": "Hồi 2",
+   "from": "00:08",
+   "to": "00:19",
+   "fromMin": 8,
+   "toMin": 19,
+   "color": "#c8322a",
+   "name": "Xe Đêm, Sirius Black",
+   "title": "Xe Đêm Hiệp Sĩ và kẻ vượt ngục",
+   "paras": [
+    {
+     "ts": "00:08",
+     "html": "Xe Đêm Hiệp Sĩ là phương tiện cấp cứu cho phù thủy bị kẹt lại. Anh soát vé Stan Shunpike kéo Harry lên, tài xế Ernie lái như điên qua các con phố London, len giữa hai xe buýt hai tầng, còn một cái đầu teo treo trước kính lái liên tục bình luận. Harry tránh nói tên thật."
+    },
+    {
+     "ts": "00:10",
+     "html": "Trên tờ Nhật báo Tiên tri, một người đàn ông tóc rối gào thét trong ảnh động. Stan giải thích: đó là Sirius Black, kẻ giết người, bị giam ở Azkaban, và là người đầu tiên vượt ngục thành công. Hắn từng là kẻ ủng hộ trung thành của Kẻ-Mà-Ai-Cũng-Biết-Là-Ai-Đấy."
+    },
+    {
+     "ts": "00:12",
+     "html": "Ở quán Cái Vạc Lủng, Bộ trưởng Fudge đích thân chờ Harry. Ông báo cô Marge đã được tìm thấy đang bay quanh một ống khói gần Sheffield, đã được xì hơi và xóa trí nhớ. Harry ngạc nhiên vì không bị phạt; Fudge nói Bộ không gửi người vào Azkaban chỉ vì thổi phồng dì mình, nhưng bỏ chạy giữa lúc có kẻ giết người đang lẩn trốn là rất vô trách nhiệm. Khi Harry hỏi Black liên quan gì đến mình, Fudge lúng túng chối, và dặn Harry đừng đi lang thang."
+    },
+    {
+     "ts": "00:16",
+     "html": "Sáng hôm sau, gia đình Weasley từ Ai Cập trở về. Ron và Hermione cãi nhau vì con mèo Crookshanks của Hermione cứ rình con chuột Scabbers của Ron. Ông Arthur Weasley gọi Harry ra riêng, nói điều Bộ không muốn cậu biết: Sirius Black vẫn trung thành với Voldemort, coi Harry là chướng ngại duy nhất ngăn chủ nhân trở lại, và hắn vượt ngục để tìm Harry. Ông bắt Harry hứa không đi tìm Black. Harry hỏi lại: sao cháu lại đi tìm người muốn giết mình?"
+    }
+   ],
+   "why": "Hồi này dựng phản diện của năm bằng ba lớp tin đồn: lời Stan, sự lúng túng của Fudge, lời cảnh báo của ông Weasley. Không ai tận mắt thấy Black làm gì. Khán giả được dẫn tới cùng một kết luận như cả thế giới phù thủy.",
+   "audio": "audio/p3-hoi-2.mp3"
+  },
+  {
+   "label": "Hồi 3",
+   "from": "00:19",
+   "to": "00:28",
+   "fromMin": 19,
+   "toMin": 28,
+   "color": "#e0884a",
+   "name": "Giám ngục trên tàu",
+   "title": "Cái lạnh trên chuyến tàu",
+   "paras": [
+    {
+     "ts": "00:19",
+     "html": "Trên tàu tốc hành, bộ ba ngồi cùng toa với một người đàn ông ngủ gục, áo quần sờn cũ. Hermione biết tên ông: giáo sư R.J. Lupin, vì tên viết trên vali. Harry kể chuyện Sirius Black cho hai bạn; Ron an ủi theo kiểu của Ron: chưa ai từng vượt ngục Azkaban, và hắn là kẻ điên giết người."
+    },
+    {
+     "ts": "00:20",
+     "html": "Tàu dừng đột ngột giữa mưa bão. Cửa sổ đóng băng, đèn tắt. Một sinh vật trùm áo choàng đen trôi vào toa, và Harry nghe tiếng hơi thở rít lên, rồi một tiếng phụ nữ thét. Cậu ngất đi. Lupin thức dậy, xua sinh vật bằng một luồng sáng bạc.",
+     "vis": "Luồng sáng bạc của Lupin chỉ thấy trên hình; phụ đề SDH ghi tiếng hơi thở và tiếng phụ nữ thét."
+    },
+    {
+     "ts": "00:22",
+     "html": "Khi tỉnh lại, Lupin đưa Harry sô-cô-la, giải thích đó là giám ngục, cai ngục của Azkaban, đang lục soát tàu tìm Black. Ron và Hermione không ngất; Ron chỉ thấy như mình sẽ không bao giờ vui được nữa. Harry hỏi ai đã hét. Hermione nói: không ai hét cả, Harry."
+    },
+    {
+     "ts": "00:24",
+     "html": "Tiệc khai giảng: Dumbledore giới thiệu Lupin dạy Phòng chống Nghệ thuật Hắc ám, và Hagrid lên làm giáo viên Chăm sóc Sinh vật Huyền bí. Rồi cụ báo tin xấu: theo yêu cầu của Bộ, giám ngục sẽ canh mọi lối vào trường cho đến khi bắt được Black. Chúng không phân biệt kẻ bị săn với kẻ cản đường, và bản chất của chúng không biết tha thứ. Cụ kết thúc bằng một câu sẽ thành chìa khóa của năm học: hạnh phúc có thể tìm thấy ngay cả trong thời khắc tối tăm nhất, nếu người ta nhớ bật đèn lên.",
+     "vis": "Đây cũng là phần đầu tiên Michael Gambon đóng Dumbledore; thông tin diễn viên không có trong phụ đề."
+    }
+   ],
+   "why": "Phim giới thiệu mối đe dọa thật của phần này không phải là Black mà là giám ngục: một thứ hút hết hạnh phúc. Tiếng phụ nữ thét mà chỉ Harry nghe được là câu đố cảm xúc sẽ được giải ở hồi 5.",
+   "audio": "audio/p3-hoi-3.mp3"
+  },
+  {
+   "label": "Hồi 4",
+   "from": "00:28",
+   "to": "00:40",
+   "fromMin": 28,
+   "toMin": 40,
+   "color": "#d6b23a",
+   "name": "Trelawney, Buckbeak",
+   "title": "Lá trà, Bằng Mã và vết cào",
+   "paras": [
+    {
+     "ts": "00:29",
+     "html": "Giáo sư Trelawney dạy môn Tiên tri trong một căn phòng đầy khói hương. Bà phán ngay bà nội Neville sắp gặp chuyện, rồi đọc cốc trà của Harry và kinh hãi: cậu có Hung Tinh, một con chó ma khổng lồ, điềm báo cái chết. Hermione khinh môn Tiên tri là mơ hồ. Ron để ý điều lạ: lịch học của Hermione có hai lớp cùng giờ, và cô cứ xuất hiện như từ hư không."
+    },
+    {
+     "ts": "00:32",
+     "html": "Buổi học đầu tiên của Hagrid: cuốn sách Quái vật cắn người nếu không vuốt gáy nó, và con vật chính là Buckbeak, một con Bằng Mã nửa ngựa nửa đại bàng. Hagrid dặn Bằng Mã rất kiêu hãnh: phải cúi chào và chờ nó chào lại. Harry làm đúng, được chạm vào nó, rồi được cưỡi nó bay một vòng trên mặt hồ, khoảnh khắc tự do hiếm hoi của cậu trong năm."
+    },
+    {
+     "ts": "00:38",
+     "html": "Draco Malfoy bước tới không cúi chào, gọi Buckbeak là “đồ súc vật xấu xí”. Buckbeak cào vào tay cậu ta. Draco gào như sắp chết, dọa “bố tao sẽ biết chuyện này”. Mấy ngày sau, Draco khoe vết thương với cả sảnh; tin đồn lan ra rằng bố cậu ta đang rất giận."
+    },
+    {
+     "ts": "00:39",
+     "html": "Seamus báo Black bị nhìn thấy ở Dufftown, không xa trường. Ai đó nói giám ngục canh mọi lối vào; người khác đáp Black đã lọt qua chúng một lần, bắt hắn chẳng khác gì bắt khói bằng tay không."
+    }
+   ],
+   "why": "Ba tuyến phụ được gieo trong một hồi: Hung Tinh (con chó đen), lịch học bất khả của Hermione, và vụ Buckbeak. Cả ba đều hội tụ ở đêm cuối phim.",
+   "audio": "audio/p3-hoi-4.mp3"
+  },
+  {
+   "label": "Hồi 5",
+   "from": "00:40",
+   "to": "00:52",
+   "fromMin": 40,
+   "toMin": 52,
+   "color": "#4f9a83",
+   "name": "Ông Kẹ, Bà Béo",
+   "title": "Ông Kẹ, tiếng thét và bức chân dung bị rạch",
+   "paras": [
+    {
+     "ts": "00:40",
+     "html": "Lupin dạy cả lớp đối phó với Ông Kẹ, sinh vật đổi hình thành thứ người nhìn sợ nhất. Câu thần chú <i>Riddikulus</i> chỉ là một nửa; thứ thật sự tiêu diệt Ông Kẹ là tiếng cười. Neville sợ nhất thầy Snape, nên tưởng tượng Snape mặc quần áo của bà nội mình. Ron biến con nhện khổng lồ thành nhện đi giày trượt patin. Đến lượt Harry, Ông Kẹ biến thành giám ngục, và Lupin vội chen vào chắn trước khi cả lớp kịp thấy hình dạng nỗi sợ của chính ông.",
+     "vis": "Hình dạng mà Ông Kẹ biến thành (Snape mặc váy, nhện đi giày trượt, giám ngục, vầng trăng tròn trước mặt Lupin) đều là hình ảnh; phụ đề chỉ có tiếng cười và câu thần chú."
+    },
+    {
+     "ts": "00:44",
+     "html": "Hogsmeade: McGonagall không cho Harry đi vì không có giấy ký. Ở lại trường, Harry hỏi Lupin vì sao bị cản trước Ông Kẹ. Lupin tưởng nó sẽ thành Voldemort; Harry nói cậu đã nghĩ đến giám ngục. Lupin khen: điều cậu sợ nhất chính là nỗi sợ. Ông giải thích giám ngục buộc ta sống lại ký ức tồi tệ nhất. Harry nhận ra tiếng thét là của mẹ mình, vào đêm bà bị giết."
+    },
+    {
+     "ts": "00:46",
+     "html": "Lupin kể ông quen Lily: bà tốt bụng, nhìn thấy vẻ đẹp ở những người không thấy được nó trong chính mình; còn James thì “có khiếu gây rắc rối”, và nghe nói Harry thừa hưởng khiếu đó. Harry giống họ hơn cậu biết."
+    },
+    {
+     "ts": "00:47",
+     "html": "Đêm đó, bức chân dung Bà Béo canh cửa tháp Gryffindor bị rạch nát. Bà trốn sang một bức tranh khác, run rẩy: kẻ đó có đôi mắt của quỷ, linh hồn tối như cái tên của hắn: Sirius Black. Cả trường ngủ trong Đại Sảnh Đường. Snape nói với Dumbledore rằng hắn từng phản đối việc bổ nhiệm một giáo sư nào đó; Dumbledore cắt lời: không giáo sư nào trong lâu đài giúp Black vào được."
+    }
+   ],
+   "why": "Bài học Ông Kẹ là bài học của cả phim: thứ chiến thắng nỗi sợ không phải sức mạnh mà là tiếng cười, và sau này là ký ức hạnh phúc. Câu nói dở dang của Snape cũng là manh mối công bằng đầu tiên về Lupin.",
+   "audio": "audio/p3-hoi-5.mp3"
+  },
+  {
+   "label": "Hồi 6",
+   "from": "00:52",
+   "to": "00:59",
+   "fromMin": 52,
+   "toMin": 59,
+   "color": "#3f7ec2",
+   "name": "Người sói, cú ngã",
+   "title": "Bài về người sói và cú rơi từ trên mây",
+   "paras": [
+    {
+     "ts": "00:52",
+     "html": "Lupin vắng mặt; Snape dạy thay, nói thầy “không thể dạy lúc này”, và bỏ qua giáo trình để học thẳng trang 394: người sói. Hermione giải thích khác biệt giữa Hóa thú sư (người chọn biến thành con vật) và người sói (không có lựa chọn, mỗi đêm trăng tròn quên mất mình là ai). Snape gọi cô là kẻ biết tuốt khó chịu, trừ điểm và giao bài luận về cách nhận biết người sói."
+    },
+    {
+     "ts": "00:54",
+     "html": "Trận Quidditch giữa cơn bão: Harry đuổi theo quả Snitch vào trong mây đen, thấy bóng con chó đen trên khán đài, rồi giám ngục tràn vào sân. Cậu ngất và rơi từ độ cao cả trăm bộ; Dumbledore làm chậm cú rơi bằng phép thuật. Cây chổi Nimbus bay vào cây Liễu Roi và bị đập nát. Gryffindor thua.",
+     "vis": "Con chó đen trên khán đài và cây chổi vỡ vụn là hình ảnh; phụ đề chỉ nhắc chổi bị bay vào cây Liễu Roi."
+    },
+    {
+     "ts": "00:57",
+     "html": "Lupin trở lại, xanh xao. Harry hỏi vì sao giám ngục ảnh hưởng cậu hơn người khác. Lupin trả lời: không phải vì cậu yếu, mà vì trong quá khứ cậu có những nỗi kinh hoàng thật sự mà bạn bè không thể tưởng tượng. Harry xin được học cách chống lại chúng; Lupin hứa sẽ dạy sau kỳ nghỉ."
+    }
+   ],
+   "why": "Bài luận của Snape là một manh mối đặt ngay giữa phim, công khai đến mức trơ trẽn. Hermione là người duy nhất làm bài tập đến nơi đến chốn, và cô sẽ là người duy nhất đoán ra.",
+   "audio": "audio/p3-hoi-6.mp3"
+  },
+  {
+   "label": "Hồi 7",
+   "from": "00:59",
+   "to": "01:07",
+   "fromMin": 59,
+   "toMin": 67,
+   "color": "#6b78d6",
+   "name": "Bản đồ, Ba Cây Chổi",
+   "title": "Bản đồ Đạo tặc và điều nghe lén ở quán Ba Cây Chổi",
+   "paras": [
+    {
+     "ts": "00:59",
+     "html": "Fred và George kéo Harry vào một phòng trống và tặng cậu “bí quyết thành công” của họ: một tấm giấy da trắng trơn. Chạm đũa và nói “Tôi long trọng thề rằng tôi đang mưu chuyện xấu”, tấm giấy hiện ra bản đồ Hogwarts, ghi tên mọi người đang ở đâu, từng phút một. Người tạo ra nó ký tên Mơ Mộng, Đuôi Trùn, Chân Nhồi Bông và Gạc Nai. Bảy lối bí mật ra khỏi lâu đài, trong đó có lối qua tượng bà phù thủy một mắt tới tiệm kẹo Công Tước Mật. Xong việc phải nói “Hoàn tất trò quậy phá” để xóa bản đồ."
+    },
+    {
+     "ts": "01:01",
+     "html": "Ở Hogsmeade, trùm áo tàng hình, Harry trêu Draco bên Lều Hét (ngôi nhà “ma ám nhất nước Anh”) sau khi Draco lại gọi Hermione là Máu bùn: những quả cầu tuyết vô hình bay vào bọn Slytherin."
+    },
+    {
+     "ts": "01:03",
+     "html": "Theo chân McGonagall, Hagrid và Fudge vào quán Ba Cây Chổi, Harry nghe được bí mật mà người lớn giấu: khi cha mẹ Harry đi trốn, Sirius Black là một trong số ít người biết chỗ, và hắn đã báo cho Voldemort. Hắn còn giết Peter Pettigrew, một người bạn chạy theo ông James, chỉ để lại một ngón tay. Và điều tệ nhất: Black là cha đỡ đầu của Harry."
+    },
+    {
+     "ts": "01:06",
+     "html": "Trong tuyết, Hermione và Ron tìm thấy Harry đang khóc. Cậu nói ông ta là bạn của họ, và đã phản bội họ. Lần đầu tiên trong loạt phim, Harry nói muốn giết một người: khi Black tìm đến, cậu sẽ sẵn sàng."
+    }
+   ],
+   "why": "Bản đồ là công cụ quan trọng nhất của phim: nó không biết nói dối. Còn đoạn nghe lén là đỉnh cao của sự đánh lừa: mọi người lớn đáng tin đều kể cùng một câu chuyện sai. Phim đẩy Harry đến chỗ muốn trả thù để hồi cuối có thể thử thách đúng điều đó.",
+   "audio": "audio/p3-hoi-7.mp3"
+  },
+  {
+   "label": "Hồi 8",
+   "from": "01:07",
+   "to": "01:20",
+   "fromMin": 67,
+   "toMin": 80,
+   "color": "#b0447e",
+   "name": "Thần Hộ Mệnh",
+   "title": "Thần Hộ Mệnh, bản án và cái tên trên bản đồ",
+   "paras": [
+    {
+     "ts": "01:07",
+     "html": "Lupin dạy Harry bùa Thần Hộ Mệnh (<i>Expecto Patronum</i>), một lá chắn mà giám ngục sẽ ăn thay cho người niệm. Muốn bùa có tác dụng phải nghĩ đến một ký ức thật hạnh phúc, thật mạnh. Ký ức lần đầu cưỡi chổi không đủ; Harry ngất trước Ông Kẹ đóng vai giám ngục. Lần thứ hai cậu chọn một ký ức “không hẳn là hạnh phúc”: gương mặt cha mẹ đang nói chuyện với cậu. Cậu không chắc đó có phải ký ức thật không, nhưng đó là thứ tốt nhất cậu có. Một luồng sáng bạc bật ra. Lupin nói James chắc cũng phải chịu thua cậu."
+    },
+    {
+     "ts": "01:12",
+     "html": "Ron tuyên bố con mèo của Hermione đã ăn mất Scabbers; hai người lại cãi nhau. Hagrid về sau buổi điều trần: Lucius Malfoy đã thuyết phục Ủy ban Xử lý Sinh vật Nguy hiểm rằng Buckbeak là sát thủ. Bằng Mã bị kết án tử."
+    },
+    {
+     "ts": "01:14",
+     "html": "Đêm khuya, Harry mở bản đồ và thấy một cái tên đi lại trong lâu đài: Peter Pettigrew, người được cho là đã chết. Đuổi theo dấu chân, cậu đụng Snape. Snape mỉa cậu kiêu ngạo y như bố, bắt cậu lộn túi, ra lệnh cho tấm giấy “tiết lộ bí mật”. Bản đồ đáp lại bằng một lời chào xấc xược: các ông Mơ Mộng, Đuôi Trùn, Chân Nhồi Bông, Gạc Nai đề nghị giáo sư Snape đừng chõ cái mũi to vào chuyện người khác."
+    },
+    {
+     "ts": "01:16",
+     "html": "Lupin xuất hiện, nói đó chỉ là món đồ đùa của tiệm Zonko, rồi lấy bản đồ đi. Ở văn phòng, ông nghiêm khắc chưa từng thấy: trong tay Sirius Black, tấm bản đồ này là tấm bản đồ dẫn đến Harry; cha mẹ cậu đã hy sinh để cứu cậu, lang thang khi có kẻ giết người là cách đền ơn tồi tệ. Trước khi ra về, Harry nói bản đồ chắc không phải lúc nào cũng đúng, vì nó vừa hiện tên một người đã chết: Peter Pettigrew. Lupin sững lại: không thể nào."
+    }
+   ],
+   "why": "Phim cho Harry vũ khí cảm xúc (Thần Hộ Mệnh) và manh mối logic (cái tên trên bản đồ) trong cùng một hồi. Lupin nhận ra bản đồ ngay lập tức, nhưng phim không nói vì sao, đó là một câu hỏi để ngỏ cho người xem tinh ý.",
+   "audio": "audio/p3-hoi-8.mp3"
+  },
+  {
+   "label": "Hồi 9",
+   "from": "01:20",
+   "to": "01:30",
+   "fromMin": 80,
+   "toMin": 90,
+   "color": "#2f8f9d",
+   "name": "Lời tiên tri, cây Liễu",
+   "title": "Lời tiên tri thật duy nhất và cú lôi xuống gốc cây",
+   "paras": [
+    {
+     "ts": "01:20",
+     "html": "Trong giờ nhìn quả cầu pha lê, Trelawney chê Hermione có “trái tim khô như sách”. Hermione bỏ ra khỏi lớp. Khi Harry quay lại một mình, Trelawney bỗng đổ người, giọng biến thành một giọng khác hẳn: đêm nay, kẻ phản bội bạn bè, trái tim mục rữa vì tội giết người, sẽ thoát xiềng; máu vô tội sẽ đổ; tôi tớ và chủ nhân sẽ đoàn tụ. Tỉnh lại, bà không nhớ gì."
+    },
+    {
+     "ts": "01:23",
+     "html": "Trên đường xuống chòi Hagrid xem cuộc hành quyết Buckbeak, Draco chế giễu. Hermione chĩa đũa vào cổ cậu ta, rồi đổi ý và đấm thẳng vào mặt. Draco bỏ chạy. Ron: “Không phải tốt, mà là tuyệt.”"
+    },
+    {
+     "ts": "01:24",
+     "html": "Trong chòi, Hagrid không cho bọn trẻ ở lại xem. Ông tìm thấy Scabbers trong một cái bình: con chuột vẫn còn sống. Một hòn đá bay vào đầu Harry qua cửa sổ, không biết từ đâu. Dumbledore, Fudge và đao phủ đã đến. Ba đứa lẻn ra cửa sau; Hermione thoáng thấy “cái gì đó” rồi lắc đầu. Từ trên đồi, họ nghe tiếng rìu và Hermione bật khóc.",
+     "vis": "Cảnh rìu bổ xuống chỉ có tiếng; phim cố ý không cho thấy Buckbeak, và phụ đề chỉ ghi tiếng quạ kêu."
+    },
+    {
+     "ts": "01:27",
+     "html": "Scabbers cắn Ron và chạy thoát. Ron đuổi theo, đến gần cây Liễu Roi, và một con chó đen khổng lồ lao ra, ngoạm chân Ron lôi vào một cái hang dưới gốc cây. Harry và Hermione né những cành cây quất tới, trượt xuống theo."
+    }
+   ],
+   "why": "Lời tiên tri của Trelawney là bản tóm tắt của đêm cuối, nói trước bằng ngôn ngữ mà người xem chỉ hiểu khi đã xem xong. Còn hòn đá và cái bóng Hermione thoáng thấy là hai quả mìn hẹn giờ mà phim sẽ kích nổ ở hồi 11.",
+   "audio": "audio/p3-hoi-9.mp3"
+  },
+  {
+   "label": "Hồi 10",
+   "from": "01:30",
+   "to": "01:47",
+   "fromMin": 90,
+   "toMin": 107,
+   "color": "#9b6b3a",
+   "name": "Lều Hét, hồ nước",
+   "title": "Bốn người bạn trong Lều Hét",
+   "paras": [
+    {
+     "ts": "01:30",
+     "html": "Đường hầm dẫn đến Lều Hét. Ron nằm đó với cái chân gãy và nói con chó chính là hắn: Sirius Black là Hóa thú sư. Black bước ra, tóc rối, gầy như bộ xương. Harry lao vào hắn; Black bảo đêm nay chỉ một người sẽ chết. Rồi Lupin xông vào, giải giới Harry, và ôm chầm lấy Black như người bạn cũ. Hermione hét lên: thầy là người sói, đó là lý do thầy nghỉ dạy, em đã biết từ bài luận của Snape. Lupin khen cô là phù thủy sáng dạ nhất cùng tuổi mà ông từng gặp."
+    },
+    {
+     "ts": "01:32",
+     "html": "Lupin xin một phút để Harry biết sự thật: kẻ phản bội cha mẹ Harry không phải Black, mà là Peter Pettigrew, người còn sống và đang ở trong phòng này. Snape xông vào, đắc thắng vì bắt được Lupin giúp bạn vào lâu đài, đe dọa giao Black cho giám ngục hôn. Harry giải giới Snape, hất văng ông vào tường."
+    },
+    {
+     "ts": "01:34",
+     "html": "Black và Lupin giải thích: con chuột Scabbers đã ở nhà Weasley mười hai năm, một con chuột sống lâu bất thường, và mất một ngón chân. Thứ duy nhất tìm thấy của Pettigrew là một ngón tay; hắn tự chặt nó để mọi người tưởng mình đã chết, rồi biến thành chuột. Phép của Black và Lupin buộc Scabbers hiện nguyên hình: một người đàn ông thấp bé, quỳ lạy van xin. Pettigrew nói hắn không cố ý, rằng Chúa tể Hắc ám có những vũ khí khủng khiếp; Black đáp: lẽ ra ngươi phải chết chứ đừng phản bội bạn bè."
+    },
+    {
+     "ts": "01:36",
+     "html": "Black và Lupin định giết Pettigrew. Harry chặn lại: đưa hắn về lâu đài, để giám ngục xử. Cậu không nghĩ bố cậu muốn những người bạn thân nhất trở thành kẻ giết người. Và nếu Pettigrew chết, sự thật chết theo hắn; còn sống, Black sẽ được tự do. Trên đường ra, Black kể ông là cha đỡ đầu của Harry và ngỏ ý: nếu Harry muốn một mái nhà khác…"
+    },
+    {
+     "ts": "01:39",
+     "html": "Mây tan, trăng tròn hiện ra. Lupin quên uống thuốc. Ông biến thành người sói; Pettigrew giật đũa, hóa chuột trốn thoát. Black hóa chó đánh nhau với người sói để bảo vệ bọn trẻ. Bên bờ hồ, hàng trăm giám ngục vây lấy Black và Harry. Harry cố gắng niệm Thần Hộ Mệnh nhưng không đủ sức. Trước khi ngất, cậu thấy bên kia hồ một bóng người niệm ra một luồng sáng xua tan tất cả."
+    },
+    {
+     "ts": "01:45",
+     "html": "Harry tỉnh dậy trong bệnh thất, tin rằng người ở bên kia hồ là bố mình. Black đã bị bắt, giam trên đỉnh tháp, sắp chịu Nụ hôn Giám ngục: bị hút mất linh hồn. Dumbledore tin bọn trẻ nhưng nói lời ba đứa trẻ 13 tuổi không thuyết phục được ai. Cụ nói thời gian là thứ bí ẩn, mạnh mẽ và nguy hiểm khi bị can thiệp, chỉ Black đang ở đâu, dặn Hermione phải trở về trước tiếng chuông cuối cùng, gợi ý “lần theo bước chân của mình”, và nói nếu thành công, hơn một sinh mạng vô tội có thể được cứu."
+    }
+   ],
+   "why": "Hồi dài nhất phim đảo ngược toàn bộ những gì người xem tin từ hồi 2. Điểm then chốt không phải màn lật mặt, mà là lựa chọn của Harry: tha cho kẻ đã phản bội cha mẹ mình. Lòng thương xót đó có cái giá ngay lập tức: Pettigrew trốn thoát.",
+   "audio": "audio/p3-hoi-10.mp3"
+  },
+  {
+   "label": "Hồi 11",
+   "from": "01:47",
+   "to": "02:05",
+   "fromMin": 107,
+   "toMin": 125,
+   "color": "#5e8a3a",
+   "name": "Xoay Thời gian",
+   "title": "Ba vòng quay ngược",
+   "paras": [
+    {
+     "ts": "01:47",
+     "html": "Hermione vòng sợi dây chuyền qua cổ cả hai và xoay ba lần. Thời gian chạy ngược. Đó là chiếc Xoay Thời gian McGonagall đưa cho cô từ đầu năm, cách cô có mặt ở hai lớp cùng lúc. Bây giờ là 7 giờ 30: họ thấy chính mình đi xuống chòi Hagrid, thấy Hermione đấm Draco. “Cú đấm hay đấy.” “Cảm ơn.”"
+    },
+    {
+     "ts": "01:50",
+     "html": "Buckbeak vẫn còn sống: hóa ra hơn một sinh mạng vô tội là ý này. Harry muốn xông vào chòi bắt Pettigrew; Hermione ngăn lại, những phù thủy can thiệp vào thời gian gặp chuyện khủng khiếp, và họ không được để ai nhìn thấy. Chính Hermione ném hòn đá vào đầu Harry quá khứ, để ba đứa trong chòi chú ý. Cô cũng tự hỏi tóc mình nhìn từ sau có thật như vậy không, và bẻ cành cây khiến Hermione quá khứ quay lại nhìn."
+    },
+    {
+     "ts": "01:52",
+     "html": "Trong lúc Dumbledore câu giờ (đòi ký tên vì “tên tôi dài lắm”, chỉ cho Fudge xem vườn dâu), Harry dụ Buckbeak đi bằng một con chồn chết. Fudge quay lại thì con Bằng Mã đã biến mất. Dumbledore nhắc rằng Hagrid luôn ở cùng họ, không thể là người thả nó."
+    },
+    {
+     "ts": "01:56",
+     "html": "Từ bìa rừng, họ nhìn lại đêm cũ. Harry thú nhận cậu tin người đã cứu mình bên hồ là bố. Hermione nhẹ nhàng nhắc bố cậu đã mất. Harry chạy ra bờ hồ chờ bố xuất hiện, nhìn giám ngục bủa vây chính mình và Black. Không ai đến. Hermione nói: cả hai sắp chết. Harry hiểu ra, bước lên và niệm <i>Expecto Patronum</i>. Một con hươu bạc lao qua mặt hồ, đánh tan hàng trăm giám ngục.",
+     "vis": "Hình dạng con hươu đực của Thần Hộ Mệnh chỉ thấy trên hình; phim không giải thích mối liên hệ với cái tên Gạc Nai."
+    },
+    {
+     "ts": "02:02",
+     "html": "Harry nói với Hermione: người cậu thấy không phải bố mà là chính cậu. Cậu biết mình làm được vì cậu đã làm được rồi. Hermione: không hiểu. Họ cưỡi Buckbeak bay lên tháp, phá khóa cứu Black. Black nói ông sẽ luôn biết ơn, rằng Harry thuộc về nơi này, và những người yêu ta không bao giờ thật sự rời xa ta, ta luôn tìm thấy họ trong tim. Ông bay đi trên lưng Bằng Mã."
+    },
+    {
+     "ts": "02:05",
+     "html": "Tiếng chuông cuối vang lên. Hai đứa chạy về bệnh thất kịp lúc Dumbledore khóa cửa: “Thành công chứ?” Ron, chân bó bột, ngơ ngác vì vừa thấy Harry ở chỗ này rồi lại ở chỗ kia. Hermione đáp bằng chính câu đầu năm: sao một người có thể ở hai nơi cùng lúc được?"
+    }
+   ],
+   "why": "Hồi Xoay Thời gian là cấu trúc táo bạo nhất loạt phim: không có thêm thông tin mới, chỉ là xem lại 20 phút trước từ một góc khác, và mọi chi tiết vô lý ở hồi 9 và 10 bỗng có nghĩa. Bài học kép: không ai đến cứu Harry, người cứu cậu là chính cậu.",
+   "audio": "audio/p3-hoi-11.mp3"
+  },
+  {
+   "label": "Hồi 12",
+   "from": "02:05",
+   "to": "02:10",
+   "fromMin": 125,
+   "toMin": 170,
+   "color": "#c65aa0",
+   "name": "Kết",
+   "title": "Lá đơn từ chức và cây Tia Chớp",
+   "paras": [
+    {
+     "ts": "02:06",
+     "html": "Harry đến văn phòng Lupin. Ông đang thu dọn: ông xin từ chức vì có người “lỡ” tiết lộ ông là người sói, và sáng mai phụ huynh sẽ không muốn ông dạy con họ. Harry buồn vì mọi chuyện chẳng thay đổi gì, Pettigrew đã trốn. Lupin bảo: nó thay đổi mọi thứ. Con đã tìm ra sự thật, đã cứu một người vô tội. Ông trả lại tấm bản đồ, và chia tay bằng câu “Hoàn tất trò quậy phá”.",
+     "vis": "Phim không nói ai đã tiết lộ; trong truyện gốc đó là Snape."
+    },
+    {
+     "ts": "02:08",
+     "html": "Trong phòng sinh hoạt chung, bạn bè vây quanh một món quà không tên gửi cho Harry: cây chổi Tia Chớp, chổi nhanh nhất thế giới, kèm một chiếc lông chim. Harry bay vút lên trời, và phim dừng lại ở gương mặt cậu cười lớn.",
+     "vis": "Chiếc lông chim Bằng Mã kèm cây chổi là hình ảnh; phụ đề không nói người gửi là Sirius."
+    },
+    {
+     "ts": "02:09",
+     "html": "Ngay trước danh đề, Harry thắp đũa bằng <i>Lumos</i> và nói lời thề của tấm bản đồ. Sau danh đề, cậu khép phim bằng “Hoàn tất trò quậy phá”, rồi <i>Nox</i>: ánh sáng tắt."
+    }
+   ],
+   "why": "Phần 3 là phần duy nhất không có tiệc cuối năm, không có Cúp Nhà, không có Voldemort. Nó kết thúc bằng một món quà từ người cha đỡ đầu và một tiếng cười. Phim mở bằng Harry lén thắp đũa dưới chăn và đóng bằng Harry tắt đũa: một vòng khép kín về tuổi mới lớn.",
+   "audio": "audio/p3-hoi-12.mp3"
+  }
+ ],
+ "spoilerFrom": 7,
+ "bins": [
+  86,
+  142,
+  95,
+  123,
+  133,
+  105,
+  126,
+  117,
+  88,
+  136,
+  76,
+  102,
+  90
+ ],
+ "sdh": {
+  "title": "Một bộ phim kể bằng âm thanh",
+  "intro": [
+   "Phụ đề SDH của phần 3 có tới 204 mô tả âm thanh, gấp bốn lần mỗi phần trước (50 và 50). Đạo diễn Alfonso Cuarón kể chuyện bằng âm thanh nhiều hơn hẳn: tiếng hơi thở của giám ngục, tiếng chuông nhà thờ, tiếng tích tắc, tiếng sói hú, và rất nhiều tiếng hét.",
+   "Chi tiết đáng giá nhất nằm ở tiếng chuông. Dumbledore dặn Hermione phải trở về trước tiếng chuông cuối (01:46). Ngay sau đó phụ đề ghi tiếng chuông và tiếng tích tắc khi Xoay Thời gian quay (01:47), rồi lặp lại đúng cặp âm thanh đó ở 02:05 khi hai đứa chạy về kịp. Người khiếm thính được báo hiệu đầu và cuối vòng thời gian bằng cùng một ký hiệu âm thanh."
+  ],
+  "table": {
+   "head": [
+    "Âm thanh",
+    "Lần đầu",
+    "Ý nghĩa trong phim"
+   ],
+   "rows": [
+    [
+     "[BREATHING] hơi thở",
+     "00:21",
+     "Giám ngục luôn được báo bằng tiếng thở trước khi xuất hiện"
+    ],
+    [
+     "[WOMAN SCREAMING] tiếng phụ nữ thét",
+     "00:22",
+     "Ký ức về Lily mà chỉ Harry nghe được; giải thích ở 00:46"
+    ],
+    [
+     "[CHURCH BELL] chuông nhà thờ",
+     "00:28",
+     "Lặp lại ở 01:46 và 02:05 để đánh dấu vòng thời gian"
+    ],
+    [
+     "[TICKING] tích tắc",
+     "01:47",
+     "Âm thanh của chiếc Xoay Thời gian"
+    ],
+    [
+     "[HOWLS] tiếng hú",
+     "00:53",
+     "Lần đầu là Draco giả tiếng sói trong lớp Snape; về sau là Lupin thật"
+    ],
+    [
+     "[HEARTBEAT PULSING] nhịp tim",
+     "01:39",
+     "Khoảnh khắc trăng tròn hiện ra, trước khi Lupin biến hình"
+    ]
+   ]
+  },
+  "h3": [
+   "Bản đồ âm thanh theo phút phim",
+   "Ai được gắn nhãn người nói nhiều nhất"
+  ],
+  "notes": [
+   "Một số loại âm thanh chọn lọc, theo phút. Bấm một chấm để nhảy tới đoạn kể gần nhất.",
+   "Tiếng hét có mặt ở gần như mọi hồi, nhưng dày nhất ở phút 88–90 và 118–122: hai lần cùng một đêm được kể.",
+   "Nhãn FUDGE có 21 lần, nhiều hơn Hagrid: Bộ trưởng nói nhiều nhưng hầu như luôn sai. Nhãn BLACK chỉ có 12, vì Sirius gần như im lặng cho đến phút 90."
+  ]
+ },
+ "lanes": [
+  [
+   "Tiếng hét",
+   "#c8322a",
+   [
+    4,
+    5,
+    7,
+    12,
+    22,
+    38,
+    55,
+    63,
+    75,
+    89,
+    90,
+    101,
+    118,
+    121,
+    130
+   ]
+  ],
+  [
+   "Giám ngục",
+   "#3f7ec2",
+   [
+    22,
+    22,
+    56,
+    104
+   ]
+  ],
+  [
+   "Chuông, tích tắc",
+   "#d6a23a",
+   [
+    29,
+    66,
+    107,
+    108,
+    125
+   ]
+  ],
+  [
+   "Tiếng hú",
+   "#4f9a83",
+   [
+    53,
+    101,
+    102,
+    118,
+    119
+   ]
+  ],
+  [
+   "Nhịp tim",
+   "#8f6bb0",
+   [
+    100
+   ]
+  ]
+ ],
+ "speakers": [
+  [
+   "HARRY",
+   57
+  ],
+  [
+   "HERMIONE",
+   51
+  ],
+  [
+   "RON",
+   41
+  ],
+  [
+   "DUMBLEDORE",
+   26
+  ],
+  [
+   "LUPIN",
+   22
+  ],
+  [
+   "FUDGE",
+   21
+  ],
+  [
+   "HAGRID",
+   20
+  ],
+  [
+   "BLACK",
+   12
+  ],
+  [
+   "DRACO",
+   11
+  ],
+  [
+   "GEORGE",
+   11
+  ]
+ ],
+ "themesTitle": "Sáu chủ đề lớn",
+ "themesIntro": "Hai phần đầu hỏi Harry là ai. Phần 3 hỏi Harry sẽ làm gì khi người lớn sai, khi nỗi sợ thật, và khi kẻ thù đứng trước mặt mà không có ai che chở.",
+ "themes": [
+  {
+   "title": "1. Không ai đến cứu, nên tự cứu mình",
+   "html": "<p>Cả phim Harry tìm kiếm một người cha: Lupin, Black, và cuối cùng là cái bóng bên kia hồ mà cậu tin là bố. Hồi 11 phá vỡ niềm tin đó: không ai đến cả. Người cứu Harry là Harry của ba tiếng sau.</p><p>Đây là định nghĩa gọn nhất về trưởng thành mà loạt phim từng đưa ra: biết mình làm được vì đã làm được.</p>"
+  },
+  {
+   "title": "2. Nỗi sợ và thuốc giải",
+   "html": "<p>Ông Kẹ bị đánh bại bằng tiếng cười; giám ngục bị đánh bại bằng một ký ức hạnh phúc. Lupin nói điều Harry sợ nhất là chính nỗi sợ. Phim không bảo nhân vật đừng sợ, mà dạy họ cần mang theo thứ gì khi sợ.</p><p>Lời Dumbledore ở tiệc khai giảng, về việc nhớ bật đèn lên trong bóng tối, được trả lời bằng chữ cái đầu tiên và cuối cùng của phim: <i>Lumos</i> và <i>Nox</i>.</p>"
+  },
+  {
+   "title": "3. Lời đồn và sự thật",
+   "html": "<p>Gần 90 phút, Sirius Black chỉ tồn tại qua lời kể của người khác: Stan, Fudge, ông Weasley, McGonagall, bà Rosmerta. Ai cũng kể cùng một câu chuyện, và câu chuyện đó sai. Thứ duy nhất nói thật là tấm bản đồ, vì nó không có ý kiến.</p><p>Dumbledore đặt vấn đề rõ hơn: lời của trẻ con, dù thật, vô nghĩa với những người đã quên cách lắng nghe.</p>"
+  },
+  {
+   "title": "4. Những người bị đẩy ra lề",
+   "html": "<p>Lupin bị buộc thôi việc vì một bệnh mình không chọn. Black bị giam mười hai năm vì một tội mình không làm. Buckbeak bị kết án vì một vết cào do người khác khiêu khích. Cả ba đều bị một hệ thống sợ hãi xử bằng nhãn dán, không bằng hành vi.</p><p>Câu của Lupin khi ra đi, rằng ông đã quen rồi, là câu buồn nhất phim.</p>"
+  },
+  {
+   "title": "5. Phản bội và lòng thương xót",
+   "html": "<p>Pettigrew biện hộ rằng hắn sợ; Black đáp lẽ ra phải chết chứ đừng phản bội bạn. Harry chọn con đường thứ ba: không giết, vì bố cậu sẽ không muốn bạn mình thành kẻ giết người, và vì kẻ chết thì sự thật chết theo.</p><p>Phim không thưởng cho lòng thương xót ngay: Pettigrew trốn thoát, và lời tiên tri “tôi tớ và chủ nhân đoàn tụ” treo lơ lửng sang các phần sau.</p>"
+  },
+  {
+   "title": "6. Thời gian như một vòng khép kín",
+   "html": "<p>Xoay Thời gian trong phim không thay đổi quá khứ; nó hoàn tất quá khứ. Hòn đá, tiếng cành gãy, bóng người bên hồ đều đã xảy ra từ trước, chỉ chờ được giải thích. Đây là cách viết thời gian “tự nhất quán”, khác với kiểu phim du hành thời gian làm thay đổi lịch sử.</p><p>Nhìn theo tư duy hệ thống, hồi 11 là một vòng lặp đóng: đầu ra (Harry cứu chính mình) cũng là điều kiện đầu vào.</p>"
+  }
+ ],
+ "setupsIntro": "Phần 3 có nhiều cài cắm nhất trong ba phần đầu, và một nửa trong số đó được trả lời trong cùng một đêm, khi hồi 11 kể lại hồi 9 và 10.",
+ "setups": [
+  [
+   "Harry thắp đũa dưới chăn bằng Lumos",
+   "00:00",
+   "Harry tắt đũa bằng Nox ở cuối phim",
+   "02:09"
+  ],
+  [
+   "Con chó đen trong bụi rậm",
+   "00:07",
+   "Sirius Black là Hóa thú sư hóa chó",
+   "01:30"
+  ],
+  [
+   "Hung Tinh trong cốc trà của Harry",
+   "00:31",
+   "Con chó “điềm gở” là cha đỡ đầu đang tìm cậu",
+   "01:30"
+  ],
+  [
+   "Hermione học hai lớp cùng giờ, xuất hiện bất ngờ",
+   "00:31",
+   "Chiếc Xoay Thời gian McGonagall đưa cho cô",
+   "01:49"
+  ],
+  [
+   "Snape lo ngại về việc bổ nhiệm “giáo sư…”",
+   "00:50",
+   "Lupin là người sói",
+   "01:32"
+  ],
+  [
+   "Snape dạy bài người sói khi Lupin vắng mặt",
+   "00:52",
+   "Hermione đoán ra từ chính bài luận đó",
+   "01:32"
+  ],
+  [
+   "Lupin dạy Thần Hộ Mệnh",
+   "01:08",
+   "Harry xua tan hàng trăm giám ngục bên hồ",
+   "02:01"
+  ],
+  [
+   "Chỉ còn một ngón tay của Pettigrew",
+   "01:05",
+   "Scabbers mất một ngón chân",
+   "01:34"
+  ],
+  [
+   "Bản đồ hiện tên Peter Pettigrew",
+   "01:14",
+   "Scabbers chính là Pettigrew",
+   "01:35"
+  ],
+  [
+   "Lời tiên tri của Trelawney",
+   "01:21",
+   "Pettigrew thoát xiềng để về với chủ",
+   "01:40"
+  ],
+  [
+   "Hòn đá bay vào đầu Harry",
+   "01:25",
+   "Hermione ném từ tương lai",
+   "01:51"
+  ],
+  [
+   "Hermione thoáng thấy “cái gì đó” ngoài chòi",
+   "01:26",
+   "Đó là chính cô, đang trốn",
+   "01:52"
+  ],
+  [
+   "Tiếng rìu và cuộc hành quyết Buckbeak",
+   "01:27",
+   "Buckbeak đã được giải cứu trước đó",
+   "01:54"
+  ],
+  [
+   "Harry thấy “bố” bên kia hồ",
+   "01:45",
+   "Người đó là chính Harry",
+   "02:02"
+  ],
+  [
+   "Dumbledore: hơn một sinh mạng vô tội",
+   "01:47",
+   "Cứu cả Buckbeak lẫn Black",
+   "02:04"
+  ],
+  [
+   "Cây chổi bị Liễu Roi đập nát",
+   "00:57",
+   "Một cây Tia Chớp được gửi đến không tên",
+   "02:09"
+  ],
+  [
+   "Tên Mơ Mộng, Đuôi Trùn… trên bản đồ",
+   "01:00",
+   "Lupin nói lời xóa bản đồ khi chia tay (phim chỉ ngầm cho thấy ông là một trong bốn người)",
+   "02:08"
+  ]
+ ],
+ "compare": {
+  "title": "Ba phần, một khuôn, lần đầu phá khuôn",
+  "intro": "Phần 3 vẫn đi qua các nhịp quen thuộc của hai phần trước, nhưng lần đầu tiên nhiều nhịp bị bẻ ngược: phản diện không phải giáo viên, Harry thua Quidditch, không có tiệc cuối năm và không có Voldemort.",
+  "head": [
+   "Nhịp kể",
+   "Phần 1",
+   "Phần 2",
+   "Phần 3"
+  ],
+  "rows": [
+   [
+    "Mở đầu ở Privet Drive",
+    "Thư mời, Hagrid phá cửa",
+    "Dobby, ô tô bay",
+    "Harry thổi phồng cô Marge, tự bỏ đi"
+   ],
+   [
+    "Đường đến trường",
+    "Tàu tốc hành",
+    "Ô tô bay, Liễu Roi",
+    "Xe Đêm Hiệp Sĩ, giám ngục trên tàu"
+   ],
+   [
+    "Giáo viên Phòng chống Nghệ thuật Hắc ám",
+    "Quirrell, kẻ thù đội lốt",
+    "Lockhart, kẻ lừa đảo",
+    "Lupin, người tốt mang một bí mật"
+   ],
+   [
+    "Nghi phạm sai",
+    "Snape",
+    "Draco, Hagrid, Harry",
+    "Sirius Black"
+   ],
+   [
+    "Trận Quidditch",
+    "Thắng dù chổi bị ếm",
+    "Thắng dù Bludger điên",
+    "Thua vì giám ngục, chổi bị phá"
+   ],
+   [
+    "Ra ngoài phạm vi trường",
+    "Rừng Cấm",
+    "Hang nhện",
+    "Hogsmeade, Lều Hét"
+   ],
+   [
+    "Kẻ đứng sau",
+    "Quirrell và Voldemort",
+    "Ký ức Tom Riddle",
+    "Pettigrew (Voldemort vắng mặt)"
+   ],
+   [
+    "Lời giải thích của Dumbledore",
+    "Muốn tìm mà không muốn dùng",
+    "Lựa chọn hơn năng lực",
+    "Gợi ý về thời gian, rồi để bọn trẻ tự làm"
+   ],
+   [
+    "Kết thúc",
+    "Thắng Cúp Nhà",
+    "Hủy thi, Hagrid trở về",
+    "Không tiệc; Lupin ra đi, Black trốn thoát"
+   ],
+   [
+    "Số câu thoại · thời lượng",
+    "1.339 câu · ~159 phút",
+    "1.530 câu · ~161 phút",
+    "1.421 câu · ~142 phút"
+   ]
+  ]
+ },
+ "reviewTitle": "Review: phần trưởng thành của loạt phim",
+ "review": [
+  "Alfonso Cuarón thay Chris Columbus và đổi hẳn ngôn ngữ hình ảnh. Hogwarts không còn là lâu đài cổ tích sáng đèn mà là một nơi có thời tiết: mưa, tuyết, sương, những cảnh máy quay xuyên qua cửa sổ và lượn theo con chim. Học sinh mặc thường phục ngoài giờ học, nói chuyện như thiếu niên thật. Phụ đề SDH xác nhận cảm giác đó bằng con số: 204 mô tả âm thanh, gấp bốn lần hai phần trước, và thời lượng có thoại ít nhất trong ba phần (65 phút trên 142).",
+  "Kịch bản của Steve Kloves gọn nhất loạt phim cho đến lúc này: phim ngắn hơn phần 2 gần 20 phút mà vẫn có cú lật mặt hay nhất và cấu trúc táo bạo nhất. Hồi Xoay Thời gian là một bài tập kể chuyện xuất sắc, biến những chi tiết khó hiểu thành phần thưởng cho người chú ý. Gary Oldman (Sirius), David Thewlis (Lupin), Emma Thompson (Trelawney) và Timothy Spall (Pettigrew) là những bổ sung xứng đáng; Michael Gambon thay Richard Harris trong vai Dumbledore với một phong cách tinh nghịch hơn. Bộ ba diễn viên chính lần đầu thật sự diễn, đặc biệt Emma Watson trong hồi 11.",
+  "Cái giá của sự gọn gàng là lời giải thích. Phim không bao giờ nói ai là Mơ Mộng, Đuôi Trùn, Chân Nhồi Bông, Gạc Nai, dù đây là chìa khóa để hiểu vì sao Lupin nhận ra tấm bản đồ, vì sao Thần Hộ Mệnh của Harry là con hươu, và vì sao Snape ghét bốn người bạn. Người chưa đọc truyện sẽ bỏ lỡ một tầng ý nghĩa lớn. Hiệu ứng người sói cũng là điểm yếu kỹ xảo hiếm hoi của phim."
+ ],
+ "pros": [
+  "Đạo diễn và hình ảnh khác biệt hẳn, Hogwarts lần đầu có không khí thật.",
+  "Cú lật mặt trong Lều Hét được dựng công bằng, manh mối rải từ phút thứ bảy.",
+  "Hồi Xoay Thời gian: kể lại cùng một đêm mà không nhàm, mọi chi tiết đều có nghĩa.",
+  "Harry có một hành trình nội tâm rõ ràng: từ muốn trả thù đến tha thứ và tự lực.",
+  "Dàn diễn viên mới đẳng cấp: Oldman, Thewlis, Thompson, Spall."
+ ],
+ "cons": [
+  "Không giải thích bốn cái tên trên bản đồ, làm mất một tầng ý nghĩa lớn.",
+  "Nhịp phần đầu hơi rời rạc, nhiều cảnh như những đoạn trích trong một năm học.",
+  "Người sói bằng CGI kém thuyết phục.",
+  "Ít đất cho Quidditch và cho đời sống học đường.",
+  "Lucius và vụ Buckbeak được giải quyết vội vàng."
+ ],
+ "score": [
+  [
+   "Dựng thế giới",
+   9
+  ],
+  [
+   "Bí ẩn và kịch bản",
+   9
+  ],
+  [
+   "Diễn xuất",
+   9
+  ],
+  [
+   "Nhạc và không khí",
+   9.5
+  ],
+  [
+   "Nhịp phim",
+   8
+  ],
+  [
+   "Kỹ xảo nhìn lại hôm nay",
+   7.5
+  ],
+  [
+   "Giá trị xem lại",
+   9.5
+  ]
+ ],
+ "verdict": "<b>Tổng kết 8,5/10.</b> Phần hay nhất trong ba phần đầu và là cầu nối từ phim thiếu nhi sang phim tuổi mới lớn. Xem để thấy loạt phim lớn lên; xem lại để thấy hồi 9 và 10 đã đặt sẵn mọi câu trả lời của hồi 11.",
+ "verdictSafe": "<b>Tổng kết 8,5/10.</b> Phần hay nhất trong ba phần đầu và là cầu nối từ phim thiếu nhi sang phim tuổi mới lớn. Nên xem cả phim một mạch, không tua.",
+ "quotes": [
+  [
+   "Happiness can be found even in the darkest of times…",
+   "Dumbledore, 00:24 · Lời mở đầu của năm học, được trả lời bằng Lumos và Nox."
+  ],
+  [
+   "What you fear the most is fear itself.",
+   "Lupin, 00:46 · Nhận xét về Harry sau buổi học Ông Kẹ."
+  ],
+  [
+   "I solemnly swear that I am up to no good.",
+   "Fred và George, 00:59 · Lời thề mở tấm bản đồ."
+  ],
+  [
+   "It wasn't my dad I saw earlier. It was me!",
+   "Harry, 02:02 · Câu then chốt của phim về sự tự lực."
+  ],
+  [
+   "The ones that love us never really leave us.",
+   "Sirius, 02:03 · Lời chia tay của người cha đỡ đầu."
+  ]
+ ],
+ "questions": [
+  "Nếu Harry giết Pettigrew trong Lều Hét, Sirius có được minh oan không? Lòng thương xót của Harry đáng giá hay đã gây hại?",
+  "Cả thế giới phù thủy tin Sirius có tội suốt mười hai năm. Hệ thống nào đã thất bại: tòa án, báo chí, hay chính những người bạn?",
+  "Harry làm được Thần Hộ Mệnh khi biết mình đã làm được. Niềm tin “mình làm được” trong đời thật đến từ đâu?",
+  "Lupin từ chức vì phụ huynh sợ. Một tổ chức nên xử lý thế nào khi nỗi sợ của số đông va chạm với quyền của một cá nhân?",
+  "Ký ức hạnh phúc nhất của bạn là gì, và nó có đủ mạnh để làm Thần Hộ Mệnh không?"
+ ],
+ "cast": [
+  {
+   "name": "Harry Potter",
+   "actor": "Daniel Radcliffe",
+   "count": 86,
+   "desc": "13 tuổi, giận dữ hơn, tự lập hơn. Năm nay cậu muốn trả thù, và học được cách không làm vậy."
+  },
+  {
+   "name": "Sirius Black",
+   "actor": "Gary Oldman",
+   "count": 34,
+   "desc": "Tù nhân đầu tiên vượt ngục Azkaban, bị cả thế giới tin là kẻ phản bội cha mẹ Harry. Thực ra là cha đỡ đầu vô tội và là Hóa thú sư hóa chó.",
+   "safe": "Tù nhân đầu tiên vượt ngục Azkaban, bị cả thế giới coi là kẻ giết người trung thành với Voldemort."
+  },
+  {
+   "name": "Ron Weasley",
+   "actor": "Rupert Grint",
+   "count": 34,
+   "desc": "Vừa đi Ai Cập về, cãi nhau cả năm với Hermione về con mèo và con chuột, và bị lôi xuống gốc Liễu Roi với một cái chân gãy."
+  },
+  {
+   "name": "Buckbeak",
+   "actor": "Bằng Mã (kỹ xảo)",
+   "count": 19,
+   "desc": "Con Bằng Mã kiêu hãnh của Hagrid, bị kết án tử sau khi cào Draco."
+  },
+  {
+   "name": "Rubeus Hagrid",
+   "actor": "Robbie Coltrane",
+   "count": 17,
+   "desc": "Giáo viên Chăm sóc Sinh vật Huyền bí năm đầu, buổi học đầu tiên suýt thành thảm họa."
+  },
+  {
+   "name": "Remus Lupin",
+   "actor": "David Thewlis",
+   "count": 15,
+   "desc": "Giáo sư Phòng chống Nghệ thuật Hắc ám tốt nhất Harry từng có, bạn cũ của cha mẹ cậu, và là người sói.",
+   "safe": "Giáo sư Phòng chống Nghệ thuật Hắc ám mới, áo quần sờn cũ, hay ốm, bạn cũ của cha mẹ Harry."
+  },
+  {
+   "name": "Albus Dumbledore",
+   "actor": "Michael Gambon",
+   "count": 14,
+   "desc": "Lần đầu do Michael Gambon đóng: tinh nghịch hơn, và lần này có mặt đúng lúc."
+  },
+  {
+   "name": "Hermione Granger",
+   "actor": "Emma Watson",
+   "count": 13,
+   "desc": "Học nhiều môn đến mức có mặt ở hai nơi cùng lúc, đấm Draco, và là người duy nhất đoán ra bí mật của Lupin.",
+   "safe": "Học nhiều môn đến mức không ai hiểu cô sắp xếp thời gian thế nào."
+  },
+  {
+   "name": "Peter Pettigrew",
+   "actor": "Timothy Spall",
+   "count": 13,
+   "desc": "Người bạn “đã chết” của James và Sirius, sống mười hai năm trong hình dạng con chuột Scabbers.",
+   "safeName": "Scabbers",
+   "safe": "Con chuột già của nhà Weasley, hay biến mất, luôn bị con mèo của Hermione rình."
+  },
+  {
+   "name": "Draco Malfoy",
+   "actor": "Tom Felton",
+   "count": 10,
+   "desc": "Chọc giận Buckbeak, bị cào, rồi bị Hermione đấm."
+  },
+  {
+   "name": "Severus Snape",
+   "actor": "Alan Rickman",
+   "count": 9,
+   "desc": "Nghi ngờ Lupin từ đầu, dạy bài người sói như một lời tố cáo công khai."
+  },
+  {
+   "name": "Neville Longbottom",
+   "actor": "Matthew Lewis",
+   "count": 7,
+   "desc": "Biến nỗi sợ thầy Snape thành tràng cười của cả lớp."
+  },
+  {
+   "name": "Sybill Trelawney",
+   "actor": "Emma Thompson",
+   "count": 2,
+   "desc": "Giáo sư Tiên tri tưởng như lừa bịp, nhưng nói ra một lời tiên tri thật mà chính bà không nhớ."
+  },
+  {
+   "name": "Cornelius Fudge",
+   "actor": "Robert Hardy",
+   "count": 2,
+   "desc": "Bộ trưởng Pháp thuật, nói rất nhiều và gần như luôn sai."
+  },
+  {
+   "name": "Stan Shunpike",
+   "actor": "Lee Ingleby",
+   "count": 2,
+   "desc": "Soát vé Xe Đêm Hiệp Sĩ, người đầu tiên kể cho Harry về Sirius Black."
+  },
+  {
+   "name": "Cô Marge",
+   "actor": "Pam Ferris",
+   "count": 6,
+   "desc": "Em gái dượng Vernon, nuôi 12 con chó và bị thổi phồng bay lên trời."
+  }
+ ],
+ "vocab": [
+  {
+   "ts": "0:02:42",
+   "word": "nosh",
+   "vi": "đồ ăn (lóng Anh)",
+   "ctx": "Cô Marge khen bữa tối của dì Petunia."
+  },
+  {
+   "ts": "0:03:23",
+   "word": "namby-pamby",
+   "vi": "ủy mị, yếu đuối",
+   "ctx": "Cô Marge chê chuyện không đánh trẻ con."
+  },
+  {
+   "ts": "0:03:26",
+   "word": "wishy-washy",
+   "vi": "nhạt nhẽo, lửng lơ",
+   "ctx": "Cô Marge nói tiếp cùng câu đó."
+  },
+  {
+   "ts": "0:08:33",
+   "word": "stranded",
+   "vi": "bị kẹt lại, mắc kẹt",
+   "ctx": "Lời giới thiệu Xe Đêm Hiệp Sĩ."
+  },
+  {
+   "ts": "0:14:12",
+   "word": "on the loose",
+   "vi": "đang lẩn trốn, chưa bị bắt",
+   "ctx": "Fudge nói về Sirius Black."
+  },
+  {
+   "ts": "0:20:09",
+   "word": "raving lunatic",
+   "vi": "kẻ điên loạn",
+   "ctx": "Ron “an ủi” Harry về Sirius Black."
+  },
+  {
+   "ts": "0:24:55",
+   "word": "befuddled",
+   "vi": "lú lẫn, đầu óc mụ mị",
+   "ctx": "Dumbledore phát biểu trước bữa tiệc."
+  },
+  {
+   "ts": "0:31:27",
+   "word": "woolly",
+   "vi": "mơ hồ, thiếu chặt chẽ",
+   "ctx": "Hermione chê môn Tiên tri."
+  },
+  {
+   "ts": "0:32:47",
+   "word": "gone to the dogs",
+   "vi": "xuống cấp, tàn tạ",
+   "ctx": "Draco chê trường khi Hagrid lên dạy."
+  },
+  {
+   "ts": "0:39:14",
+   "word": "lay it on thick",
+   "vi": "làm quá, cường điệu",
+   "ctx": "Ron nói về vết thương của Draco."
+  },
+  {
+   "ts": "0:53:11",
+   "word": "insufferable know-it-all",
+   "vi": "kẻ biết tuốt khó chịu",
+   "ctx": "Snape mắng Hermione."
+  },
+  {
+   "ts": "0:56:32",
+   "word": "peaky",
+   "vi": "xanh xao, ốm yếu (Anh)",
+   "ctx": "Ron nhận xét Harry sau cú ngã."
+  },
+  {
+   "ts": "0:59:30",
+   "word": "pipe down",
+   "vi": "im đi, nói nhỏ thôi",
+   "ctx": "Fred và George kéo Harry vào phòng."
+  },
+  {
+   "ts": "0:59:55",
+   "word": "solemnly swear",
+   "vi": "long trọng thề",
+   "ctx": "Lời thề mở Bản đồ Đạo tặc."
+  },
+  {
+   "ts": "1:04:31",
+   "word": "whippersnapper",
+   "vi": "đồ nhãi ranh",
+   "ctx": "Những cái đầu teo mắng bọn trẻ ở Hogsmeade."
+  },
+  {
+   "ts": "1:11:16",
+   "word": "a run for his money",
+   "vi": "cạnh tranh ngang ngửa",
+   "ctx": "Lupin khen Thần Hộ Mệnh của Harry."
+  },
+  {
+   "ts": "1:11:53",
+   "word": "lurk",
+   "vi": "rình rập, lảng vảng",
+   "ctx": "Ron nói về con mèo Crookshanks."
+  },
+  {
+   "ts": "1:15:32",
+   "word": "strut",
+   "vi": "đi vênh váo",
+   "ctx": "Snape nói về bố Harry."
+  },
+  {
+   "ts": "1:16:38",
+   "word": "insolent",
+   "vi": "xấc xược",
+   "ctx": "Snape nổi giận với tấm bản đồ."
+  },
+  {
+   "ts": "1:23:18",
+   "word": "loathsome",
+   "vi": "đáng ghê tởm",
+   "ctx": "Hermione mắng Draco."
+  },
+  {
+   "ts": "1:31:26",
+   "word": "ragged",
+   "vi": "tả tơi, rách rưới",
+   "ctx": "Lupin nói với Sirius."
+  },
+  {
+   "ts": "1:47:07",
+   "word": "ghastly",
+   "vi": "khủng khiếp",
+   "ctx": "Dumbledore cảnh báo về việc can thiệp thời gian."
+  }
+ ],
+ "stats": {
+  "lines": 1421,
+  "cues": 204,
+  "dialogMin": 64.6,
+  "words": 9466,
+  "endMin": 141.7
+ }
+}

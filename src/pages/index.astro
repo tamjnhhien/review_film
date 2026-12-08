@@ -1,0 +1,38 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { FILMS, url, readingMinutes } from '../lib/site';
+
+const films = await getCollection('films');
+const byId = Object.fromEntries(films.map(f => [f.data.id, f.data]));
+const series = await getCollection('series');
+// điểm tổng lấy từ dòng “Điểm của trang này” trong phần tóm tắt nhanh
+const score = (d: { tldr: [string, string][] }) => (d.tldr.find(t => t[0].startsWith('Điểm'))?.[1].match(/([\d,]+)\/10/) || [])[1] || '—';
+---
+<Base title="Phim Trong 30 Phút · tóm tắt và review phim từ phụ đề" description="Thư viện tóm tắt và review phim bằng tiếng Việt, mỗi phim đọc khoảng 30 phút, dựng từ phụ đề SDH: cốt truyện theo hồi, chủ đề, cài cắm, từ vựng và giọng đọc.">
+<main class="film" data-kind="home">
+  <header class="home-hero band"><div class="wrap">
+    <h1>Phim Trong 30 Phút</h1>
+    <p>Mỗi phim được kể lại theo từng hồi, có mốc thời gian, phân tích chủ đề, bảng cài cắm và trả lời, từ vựng tiếng Anh và giọng đọc. Mọi số liệu được đếm từ phụ đề SDH của chính bộ phim. Bật <b>Chưa xem phim</b> nếu bạn chưa xem và không muốn bị lộ nội dung.</p>
+  </div></header>
+
+  <section class="band">
+    <div class="read" style="max-width:1240px"><h2>Trên kệ</h2></div>
+    <div class="grid">
+      {FILMS.map(f => { const d = byId[f.id]; const mx = Math.max(...d.bins); return (
+        <a class="fcard" href={url(`phim/${f.id}/`)}>
+          <span class="k">Phần {f.part} · {f.year}</span>
+          <h3>{f.short}</h3>
+          <div class="spark" aria-hidden="true">{d.bins.map((v, i) => { const a = d.acts.find(x => i * 10 + 5 >= x.fromMin && i * 10 + 5 < x.toMin) || d.acts[d.acts.length - 1]; return <i style={`height:${v / mx * 100}%;background:${a.color}`}></i>; })}</div>
+          <div class="meta2"><span><b>~{readingMinutes(d)} phút</b> đọc</span><span><b>{d.acts.length}</b> hồi</span><span>điểm <b>{score(d)}/10</b></span><span><b>{d.stats.lines}</b> câu thoại</span></div>
+        </a>); })}
+      {series.map(s => (
+        <a class="fcard" href={url(`loat-phim/${s.data.id}/`)} style="background:var(--card)">
+          <span class="k">Trang loạt phim</span>
+          <h3>{s.data.title}</h3>
+          <div class="meta2"><span><b>{s.data.threads.length}</b> mạch xuyên suốt</span><span><b>{s.data.characters.length}</b> nhân vật</span></div>
+        </a>))}
+    </div>
+  </section>
+</main>
+</Base>
