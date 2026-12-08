@@ -1,13 +1,19 @@
 ---
 import '../styles/global.css';
-import { FILMS, url } from '../lib/site';
+import { getCollection } from 'astro:content';
+import { FILMS, url, navLabel, seriesName } from '../lib/site';
 
 interface Props { title: string; description: string; current?: string }
 const { title, description, current } = Astro.props;
-const shelf = [
-  ...FILMS.map(f => ({ href: url(`phim/${f.id}/`), label: `Phần ${f.part} · ${f.short} (${f.year})`, key: f.id })),
-  { href: url('loat-phim/harry-potter/'), label: 'Cả loạt', key: 'harry-potter' },
-];
+// Thanh kệ: phim của từng loạt, nối tiếp bằng trang loạt phim (nếu loạt đó đã có trang riêng)
+const seriesPages = new Set((await getCollection('series')).map(s => s.data.id));
+const shelf: { href: string; label: string; key: string }[] = [];
+for (const f of FILMS) {
+  shelf.push({ href: url(`phim/${f.id}/`), label: navLabel(f), key: f.id });
+  const next = FILMS[FILMS.indexOf(f) + 1];
+  if (f.series && seriesPages.has(f.series) && next?.series !== f.series)
+    shelf.push({ href: url(`loat-phim/${f.series}/`), label: `Cả loạt ${seriesName(f.series)}`, key: f.series });
+}
 ---
 <!DOCTYPE html>
 <html lang="vi">
@@ -38,7 +44,7 @@ const shelf = [
   <div class="spoilbar">Đang bật chế độ <b>chưa xem phim</b>: chỉ hiện phần mở đầu, nhân vật, từ vựng và điểm số. Các hồi sau, bảng cài cắm và phần giải mã đã được ẩn.</div>
   <slot />
   <footer class="band"><div class="wrap">
-    <p><b style="color:#fff;font-family:Fraunces,serif;font-size:18px">Phim Trong 30 Phút</b> · Tóm tắt và nhận xét do trang tự viết, dựng từ phụ đề SDH tiếng Anh của từng phim. Số liệu đếm bằng cùng một script trên tệp phụ đề; mô tả âm thanh được tách khỏi phần thoại khi đếm. Phần 1 theo bản có cảnh bổ sung, dài khoảng 159 phút. Phim thuộc bản quyền của các chủ sở hữu.</p>
+    <p><b style="color:#fff;font-family:Fraunces,serif;font-size:18px">Phim Trong 30 Phút</b> · Tóm tắt và nhận xét do trang tự viết, dựng từ phụ đề SDH tiếng Anh của từng phim. Số liệu đếm bằng cùng một script trên tệp phụ đề; mô tả âm thanh được tách khỏi phần thoại khi đếm. Harry Potter phần 1 theo bản có cảnh bổ sung, dài khoảng 159 phút. Phim thuộc bản quyền của các chủ sở hữu.</p>
     <p>Mã nguồn: <a href="https://github.com/tamjnhhien/review_film">github.com/tamjnhhien/review_film</a></p>
   </div></footer>
   <script>import '../scripts/app.ts';</script>

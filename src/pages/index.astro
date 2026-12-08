@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { FILMS, url, readingMinutes } from '../lib/site';
+import { FILMS, url, readingMinutes, seriesName } from '../lib/site';
 
 const films = await getCollection('films');
 const byId = Object.fromEntries(films.map(f => [f.data.id, f.data]));
@@ -19,19 +19,19 @@ const score = (d: { tldr: [string, string][] }) => (d.tldr.find(t => t[0].starts
   <section class="band">
     <div class="read" style="max-width:1240px"><h2>Trên kệ</h2></div>
     <div class="grid">
-      {FILMS.map(f => { const d = byId[f.id]; const mx = Math.max(...d.bins); return (
+      {FILMS.map((f, k) => { const d = byId[f.id]; const mx = Math.max(...d.bins); const sp = FILMS[k + 1]?.series !== f.series && series.find(s => s.data.id === f.series); return (<>
         <a class="fcard" href={url(`phim/${f.id}/`)}>
-          <span class="k">Phần {f.part} · {f.year}</span>
+          <span class="k">{seriesName(f.series)} · Phần {f.part} · {f.year}</span>
           <h3>{f.short}</h3>
           <div class="spark" aria-hidden="true">{d.bins.map((v, i) => { const a = d.acts.find(x => i * 10 + 5 >= x.fromMin && i * 10 + 5 < x.toMin) || d.acts[d.acts.length - 1]; return <i style={`height:${v / mx * 100}%;background:${a.color}`}></i>; })}</div>
           <div class="meta2"><span><b>~{readingMinutes(d)} phút</b> đọc</span><span><b>{d.acts.length}</b> hồi</span><span>điểm <b>{score(d)}/10</b></span><span><b>{d.stats.lines}</b> câu thoại</span></div>
-        </a>); })}
-      {series.map(s => (
-        <a class="fcard" href={url(`loat-phim/${s.data.id}/`)} style="background:var(--card)">
+        </a>
+        {sp && (
+        <a class="fcard" href={url(`loat-phim/${sp.data.id}/`)} style="background:var(--card)">
           <span class="k">Trang loạt phim</span>
-          <h3>{s.data.title}</h3>
-          <div class="meta2"><span><b>{s.data.threads.length}</b> mạch xuyên suốt</span><span><b>{s.data.characters.length}</b> nhân vật</span></div>
-        </a>))}
+          <h3>{sp.data.title}</h3>
+          <div class="meta2"><span><b>{sp.data.threads.length}</b> mạch xuyên suốt</span><span><b>{sp.data.characters.length}</b> nhân vật</span></div>
+        </a>)}</>); })}
     </div>
   </section>
 </main>

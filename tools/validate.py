@@ -29,7 +29,13 @@ for f in films:
     for v in d.get("vocab", []):
         if not TS.match(v["ts"]):
             errors.append(f"{f['id']}: mốc từ vựng sai {v['ts']}")
-json.load(open(os.path.join(ROOT, "data/series/harry-potter.json"), encoding="utf-8"))
+sdir = os.path.join(ROOT, "data/series")
+for name in os.listdir(sdir):
+    json.load(open(os.path.join(sdir, name), encoding="utf-8"))
+known = {s["id"] for s in json.load(open(os.path.join(ROOT, "data/films.json"), encoding="utf-8")).get("series", [])}
+for f in films:
+    if f.get("series") and f["series"] not in known:
+        errors.append(f"{f['id']}: loạt phim {f['series']} chưa khai báo trong films.json")
 
 if errors:
     print("\n".join(errors))

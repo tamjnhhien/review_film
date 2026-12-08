@@ -1,8 +1,13 @@
 import filmsIndex from '../../data/films.json';
 
-export type FilmRef = { id: string; title: string; short: string; year: number; part: number; series?: string };
+export type FilmRef = { id: string; title: string; short: string; year: number; part: number; series?: string; nav?: string; audioPrefix?: string };
+export type SeriesRef = { id: string; name: string };
 
 export const FILMS: FilmRef[] = filmsIndex.films;
+export const SERIES: SeriesRef[] = filmsIndex.series;
+export const seriesName = (id?: string) => SERIES.find(s => s.id === id)?.name ?? '';
+/** Nhãn ngắn trên thanh kệ, ví dụ “Phần 1 · Hòn đá Phù thủy (2001)” hoặc “Dune (2021)” */
+export const navLabel = (f: FilmRef) => f.nav ?? `Phần ${f.part} · ${f.short} (${f.year})`;
 
 /** Đường dẫn có tiền tố base, ví dụ url('phim/p1/') → /review_film/phim/p1/ */
 export const url = (p = '') => import.meta.env.BASE_URL.replace(/\/?$/, '/') + p.replace(/^\//, '');
