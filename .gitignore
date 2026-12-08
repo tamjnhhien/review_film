@@ -1,0 +1,9 @@
+# Phụ đề có bản quyền: giữ ở máy, không đưa lên repo
+*.srt
+*.vtt
+srt/
+# Tệp tạm
+*.wav
+index.tpl.html
+__pycache__/
+.DS_Store

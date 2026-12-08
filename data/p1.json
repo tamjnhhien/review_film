@@ -1,0 +1,959 @@
+{
+ "id": "p1",
+ "title": "Harry Potter và Hòn đá Phù thủy",
+ "meta": "Harry Potter and the Philosopher's Stone · 2001 · bản có cảnh bổ sung · đạo diễn Chris Columbus · kịch bản Steve Kloves · nhạc John Williams",
+ "lede": "Một cậu bé ngủ dưới gầm cầu thang phát hiện mình là phù thủy nổi tiếng nhất thế giới phép thuật. Bộ phim chậm rãi dựng cả một vũ trụ, rồi thu gọn nó lại thành một bài kiểm tra duy nhất: muốn tìm thứ quyền năng nhất, nhưng không muốn dùng nó.",
+ "figs": [
+  [
+   "~30 phút",
+   "thời gian đọc trang này"
+  ],
+  [
+   "1.339",
+   "câu thoại, cộng 50 mô tả âm thanh"
+  ],
+  [
+   "74 phút",
+   "có thoại trên ~159 phút phim"
+  ],
+  [
+   "9.009",
+   "từ tiếng Anh được nói ra"
+  ]
+ ],
+ "chartNote": "Đỉnh 123 câu ở phút 100–110: ôn thi, tìm ra Flamel, Norbert nở, bị phạt cấm túc. Hai khung thấp nhất là phút 80–100 (60 và 61 câu): trận Quidditch và Giáng sinh, nơi hình ảnh và nhạc kể chuyện thay lời.",
+ "chartSub": "Chỉ đếm câu có lời; mô tả âm thanh trong ngoặc vuông được tách riêng.",
+ "summary": [
+  "Harry Potter mồ côi, sống mười năm với nhà dì dượng Dursley, những người ghét mọi thứ khác thường. Đúng sinh nhật 11 tuổi, người khổng lồ Hagrid phá cửa vào báo tin: cha mẹ Harry không chết vì tai nạn xe như cậu được kể, họ bị phù thủy hắc ám Voldemort giết. Harry sống sót, mang vết sẹo hình tia chớp, và trở thành huyền thoại trong một thế giới mà cậu không hề biết tồn tại.",
+  "Ở trường Hogwarts, Harry kết bạn với Ron và Hermione, vào nhà Gryffindor, thành Tầm thủ Quidditch trẻ nhất trong một thế kỷ. Ba đứa phát hiện một con chó ba đầu canh một cánh cửa sập, đoán ra bên dưới là Hòn đá Phù thủy có thể ban sự bất tử, và tin rằng thầy Snape đang tìm cách đánh cắp nó cho Voldemort. Chúng đúng về âm mưu nhưng sai về người: kẻ thật sự là thầy Quirrell, người đang cho Voldemort ký sinh sau gáy mình."
+ ],
+ "tldr": [
+  [
+   "Thể loại",
+   "Phiêu lưu kỳ ảo, trinh thám học đường, phim trưởng thành"
+  ],
+  [
+   "Hợp với ai",
+   "Mọi lứa tuổi từ khoảng 9 tuổi; người lớn thích thế giới được dựng tỉ mỉ"
+  ],
+  [
+   "Cảm xúc chính",
+   "Kinh ngạc, ấm áp, hồi hộp nhẹ, không quá u tối"
+  ],
+  [
+   "Điểm của trang này",
+   "8/10 · xuất sắc về dựng thế giới, cao trào hơi vội"
+  ]
+ ],
+ "castIntro": "Con số bên phải là số lần tên nhân vật xuất hiện trong phụ đề, một thước đo thô cho biết phim xoay quanh ai. Tên diễn viên lấy từ thông tin phim, không có trong phụ đề.",
+ "plotIntro": "Mốc thời gian lấy từ phụ đề (giờ:phút). Mỗi hồi kết bằng một dòng “vì sao quan trọng” để thấy cách bộ phim gài các mảnh ghép. Nhãn <span class=\"vis\">ngoài phụ đề</span> đánh dấu chi tiết lấy từ hình ảnh hoặc hiểu biết về phim chứ không có trong lời thoại; bấm vào nhãn để xem chi tiết đó là gì.",
+ "acts": [
+  {
+   "label": "Hồi 1",
+   "from": "00:01",
+   "to": "00:20",
+   "color": "#8f6bb0",
+   "title": "Đứa trẻ dưới gầm cầu thang",
+   "paras": [
+    {
+     "ts": "00:01",
+     "add": false,
+     "html": "Một đêm khuya ở đường Privet Drive, cụ Dumbledore dùng một chiếc bật lửa hút sạch ánh đèn đường. Giáo sư McGonagall, vốn ngồi chờ trong hình dạng một con mèo, hỏi lời đồn có thật không. Cụ xác nhận cả tin tốt lẫn tin xấu. Hagrid đáp xuống bằng xe máy bay, bế một đứa bé có vết sẹo trên trán. McGonagall phản đối việc gửi đứa trẻ cho nhà Dursley, những Muggle (người không có phép thuật) tệ nhất mà bà từng quan sát. Dumbledore giải thích rằng đứa bé sẽ nổi tiếng, mọi đứa trẻ trong thế giới phù thủy đều sẽ biết tên nó, nên tốt hơn là lớn lên tránh xa mọi thứ đó cho đến khi sẵn sàng.",
+     "vis": "Chiếc bật lửa hút ánh đèn, McGonagall hiện hình từ con mèo và chiếc xe máy bay chỉ thấy trên hình; phụ đề SDH chỉ ghi tiếng mèo và tiếng động cơ."
+    },
+    {
+     "ts": "00:04",
+     "add": false,
+     "html": "Mười năm sau. Harry bị dì Petunia gõ cửa gầm cầu thang gọi dậy nấu bữa sáng cho sinh nhật Dudley, đứa em họ được nuông chiều đến mức nổi cơn vì chỉ có 36 món quà, ít hơn năm ngoái một món. Bố mẹ Dudley lập tức hứa mua thêm hai món. Cảnh này ngắn nhưng nói đủ hết: trong nhà này, tình thương được đo bằng số lượng, và Harry đứng ngoài phép đo đó."
+    },
+    {
+     "ts": "00:06",
+     "add": false,
+     "html": "Ở sở thú, Harry nói chuyện với một con trăn Miến Điện. Cậu thông cảm với nó: cả hai đều bị người ta dí mặt vào nhìn, cả hai đều chưa từng biết bố mẹ mình. Khi Dudley xô Harry ra, tấm kính chuồng biến mất, Dudley rơi vào trong, con trăn bò ra và còn cảm ơn Harry. Dượng Vernon nhốt Harry lại và tuyên bố chẳng có thứ gì gọi là phép thuật."
+    },
+    {
+     "ts": "00:08",
+     "add": true,
+     "html": "Dudley sắp vào trường tư Smeltings, mặc bộ đồng phục mới với cây gậy, và dượng Vernon gọi đó là khoảnh khắc tự hào nhất đời. Harry hỏi mình có được mặc như thế không; hai vợ chồng cười phá lên. Harry sẽ học trường công, mặc lại bộ đồng phục cũ của Dudley mà dì Petunia đang nhuộm màu. Cảnh ngắn này cho thấy rõ hơn tương lai Harry sẽ có nếu không có lá thư: một bản sao bạc màu của em họ."
+    },
+    {
+     "ts": "00:10",
+     "add": false,
+     "html": "Rồi thư bắt đầu đến, gửi đích danh “gầm cầu thang”. Vernon xé, bịt khe thư, nhưng thư tràn vào qua ống khói thành hàng trăm lá, xoay mù mịt quanh phòng khách vào đúng ngày Chủ nhật, ngày không có bưu điện. Vernon kéo cả nhà chạy trốn ra một căn chòi trên mỏm đá giữa biển. Nửa đêm, Harry vẽ một chiếc bánh lên nền cát, thầm chúc mình sinh nhật vui vẻ, thì cánh cửa bị đập bung."
+    },
+    {
+     "ts": "00:14",
+     "add": false,
+     "html": "Hagrid bước vào, tặng Harry một chiếc bánh kem tự làm (và lỡ ngồi đè lên), rồi nói câu làm thay đổi đời cậu: Harry là phù thủy. Harry không tin, nói mình “chỉ là Harry thôi”. Hagrid hỏi cậu có từng làm điều gì không giải thích được khi tức giận hay sợ hãi không, và Harry nhớ đến tấm kính sở thú. Lá thư nhập học Hogwarts được đọc lên. Dì Petunia vỡ òa: bà biết từ đầu. Em gái bà, Lily, là phù thủy, cả nhà từng tự hào về Lily, và Petunia chỉ thấy đó là một sự quái dị. Harry biết thêm rằng cha mẹ mình không chết vì tai nạn xe. Khi Vernon xúc phạm Dumbledore, Hagrid tức giận cho Dudley mọc một cái đuôi lợn.",
+     "vis": "Cái đuôi lợn chỉ thấy trên hình; phụ đề chỉ nhắc lại ở cuối phim."
+    }
+   ],
+   "why": "Hồi 1 làm hai việc. Nó dựng nỗi cô đơn của Harry đủ sâu để mọi thứ sau đó trở thành món quà. Và nó gieo hai hạt giống lớn: khả năng nói chuyện với rắn, và cái chết của cha mẹ còn bị che giấu.",
+   "name": "Privet Drive",
+   "fromMin": 0,
+   "toMin": 19,
+   "audio": "audio/p1-hoi-1.mp3"
+  },
+  {
+   "label": "Hồi 2",
+   "from": "00:20",
+   "to": "00:34",
+   "color": "#c8322a",
+   "title": "Hẻm Xéo và cây đũa anh em",
+   "paras": [
+    {
+     "ts": "00:20",
+     "add": true,
+     "html": "Trên đường đi, Harry đọc to danh sách đồ dùng: ba bộ áo choàng, một cây đũa, một đôi găng tay bằng da rồng. Harry hỏi có phải rồng thật không. Hagrid cười, rồi buột miệng rằng ông rất muốn có một con rồng, loài vật “bị hiểu lầm quá nhiều”. Một câu đùa, nhưng là một manh mối thật."
+    },
+    {
+     "ts": "00:21",
+     "add": false,
+     "html": "Hagrid dẫn Harry đến quán Cái Vạc Lủng ở London. Cả quán đứng dậy bắt tay Harry. Ở đây cậu gặp thầy Quirrell, người lắp bắp sẽ dạy môn Phòng chống Nghệ thuật Hắc ám. Chi tiết nhỏ dễ bỏ qua: Quirrell không bắt tay Harry. Bức tường gạch phía sau quán mở ra Hẻm Xéo, một con phố đầy vạc, cú, chổi đua Nimbus 2000."
+    },
+    {
+     "ts": "00:24",
+     "add": false,
+     "html": "Tại ngân hàng Gringotts do yêu tinh quản lý, Harry phát hiện cha mẹ để lại cho mình một kho vàng. Hagrid còn mang theo thư của Dumbledore để lấy “cái đó” trong hầm 713, một gói nhỏ được gọi là chuyện rất bí mật của Hogwarts. Hagrid dặn Harry đừng kể với ai."
+    },
+    {
+     "ts": "00:27",
+     "add": false,
+     "html": "Ở tiệm Ollivanders, hai cây đũa đầu tiên làm vỡ đồ đạc. Cây thứ ba tỏa sáng. Ông Ollivander nói đây là điều lạ: con phượng hoàng cho chiếc lông đuôi trong đũa của Harry chỉ cho thêm đúng một chiếc nữa, và cây đũa chứa chiếc lông còn lại chính là cây đã tạo ra vết sẹo của cậu. Ông kết luận rằng kẻ không được gọi tên đã làm những việc vĩ đại, khủng khiếp nhưng vĩ đại, nên cũng có thể chờ đợi những điều vĩ đại từ Harry.",
+     "vis": "Việc cây đũa tỏa sáng và đồ đạc vỡ là hình ảnh."
+    },
+    {
+     "ts": "00:30",
+     "add": false,
+     "html": "Hagrid tặng Harry cú tuyết Hedwig. Trong quán, Harry hỏi thẳng. Hagrid kể (phải để Harry nói hộ cái tên Voldemort) về một phù thủy đi đến tận cùng cái ác, về cha mẹ Harry chống lại hắn, về việc không ai sống sót khi hắn đã quyết giết, trừ Harry. Có người nói Voldemort đã chết; Hagrid cho là nhảm, hắn vẫn ở đâu đó, chỉ yếu đến mức không còn sức. Harry là “cậu bé sống sót”.",
+     "vis": "Tên Hedwig không xuất hiện trong phụ đề phần này."
+    },
+    {
+     "ts": "00:33",
+     "add": false,
+     "html": "Hagrid đưa vé tàu ghi sân ga 9¾ rồi biến mất, để Harry một mình giữa nhà ga King's Cross."
+    }
+   ],
+   "why": "Đây là hồi “cẩm nang thế giới”, nhưng mỗi cảnh mua sắm đều cài một manh mối: gói đồ hầm 713, Quirrell né cái bắt tay, cây đũa anh em. Phim dạy khán giả quan sát đúng cách mà sau này ba nhân vật chính sẽ phải làm.",
+   "name": "Hẻm Xéo",
+   "fromMin": 19,
+   "toMin": 34,
+   "audio": "audio/p1-hoi-2.mp3"
+  },
+  {
+   "label": "Hồi 3",
+   "from": "00:34",
+   "to": "00:52",
+   "color": "#e0884a",
+   "title": "Chuyến tàu, chiếc mũ, và một gia đình mới",
+   "paras": [
+    {
+     "ts": "00:34",
+     "add": false,
+     "html": "Không ai biết sân ga 9¾, trừ một bà mẹ tóc đỏ đông con: bà Weasley chỉ cho Harry cách chạy thẳng vào bức tường giữa sân ga 9 và 10. Trên tàu tốc hành, Ron Weasley xin ngồi chung vì toa nào cũng kín. Harry mua hết xe đẩy đồ ngọt: đậu đủ vị Bertie Bott, ếch sô-cô-la kèm thẻ phù thủy nổi tiếng. Đó là lần đầu Harry có tiền và có người để chia. Hermione Granger ghé vào tìm con cóc của Neville, chê câu thần chú làm chuột hóa vàng của Ron, tự sửa kính cho Harry, và nói với Ron rằng cậu có vết bẩn trên mũi."
+    },
+    {
+     "ts": "00:40",
+     "add": false,
+     "html": "Hagrid đưa học sinh năm nhất đi thuyền qua hồ; tòa lâu đài sáng đèn hiện ra. Giáo sư McGonagall giới thiệu bốn nhà Gryffindor, Hufflepuff, Ravenclaw, Slytherin và luật điểm: thành tích được cộng, phạm luật bị trừ, cuối năm nhà nhiều điểm nhất thắng Cúp Nhà. Draco Malfoy chen vào, chê tóc đỏ và áo cũ của Ron, rồi chìa tay mời Harry làm bạn với “đúng loại người”. Harry từ chối. Cái bắt tay bị từ chối này là quyết định đạo đức đầu tiên của Harry."
+    },
+    {
+     "ts": "00:44",
+     "add": false,
+     "html": "Đại Sảnh Đường có trần được phù phép như bầu trời đêm. Dumbledore cảnh báo Rừng Cấm và hành lang tầng ba, nơi dành cho ai muốn chết một cách đau đớn. Chiếc Mũ Phân loại xếp Hermione và Ron vào Gryffindor, Malfoy vào Slytherin. Khi đến lượt, Harry nhìn thấy Snape và vết sẹo nhói đau. Chiếc mũ cân nhắc: có can đảm, đầu óc không tệ, có tài, và khát khao chứng tỏ bản thân. Nó nói Slytherin có thể giúp cậu thành vĩ đại. Harry lẩm bẩm “không phải Slytherin”, và chiếc mũ tôn trọng lựa chọn: Gryffindor."
+    },
+    {
+     "ts": "00:48",
+     "add": false,
+     "html": "Bữa tiệc mở màn, các con ma xuất hiện, Percy giới thiệu Snape: dạy Độc dược, chủ nhiệm Slytherin, được đồn là thèm muốn công việc của Quirrell. Cầu thang thì thích đổi hướng; bức chân dung đòi mật khẩu."
+    }
+   ],
+   "why": "Chiếc mũ đặt ra luận đề của cả loạt phim: con người được định nghĩa bởi lựa chọn hơn là bởi năng lực. Đồng thời, vết sẹo đau khi nhìn về phía Snape và Quirrell là lời nói dối khéo nhất của phim: nó hướng mắt ta vào sai người.",
+   "name": "Đến Hogwarts",
+   "fromMin": 34,
+   "toMin": 52,
+   "audio": "audio/p1-hoi-3.mp3"
+  },
+  {
+   "label": "Hồi 4",
+   "from": "00:52",
+   "to": "01:18",
+   "color": "#d6b23a",
+   "title": "Học kỳ đầu, con chó ba đầu và con quỷ khổng lồ",
+   "paras": [
+    {
+     "ts": "00:52",
+     "add": true,
+     "html": "Harry và Ron đến muộn lớp Biến hình. Ở lớp Độc dược, Snape gọi Harry là “người nổi tiếng mới”, hỏi dồn ba câu mà Harry không trả lời được, rồi mỉa rằng danh tiếng không phải là tất cả. Harry đáp lại rằng Hermione rõ ràng biết, sao thầy không hỏi bạn ấy. Snape bắt Hermione bỏ tay xuống, tự trả lời cả ba câu (rễ cây lan nhật quang với ngải đắng thành thuốc ngủ cực mạnh, sỏi bezoar lấy từ dạ dày dê giải được hầu hết chất độc, và hai cái tên kia thực ra chỉ là một loài cây), rồi trừ Gryffindor 5 điểm vì sự hỗn láo của Harry. Bài báo trên Nhật báo Tiên tri cho biết Gringotts bị đột nhập, nhưng hầm 713 đã được rút sạch ngay trong ngày hôm đó. Harry nhận ra đó là hầm mình đã ghé cùng Hagrid."
+    },
+    {
+     "ts": "00:58",
+     "add": false,
+     "html": "Buổi học bay đầu tiên: chổi của Neville bay mất kiểm soát, cậu gãy cổ tay. Malfoy nhặt quả cầu Gợi nhớ của Neville, bay lên thách Harry. Harry, lần đầu cưỡi chổi, đuổi theo và bắt được quả cầu trong một cú lao dốc. McGonagall gọi Harry đi; mọi người tưởng cậu bị đuổi học. Hóa ra bà giới thiệu Harry với Oliver Wood làm Tầm thủ cho Gryffindor, cầu thủ năm nhất đầu tiên sau một thế kỷ. Cha Harry cũng từng là Tầm thủ."
+    },
+    {
+     "ts": "01:04",
+     "add": false,
+     "html": "Cầu thang đổi hướng, đẩy ba đứa lên tầng ba bị cấm. Chạy trốn bà mèo của thầy Filch, Hermione mở khóa một cánh cửa bằng thần chú Alohomora. Sau cửa là con chó khổng lồ ba đầu. Thoát ra rồi, Hermione chỉ ra điều hai cậu bé bỏ lỡ: con chó đứng trên một cửa sập, nó đang canh giữ thứ gì đó. Ngay sau đó Wood dạy Harry luật Quidditch: ba loại bóng, và quả Snitch vàng mà Tầm thủ phải bắt."
+    },
+    {
+     "ts": "01:09",
+     "add": false,
+     "html": "Lớp Bùa chú học thần chú bay Wingardium Leviosa. Hermione sửa cách Ron phát âm, làm được trước cả lớp. Ron chê cô là cơn ác mộng, không ai thèm chơi; Hermione nghe được, khóc cả buổi chiều trong nhà vệ sinh nữ. Đêm Halloween, Quirrell chạy vào Đại Sảnh Đường báo có quỷ khổng lồ trong hầm, rồi ngất. Harry và Ron chạy đi tìm Hermione, đối mặt con quỷ trong nhà vệ sinh. Ron dùng chính câu thần chú vừa bị chê, nhấc cây chùy của con quỷ lên và thả xuống đầu nó."
+    },
+    {
+     "ts": "01:15",
+     "add": false,
+     "html": "Hermione nói dối McGonagall để nhận lỗi về mình. Trên đường về, Harry cảm ơn Hermione đã gỡ tội; Ron nhắc rằng hai cậu đã cứu cô, và Hermione đáp rằng có khi cô chẳng cần ai cứu nếu Ron không nói xấu cô. Đó là khoảnh khắc ba người thành bạn. Harry nhận thấy Snape đi khập khiễng, chân bị thương. Ba đứa ráp lại: Snape thả quỷ để đánh lạc hướng, lẻn qua con chó và bị cắn; thứ con chó canh là gói đồ Hagrid lấy từ hầm 713."
+    }
+   ],
+   "why": "Một chuỗi bài học trong lớp quay lại thành vũ khí: Alohomora mở cửa, Leviosa hạ quỷ, kỹ năng bay sẽ cứu cả nhóm ở cao trào. Phim xây quy tắc “cái gì học được sẽ được dùng”, một cấu trúc rất giống trò chơi.",
+   "name": "Học kỳ đầu",
+   "fromMin": 52,
+   "toMin": 78,
+   "audio": "audio/p1-hoi-4.mp3"
+  },
+  {
+   "label": "Hồi 5",
+   "from": "01:18",
+   "to": "01:37",
+   "color": "#4f9a83",
+   "title": "Trận Quidditch, Nicholas Flamel và chiếc áo tàng hình",
+   "paras": [
+    {
+     "ts": "01:19",
+     "add": false,
+     "html": "Một gói hàng đến cho Harry: chổi Nimbus 2000. Trận đấu Gryffindor gặp Slytherin bắt đầu, quả Snitch trị giá 150 điểm. Giữa trận, chổi của Harry giật dữ dội như muốn hất cậu xuống. Hermione nhìn qua ống nhòm thấy Snape nhìn chằm chằm vào Harry, môi lẩm bẩm không chớp mắt, và kết luận Snape đang ếm chổi. Cô len xuống khán đài, đốt vạt áo choàng Snape. Chổi trở lại bình thường; Harry lao xuống, suýt nôn ra quả Snitch, và Gryffindor thắng.",
+     "vis": "Ống nhòm và vạt áo bốc cháy là hình ảnh; phụ đề chỉ có câu thần chú và tiếng la."
+    },
+    {
+     "ts": "01:28",
+     "add": false,
+     "html": "Hagrid không tin Snape có tội, rồi lỡ lời hai lần: con chó tên là Fluffy, của chính ông, và thứ nó canh là chuyện giữa Dumbledore và Nicholas Flamel. Ba đứa không biết Flamel là ai. Hermione về nhà dịp Giáng sinh, giao việc tra cứu cho hai cậu bạn ở lại trường."
+    },
+    {
+     "ts": "01:30",
+     "add": false,
+     "html": "Sáng Giáng sinh, Harry lần đầu có quà: áo len bà Weasley đan và một chiếc áo choàng tàng hình kèm mẩu giấy không ký tên, nói đây là đồ cha cậu để lại, hãy dùng cho tốt. Đêm đó Harry mặc áo vào khu sách hạn chế tìm Flamel, làm rơi đèn, phải chạy. Trên đường trốn cậu nghe được Snape dồn ép Quirrell, bảo hắn suy nghĩ xem lòng trung thành của mình đặt ở đâu."
+    }
+   ],
+   "why": "Đây là hồi mà phim “bày bằng chứng giả” hiệu quả nhất. Mọi thứ ba đứa trẻ thấy đều đúng về mặt sự kiện (Snape có lẩm bẩm, Snape có dọa Quirrell) nhưng sai về ý nghĩa. Khán giả được mời đoán cùng chúng và sai cùng chúng.",
+   "name": "Quidditch & Flamel",
+   "fromMin": 78,
+   "toMin": 97,
+   "audio": "audio/p1-hoi-5.mp3"
+  },
+  {
+   "label": "Hồi 6",
+   "from": "01:37",
+   "to": "02:00",
+   "color": "#3f7ec2",
+   "title": "Tấm gương, viên đá, con rồng và khu rừng",
+   "paras": [
+    {
+     "ts": "01:37",
+     "add": true,
+     "html": "Chạy trốn, Harry lạc vào một căn phòng có tấm gương lớn. Cậu nhìn thấy cha mẹ mình đứng sau lưng. Cậu kéo Ron đến; Ron lại thấy mình làm Thủ lĩnh Nam sinh, cầm Cúp Quidditch. Hôm sau Harry từ chối cả chơi cờ lẫn đi thăm Hagrid; Ron đoán ra ý định của bạn và khuyên đừng quay lại, vì tấm gương có gì đó không ổn. Đêm đó Harry vẫn quay lại một mình, và Dumbledore đã chờ sẵn. Cụ giải thích đây là Tấm gương Ảo ảnh (Erised, viết ngược của “desire”): người hạnh phúc nhất sẽ chỉ thấy chính mình như vốn là. Tấm gương không cho kiến thức hay sự thật; người ta đã mòn mỏi, thậm chí phát điên trước nó. Nó sẽ được chuyển đi, và cụ dặn Harry đừng tìm lại, vì không nên mải mê mơ mộng mà quên sống."
+    },
+    {
+     "ts": "01:42",
+     "add": true,
+     "html": "Mùa thi đến gần. Hermione dò bài Ron và báo tin bút lông dự thi sẽ được ếm bùa chống quay cóp. Neville nhảy lò cò vào phòng sinh hoạt chung vì bị Malfoy ếm bùa Khóa chân, và được bạn bè khuyên phải học cách đứng lên chống lại người khác. Rồi Harry lật lại tấm thẻ Dumbledore từ hộp ếch sô-cô-la trên tàu: Dumbledore nổi tiếng vì đánh bại phù thủy hắc ám Grindelwald năm 1945 và nghiên cứu giả kim cùng cộng sự Nicholas Flamel. Cái tên đã nằm trong túi Harry từ ngày đầu."
+    },
+    {
+     "ts": "01:44",
+     "add": false,
+     "html": "Hermione lôi ra một cuốn sách “đọc giải trí” và tìm ra: Flamel là người duy nhất tạo ra Hòn đá Phù thủy, thứ biến kim loại thành vàng và làm ra Thuốc trường sinh. Ông vừa tròn 665 tuổi. Hagrid xác nhận Snape là một trong các giáo viên bảo vệ viên đá, và lỡ lời lần thứ ba: không ai biết cách qua Fluffy trừ ông và Dumbledore."
+    },
+    {
+     "ts": "01:46",
+     "add": false,
+     "html": "Trong lò sưởi nhà Hagrid, một quả trứng nở ra rồng Norbert, loại Đuôi gai Na Uy. Hagrid “thắng” quả trứng từ một người lạ trong quán rượu. Malfoy nhìn trộm và tố giác. McGonagall trừ mỗi đứa 50 điểm và phạt cấm túc cả bốn, kể cả Malfoy. Thầy Filch dẫn chúng đến chỗ Hagrid, người còn đang buồn vì Norbert đã bị gửi đi Romania."
+    },
+    {
+     "ts": "01:50",
+     "add": false,
+     "html": "Hình phạt là vào Rừng Cấm tìm một con kỳ lân bị thương. Harry đi cùng Malfoy và con chó nhát gan Fang. Họ thấy một bóng đen cúi xuống uống máu kỳ lân chết. Malfoy bỏ chạy; vết sẹo Harry đau như xé. Nhân mã Firenze xua bóng đen đi, giải thích: máu kỳ lân giữ cho người sắp chết sống tiếp, nhưng chỉ là một nửa sự sống bị nguyền rủa. Ai lại chọn cuộc sống đó? Harry hiểu: Voldemort, và thứ hắn cần là viên đá."
+    },
+    {
+     "ts": "01:56",
+     "add": false,
+     "html": "Sau kỳ thi, Harry chợt nhớ lời Hagrid trên đường đến Hẻm Xéo: thật lạ khi điều Hagrid muốn nhất là một con rồng, và một người lạ lại tình cờ có trứng rồng. Hagrid kể người lạ trùm mũ, rất hứng thú với Fluffy, và ông đã khoe cách ru nó ngủ: chơi nhạc. McGonagall cho biết Dumbledore vừa bị gọi gấp về Bộ Pháp thuật. Ba đứa quyết định xuống cửa sập ngay đêm đó."
+    }
+   ],
+   "why": "Phân cảnh tấm gương là trái tim cảm xúc của phim và cũng là chiếc chìa khóa cơ học của cao trào. Phim dạy luật của tấm gương bằng một khoảnh khắc buồn để khi luật đó được áp dụng, ta hiểu mà không cần giải thích lại.",
+   "name": "Gương, rồng, rừng",
+   "fromMin": 97,
+   "toMin": 120,
+   "audio": "audio/p1-hoi-6.mp3"
+  },
+  {
+   "label": "Hồi 7",
+   "from": "02:00",
+   "to": "02:13",
+   "color": "#6b78d6",
+   "title": "Bốn thử thách dưới cửa sập",
+   "paras": [
+    {
+     "ts": "01:59",
+     "add": false,
+     "html": "Neville chặn ba đứa ở phòng sinh hoạt chung, sẵn sàng đánh nhau để Gryffindor không bị trừ điểm nữa. Hermione xin lỗi rồi dùng bùa Hóa đá toàn thân. Phòng tầng ba: Fluffy đã ngủ dưới tiếng đàn hạc được phù phép, nghĩa là có người vào trước. Đàn ngừng; ba đứa nhảy xuống."
+    },
+    {
+     "ts": "02:02",
+     "add": false,
+     "html": "<b>Thử thách 1, Lưới Quỷ.</b> Dây leo siết chặt ai giãy giụa. Hermione thả lỏng và rơi xuống an toàn; Harry làm theo; Ron hoảng loạn. Hermione nhớ câu vè môn Thảo dược: cây này sợ ánh nắng. Một tia sáng giải thoát Ron."
+    },
+    {
+     "ts": "02:04",
+     "add": false,
+     "html": "<b>Thử thách 2, chìa khóa có cánh.</b> Hàng nghìn chiếc chìa bay như chim; cánh cửa chống thần chú mở khóa. Harry nhận ra chiếc chìa cũ kỹ có cánh gãy, cưỡi chổi đuổi theo trong khi bầy chìa lao vào cậu, bắt được và ném cho Hermione."
+    },
+    {
+     "ts": "02:06",
+     "add": false,
+     "html": "<b>Thử thách 3, bàn cờ phù thủy.</b> Ba đứa thế chỗ quân đen; Ron chỉ huy. Quân bị ăn bị đập vỡ thật. Ron nhận ra nước thắng duy nhất là để Hậu ăn mình, mở đường cho Harry chiếu tướng. Hermione phản đối; Ron nói chính Harry phải đi tiếp, không phải cậu, không phải Hermione. Ron bị Hậu đánh ngã bất tỉnh; Harry chiếu bí.",
+     "vis": "Phụ đề SDH chỉ ghi tiếng Ron hét; việc cậu bất tỉnh là hình ảnh."
+    },
+    {
+     "ts": "02:12",
+     "add": false,
+     "html": "Hermione ở lại lo cho Ron và gửi cú cho Dumbledore. Harry nói cô giỏi hơn mình; cô đáp rằng sách vở và sự thông minh không phải tất cả, còn có tình bạn và lòng dũng cảm."
+    }
+   ],
+   "why": "Mỗi thử thách là một bài kiểm tra dành riêng cho một người: kiến thức của Hermione, kỹ năng bay của Harry, chiến thuật và sự hy sinh của Ron. Phim chuyển đổi tình bạn thành cơ chế: không ai qua được một mình.",
+   "name": "Cửa sập",
+   "fromMin": 120,
+   "toMin": 133,
+   "audio": "audio/p1-hoi-7.mp3"
+  },
+  {
+   "label": "Hồi 8",
+   "from": "02:13",
+   "to": "02:29",
+   "color": "#c65aa0",
+   "title": "Hai khuôn mặt, một lựa chọn",
+   "paras": [
+    {
+     "ts": "02:13",
+     "add": false,
+     "html": "Trước tấm gương không phải Snape, mà là Quirrell, hết lắp bắp. Hắn giải thích: chính hắn ếm chổi Harry ở trận Quidditch; Snape đọc thần chú phản lại, và khi áo Snape bốc cháy, Quirrell mất giao tiếp bằng mắt. Hắn thả quỷ khổng lồ; Snape không bị lừa, lên tầng ba chặn hắn, và từ đó không rời mắt khỏi hắn. Nhưng Quirrell nói hắn không bao giờ một mình."
+    },
+    {
+     "ts": "02:14",
+     "add": false,
+     "html": "Quirrell thấy mình cầm viên đá trong gương nhưng không lấy được. Một giọng nói bảo hãy dùng thằng bé. Harry nhìn vào gương và thấy chính mình bỏ viên đá vào túi, rồi cảm thấy viên đá nằm trong túi thật. Cậu nói dối rằng mình thấy đang bắt tay Dumbledore và thắng Cúp Nhà. Giọng nói biết cậu nói dối và đòi được nói chuyện trực tiếp. Quirrell tháo khăn xếp: gương mặt Voldemort mọc sau gáy hắn."
+    },
+    {
+     "ts": "02:16",
+     "add": false,
+     "html": "Voldemort thừa nhận mình chỉ là một ký sinh trùng, máu kỳ lân giữ hắn sống nhưng không cho hắn thân thể; viên đá thì có thể. Hắn dụ Harry: cùng nhau họ có thể mang cha mẹ cậu trở lại. Không có thiện hay ác, chỉ có quyền lực và những kẻ quá yếu để tìm nó. Harry gọi hắn là kẻ nói dối. Quirrell lao vào bóp cổ Harry, nhưng tay hắn hóa thành cát bụi ở chỗ chạm vào da Harry. Harry ôm lấy mặt hắn; Quirrell tan rã. Bóng ma của Voldemort lao xuyên qua Harry và cậu ngất đi.",
+     "vis": "Việc Quirrell hóa cát và bóng ma lao qua Harry là hình ảnh, không có lời."
+    },
+    {
+     "ts": "02:20",
+     "add": false,
+     "html": "Harry tỉnh dậy ở bệnh thất giữa đống quà. Dumbledore cho biết Ron và Hermione bình an, viên đá đã bị hủy theo thỏa thuận với Flamel, người sẽ chết sau khi thu xếp xong mọi việc. Cụ giải thích: chỉ ai muốn tìm viên đá nhưng không muốn dùng nó mới lấy được nó. Quirrell không chạm được vào Harry vì mẹ cậu đã hy sinh để bảo vệ cậu, để lại một dấu ấn vô hình sống trong da: tình yêu. Cụ thử một hạt đậu đủ vị, mong là kẹo bơ, ra vị ráy tai."
+    },
+    {
+     "ts": "02:24",
+     "add": false,
+     "html": "Tiệc cuối năm: Slytherin dẫn đầu với 472 điểm, Gryffindor cuối bảng với 312. Dumbledore cộng thêm 50 cho Hermione, 50 cho Ron, 60 cho Harry, và 10 cho Neville vì dám đứng lên chống lại bạn bè. Gryffindor lên 482 điểm và thắng cúp. Hagrid tặng Harry một cuốn album ảnh cha mẹ. Trên sân ga, Harry nói mình không thật sự về nhà."
+    }
+   ],
+   "why": "Câu đố được giải bằng chính bài học của tấm gương: lòng ham muốn không vụ lợi. Vũ khí cuối cùng không phải câu thần chú nào mà là tình yêu được để lại. Câu cuối khép vòng cung: “nhà” không còn là Privet Drive.",
+   "name": "Đối đầu & kết",
+   "fromMin": 133,
+   "toMin": 166,
+   "audio": "audio/p1-hoi-8.mp3"
+  }
+ ],
+ "sdh": {
+  "title": "Bản phụ đề SDH này có gì khác",
+  "intro": [
+   "Bản phụ đề SDH dài khoảng 159 phút, hơn bản trước chừng 7 phút, vì nó đi kèm một phiên bản phim có thêm sáu cảnh ngắn (đánh dấu “cảnh bổ sung” trong phần cốt truyện). Điều thú vị là các cảnh này không chỉ kéo dài phim: ba trong số đó vá đúng ba chỗ hổng của bản chiếu rạp."
+  ],
+  "table": {
+   "head": [
+    "Cảnh bổ sung",
+    "Lúc",
+    "Tác dụng với câu chuyện"
+   ],
+   "rows": [
+    [
+     "Đồng phục Smeltings của Dudley",
+     "00:08",
+     "Đào sâu sự bất công ở nhà Dursley trước khi lá thư đến"
+    ],
+    [
+     "Găng tay da rồng, Hagrid muốn có rồng",
+     "00:20",
+     "<b>Vá lỗ hổng:</b> bản rạp để Harry nói “Hagrid kể với tớ từ lần đầu gặp” mà khán giả chưa từng thấy lời kể đó"
+    ],
+    [
+     "Snape tự trả lời và trừ điểm",
+     "00:55",
+     "Cho Harry một câu đáp trả, và cho Snape thêm lý do ghét Harry"
+    ],
+    [
+     "“Bạn bè để làm gì”",
+     "01:17",
+     "Đánh dấu rõ khoảnh khắc ba người trở thành bộ ba"
+    ],
+    [
+     "Ron cảnh báo về tấm gương",
+     "01:39",
+     "Cho thấy Ron hiểu bạn hơn vẻ ngoài vô tư"
+    ],
+    [
+     "Ôn thi, Neville bị ếm, thẻ Dumbledore",
+     "01:42",
+     "<b>Vá hai lỗ hổng:</b> Harry tìm ra tên Flamel từ đâu, và vì sao 10 điểm cho lòng can đảm của Neville là xứng đáng"
+    ]
+   ]
+  },
+  "notes": [
+   "50 mô tả âm thanh, gom theo loại. Tiếng mèo đầu tiên (phút 1) là của giáo sư McGonagall trong hình dạng mèo; những lần sau là bà Norris của thầy Filch, luôn báo hiệu ba đứa sắp bị bắt quả tang.",
+   "Tiếng hét rải đều suốt phim nhưng mỗi lần là một người khác: Dudley, Neville, Hermione, Malfoy, Ron. Phút 110–114 dày đặc nhất: tiếng sói, lá xào xạc, tiếng vó ngựa, cả một cảnh rừng được dựng bằng âm thanh.",
+   "Chi tiết đáng chú ý: giọng của Voldemort sau gáy Quirrell được ghi là “MAN” (một người đàn ông) suốt bốn câu, và chỉ đổi thành “VOLDEMORT” khi gương mặt hắn lộ ra. Phần 2 làm y hệt với giọng nói trong tường."
+  ],
+  "h3": [
+   "Bản đồ âm thanh theo phút phim",
+   "Ai được gắn nhãn người nói nhiều nhất"
+  ]
+ },
+ "themesTitle": "Năm chủ đề lớn",
+ "themesIntro": "Bên dưới lớp phép thuật, phim là một câu chuyện cổ tích rất cổ điển. Nhìn bằng con mắt hệ thống, năm chủ đề này nối với nhau như những bánh răng: lựa chọn định hình con người, con người tạo nên tình bạn, tình bạn và tình yêu thắng được ham muốn quyền lực.",
+ "themes": [
+  {
+   "title": "1. Lựa chọn quan trọng hơn năng lực",
+   "html": "<p>Chiếc mũ thấy ở Harry đủ tố chất cho Slytherin, nhưng cậu chọn khác và chiếc mũ chấp nhận. Harry từ chối bàn tay của Malfoy. Voldemort và Harry dùng hai cây đũa anh em, cùng mồ côi, cùng được đánh giá là “vĩ đại”. Thứ phân biệt họ chỉ là lựa chọn.</p><p>Phim không giảng điều này bằng lời; nó đặt Harry vào ba ngã rẽ (mũ, Malfoy, Voldemort) và để khán giả tự thấy cùng một mẫu hình.</p>"
+  },
+  {
+   "title": "2. Ham muốn và sự tự chủ",
+   "html": "<p>Tấm gương là một cỗ máy đo ham muốn. Ron muốn được công nhận, Harry muốn có gia đình, Quirrell muốn quyền lực. Dumbledore cảnh báo việc sống trong mơ, và rồi luật của viên đá thưởng cho đúng người không muốn dùng nó.</p><p>Nếu bạn quen với Kahneman, có thể đọc tấm gương như hệ thống 1 bị khuếch đại: nó cho ta thứ ta muốn thấy, không cho ta sự thật.</p>"
+  },
+  {
+   "title": "3. Danh tiếng không phải giá trị",
+   "html": "<p>Ai cũng biết tên Harry trước khi cậu làm gì. Snape mỉa đúng điều đó trong buổi học đầu. Phim cho Harry kiếm lại danh tiếng bằng hành động: bắt quả cầu, cứu Hermione, đi tới cửa cuối. Cúp Nhà được quyết bằng điểm thưởng cho việc làm, không phải cho cái tên.</p>"
+  },
+  {
+   "title": "4. Tình bạn như một hệ thống bổ trợ",
+   "html": "<p>Ba người là ba năng lực khác nhau: tri thức, chiến thuật, can đảm và bản năng. Thử thách dưới cửa sập được thiết kế để không ai một mình vượt qua. Ngay cả điểm thưởng cuối cùng cũng chia đều cho từng đóng góp, và 10 điểm của Neville mới là điểm quyết định.</p>"
+  },
+  {
+   "title": "5. Tình yêu là sự bảo vệ hữu hình",
+   "html": "<p>Phần mở đầu cho thấy những người lớn “bảo vệ” Harry bằng cách giấu sự thật. Phần kết cho thấy sự bảo vệ thật là sự hy sinh của Lily, thứ in vào da thịt. Phim đặt hai kiểu gia đình cạnh nhau: nhà Dursley cho cơm ăn nhưng không cho tình thương; nhà Weasley nghèo nhưng gửi áo len cho cả một cậu bé xa lạ.</p>"
+  },
+  {
+   "title": "Nghi ngờ đúng hướng, kết luận sai người",
+   "html": "<p>Phim cũng là một bài trinh thám về thiên kiến xác nhận. Ba đứa trẻ ghét Snape, nên mọi chứng cứ đều được đọc để buộc tội ông. Hermione còn nêu đúng nguyên lý (phải giữ giao tiếp bằng mắt) nhưng không kiểm tra ai khác cũng đang nhìn. Một bài học tư duy rất người lớn được kể bằng ngôn ngữ trẻ em.</p>"
+  }
+ ],
+ "setupsIntro": "Kịch bản của Steve Kloves gần như không có cảnh thừa. Bảng dưới liệt kê những chi tiết được gài sớm và được “trả” về sau, kèm mốc thời gian trong phim.",
+ "reviewTitle": "Review: một cánh cửa mở, vẽ rất kỹ",
+ "review": [
+  "Xem lại hôm nay, điều đáng nể nhất của phim là sự kiên nhẫn. Gần 50 phút đầu chưa có một nguy hiểm thật sự nào; phim dành thời gian cho những chi tiết như ếch sô-cô-la nhảy qua cửa sổ, cầu thang đổi hướng, bức chân dung đòi mật khẩu. Chris Columbus quay Hogwarts bằng ánh mắt của một đứa trẻ lần đầu bước vào, và nhạc của John Williams biến cảm giác đó thành một chủ đề âm nhạc dễ nhận ra.",
+  "Dàn diễn viên trưởng thành gần như hoàn hảo: Alan Rickman (Snape) chỉ cần một câu thoại kéo dài là đủ gây sợ; Maggie Smith (McGonagall) nghiêm mà ấm; Robbie Coltrane (Hagrid) làm cho chuyện lỡ lời trở thành nét duyên chứ không chỉ là công cụ kịch bản; Richard Harris (Dumbledore) mềm mỏng, đầy ẩn ý. Ba diễn viên nhí Daniel Radcliffe, Rupert Grint, Emma Watson còn non, đôi chỗ đọc thoại cứng, nhưng sự non nớt đó lại hợp với nhân vật năm nhất.",
+  "Điểm yếu nằm ở nhịp phần cuối. Ba thử thách dưới cửa sập diễn ra trong khoảng mười phút, và màn đối đầu với Quirrell được giải quyết bằng một lời giải thích sau đó trong bệnh thất. Phần hành động được để cho hình ảnh tự nói, nhưng kỹ xảo năm 2001 (con quỷ khổng lồ, gương mặt Voldemort) nay đã lộ rõ tuổi. Ngoài ra, phim trung thành với sách đến mức đôi lúc giống một danh sách những cảnh phải có hơn là một bộ phim có quan điểm riêng."
+ ],
+ "pros": [
+  "Dựng thế giới tuyệt vời: mỗi đạo cụ đều có quy tắc riêng và nhiều đạo cụ quay lại để giải quyết vấn đề.",
+  "Kịch bản chặt: cài cắm và trả lời đầy đủ, gần như không có cảnh thừa.",
+  "Tấm gương Ảo ảnh: một phân cảnh vừa cảm động vừa là chìa khóa của cao trào.",
+  "Bí ẩn “ai là kẻ chủ mưu” đánh lừa người xem một cách công bằng, các manh mối đều được bày ra.",
+  "Dàn diễn viên người lớn đẳng cấp, nhạc nền trở thành biểu tượng."
+ ],
+ "cons": [
+  "Hơn 150 phút, phần mở đầu dài với khán giả đã biết truyện.",
+  "Cao trào ngắn, lời giải được kể lại thay vì cho xem.",
+  "Kỹ xảo CGI (quỷ khổng lồ, nhân mã, gương mặt sau gáy) đã cũ.",
+  "Diễn xuất nhóm nhí chưa đều, nhiều câu thoại mang tính giải thích.",
+  "Kết thúc bằng 170 điểm “phút chót” khiến hệ thống điểm cả năm có vẻ tùy hứng."
+ ],
+ "verdict": "<b>Tổng kết 8/10.</b> Một bộ phim mở màn đúng nghĩa: không phải phần hay nhất của loạt phim, nhưng là phần đặt nền móng chính xác nhất. Xem để hiểu thế giới, xem lại để nhận ra mọi manh mối đã nằm sẵn từ đầu.",
+ "questions": [
+  "Nếu chiếc mũ xếp Harry vào Slytherin, điều gì trong câu chuyện sẽ phải thay đổi để cậu vẫn là người tốt?",
+  "Dumbledore đưa Harry cho nhà Dursley “vì muốn tốt cho cậu”. Quyết định đó đúng hay chỉ thuận tiện cho người lớn?",
+  "Bạn sẽ thấy gì trong Tấm gương Ảo ảnh? Câu trả lời đó cho biết điều gì về bạn ở thời điểm này?",
+  "Ba đứa trẻ sai về Snape vì đâu: thiếu dữ kiện, hay đã quyết định từ trước rồi mới đi tìm dữ kiện?",
+  "Hệ thống điểm nhà khuyến khích hành vi gì? Nếu bạn thiết kế lại, bạn sẽ thưởng điều gì?"
+ ],
+ "spoilerFrom": 4,
+ "bins": [
+  76,
+  82,
+  81,
+  113,
+  95,
+  99,
+  107,
+  91,
+  60,
+  61,
+  123,
+  95,
+  86,
+  80,
+  90
+ ],
+ "cast": [
+  {
+   "name": "Harry Potter",
+   "actor": "Daniel Radcliffe",
+   "count": 75,
+   "desc": "Cậu bé mồ côi 11 tuổi, tò mò, tốt bụng, liều lĩnh. Mang vết sẹo tia chớp và một danh tiếng mà cậu không hiểu. Điểm mạnh là bản năng và lòng can đảm; điểm yếu là hành động trước khi đủ thông tin."
+  },
+  {
+   "name": "Rubeus Hagrid",
+   "actor": "Robbie Coltrane",
+   "count": 25,
+   "desc": "Người giữ khóa và sân trường, khổng lồ, hiền lành, mê sinh vật nguy hiểm. Là cánh cửa đưa Harry vào thế giới phù thủy và là nguồn “lộ bí mật” chính của cốt truyện."
+  },
+  {
+   "name": "Ron Weasley",
+   "actor": "Rupert Grint",
+   "count": 25,
+   "desc": "Người bạn đầu tiên, con thứ sáu trong một gia đình phù thủy nghèo đông con. Hay sợ, hay đùa, sống trong cái bóng các anh, nhưng là kỳ thủ xuất sắc và sẵn sàng hy sinh."
+  },
+  {
+   "name": "Albus Dumbledore",
+   "actor": "Richard Harris",
+   "count": 21,
+   "desc": "Hiệu trưởng Hogwarts, phù thủy duy nhất Voldemort sợ. Nói ít, ẩn ý nhiều, quan sát từ xa và để Harry tự học bài học của mình."
+  },
+  {
+   "name": "Hermione Granger",
+   "actor": "Emma Watson",
+   "count": 17,
+   "desc": "Con nhà Muggle, thuộc lòng sách giáo khoa trước khi nhập học. Ban đầu bị xem là kẻ biết tuốt khó ưa; dần trở thành bộ não của nhóm."
+  },
+  {
+   "name": "Severus Snape",
+   "actor": "Alan Rickman",
+   "count": 21,
+   "desc": "Thầy dạy Độc dược, chủ nhiệm Slytherin, ghét Harry ra mặt. Là nghi phạm hoàn hảo, và cũng là người âm thầm bảo vệ Harry suốt cả phim.",
+   "safe": "Thầy dạy Độc dược, chủ nhiệm Slytherin, ghét Harry ra mặt."
+  },
+  {
+   "name": "Quirrell",
+   "actor": "Ian Hart",
+   "count": 8,
+   "desc": "Thầy Phòng chống Nghệ thuật Hắc ám, nói lắp, nhút nhát, quấn khăn xếp. Là vỏ bọc cho kẻ thù thật sự.",
+   "safe": "Thầy Phòng chống Nghệ thuật Hắc ám, nói lắp, nhút nhát, quấn khăn xếp."
+  },
+  {
+   "name": "Voldemort",
+   "actor": "Ian Hart (lồng tiếng) · Richard Bremmer",
+   "count": 10,
+   "desc": "Phù thủy hắc ám đã giết cha mẹ Harry, giờ chỉ còn là một linh hồn tàn tạ, sống nhờ máu kỳ lân và thân xác người khác.",
+   "safe": "Phù thủy hắc ám đã giết cha mẹ Harry và biến mất từ đêm đó."
+  },
+  {
+   "name": "Draco Malfoy",
+   "actor": "Tom Felton",
+   "count": 8,
+   "desc": "Cậu bé nhà Slytherin, kiêu ngạo về dòng dõi, kẻ đối nghịch học đường của Harry."
+  },
+  {
+   "name": "Neville Longbottom",
+   "actor": "Matthew Lewis",
+   "count": 7,
+   "desc": "Vụng về, hay quên, luôn mất con cóc Trevor. Người cuối cùng ghi điểm quyết định cho Gryffindor."
+  },
+  {
+   "name": "Minerva McGonagall",
+   "actor": "Maggie Smith",
+   "count": 6,
+   "desc": "Phó hiệu trưởng, chủ nhiệm Gryffindor, nghiêm khắc nhưng công bằng; chính bà phát hiện tài bay của Harry."
+  },
+  {
+   "name": "Gia đình Dursley",
+   "actor": "Richard Griffiths · Fiona Shaw · Harry Melling",
+   "count": null,
+   "desc": "Dượng Vernon, dì Petunia và Dudley: hình mẫu đối lập với gia đình, sợ mọi thứ khác thường và trút nỗi sợ đó lên Harry."
+  }
+ ],
+ "setups": [
+  [
+   "Hagrid nói rất muốn có một con rồng (cảnh bổ sung)",
+   "00:20",
+   "Harry nhận ra người lạ có sẵn trứng rồng là có chủ đích",
+   "01:57"
+  ],
+  [
+   "Tấm thẻ ếch sô-cô-la in hình Dumbledore trên tàu",
+   "00:38",
+   "Mặt sau tấm thẻ nhắc tên Nicholas Flamel",
+   "01:43"
+  ],
+  [
+   "Neville được khuyên phải biết đứng lên (cảnh bổ sung)",
+   "01:43",
+   "Neville chặn ba bạn và nhận 10 điểm quyết định",
+   "02:27"
+  ],
+  [
+   "Harry nói chuyện được với rắn",
+   "00:06",
+   "Chưa được giải thích trong phim này, để dành cho phần sau",
+   "—"
+  ],
+  [
+   "Gói nhỏ trong hầm 713",
+   "00:26",
+   "Chính là Hòn đá Phù thủy dưới cửa sập",
+   "01:44"
+  ],
+  [
+   "Quirrell không bắt tay Harry",
+   "00:22",
+   "Quirrell không thể chạm vào da Harry mà không bị thiêu",
+   "02:18"
+  ],
+  [
+   "Cây đũa anh em với cây đũa gây ra vết sẹo",
+   "00:29",
+   "Mối liên kết Harry và Voldemort, được mở rộng ở các phần sau",
+   "—"
+  ],
+  [
+   "Vết sẹo đau khi nhìn về phía Snape và Quirrell",
+   "00:46",
+   "Đau vì Voldemort ở sau gáy Quirrell, không phải vì Snape",
+   "02:16"
+  ],
+  [
+   "Thần chú Alohomora",
+   "01:05",
+   "Mở cửa phòng tầng ba vào đêm cuối",
+   "02:00"
+  ],
+  [
+   "Wingardium Leviosa",
+   "01:09",
+   "Ron hạ gục con quỷ khổng lồ",
+   "01:14"
+  ],
+  [
+   "Harry bay giỏi bẩm sinh",
+   "01:01",
+   "Bắt chiếc chìa khóa có cánh gãy",
+   "02:05"
+  ],
+  [
+   "Ron chơi cờ phù thủy",
+   "01:29",
+   "Chỉ huy ván cờ người thật và hy sinh",
+   "02:06"
+  ],
+  [
+   "Hermione học Thảo dược",
+   "02:03",
+   "Giải thoát nhóm khỏi Lưới Quỷ",
+   "02:03"
+  ],
+  [
+   "Snape lẩm bẩm không chớp mắt",
+   "01:24",
+   "Snape đọc thần chú phản lại để cứu Harry",
+   "02:13"
+  ],
+  [
+   "Tấm gương Ảo ảnh",
+   "01:37",
+   "Luật ẩn giấu viên đá: chỉ ai không muốn dùng mới lấy được",
+   "02:21"
+  ],
+  [
+   "Hagrid luôn lỡ lời",
+   "01:28",
+   "Hagrid đã khoe cách ru Fluffy với người lạ trùm mũ",
+   "01:57"
+  ],
+  [
+   "Neville chặn ba bạn",
+   "02:00",
+   "10 điểm quyết định giúp Gryffindor thắng cúp",
+   "02:26"
+  ],
+  [
+   "Thư không ký tên “hãy dùng cho tốt”",
+   "01:31",
+   "Ngầm hé lộ người gửi là Dumbledore",
+   "—"
+  ]
+ ],
+ "score": [
+  [
+   "Dựng thế giới",
+   9.5
+  ],
+  [
+   "Kịch bản và cấu trúc",
+   8.5
+  ],
+  [
+   "Diễn xuất",
+   8
+  ],
+  [
+   "Nhạc và không khí",
+   9.5
+  ],
+  [
+   "Nhịp phim",
+   6.5
+  ],
+  [
+   "Kỹ xảo nhìn lại hôm nay",
+   6
+  ],
+  [
+   "Giá trị xem lại",
+   8.5
+  ]
+ ],
+ "quotes": [
+  [
+   "You're a wizard, Harry.",
+   "Hagrid, 00:16 · Năm chữ chuyển phim từ bi kịch gia đình sang cổ tích."
+  ],
+  [
+   "I think I can tell the wrong sort for myself, thanks.",
+   "Harry đáp Malfoy, 00:43 · Lựa chọn đạo đức đầu tiên, trước cả chiếc mũ."
+  ],
+  [
+   "Clearly, fame isn't everything.",
+   "Snape, 00:56 · Lời mỉa trở thành một chủ đề của phim."
+  ],
+  [
+   "It does not do to dwell on dreams and forget to live.",
+   "Dumbledore, 01:41 · Linh hồn của cảnh tấm gương."
+  ],
+  [
+   "Books and cleverness. There are more important things.",
+   "Hermione, 02:12 · Bộ não của nhóm tự đặt tình bạn lên trên trí tuệ."
+  ]
+ ],
+ "lanes": [
+  [
+   "Mèo",
+   "#8f6bb0",
+   [
+    1,
+    65,
+    66,
+    94
+   ]
+  ],
+  [
+   "Cú và thư",
+   "#d6a23a",
+   [
+    11,
+    12,
+    57,
+    79
+   ]
+  ],
+  [
+   "Tiếng hét",
+   "#c8322a",
+   [
+    8,
+    60,
+    74,
+    113,
+    123,
+    132
+   ]
+  ],
+  [
+   "Rừng Cấm",
+   "#4f9a83",
+   [
+    110,
+    111,
+    112,
+    113,
+    114
+   ]
+  ],
+  [
+   "Cả lớp cười",
+   "#3f7ec2",
+   [
+    9,
+    55,
+    103,
+    104
+   ]
+  ]
+ ],
+ "speakers": [
+  [
+   "HARRY",
+   26
+  ],
+  [
+   "RON",
+   16
+  ],
+  [
+   "HERMIONE",
+   16
+  ],
+  [
+   "MAN (giọng ẩn)",
+   7
+  ],
+  [
+   "PETUNIA",
+   6
+  ],
+  [
+   "VERNON",
+   5
+  ],
+  [
+   "HAGRID",
+   5
+  ],
+  [
+   "PERCY",
+   4
+  ],
+  [
+   "LEE (bình luận)",
+   4
+  ],
+  [
+   "FILCH",
+   3
+  ]
+ ],
+ "vocab": [
+  {
+   "ts": "0:02:32",
+   "word": "tyke",
+   "vi": "đứa nhóc (cách gọi thân mật kiểu Anh)",
+   "ctx": "Hagrid nói đứa bé ngủ thiếp đi khi bay qua Bristol."
+  },
+  {
+   "ts": "0:10:00",
+   "word": "whelk",
+   "vi": "ốc whelk, một loại ốc biển",
+   "ctx": "Dượng Vernon nói cô Marge ốm vì ăn phải ốc hỏng."
+  },
+  {
+   "ts": "0:15:03",
+   "word": "prune",
+   "vi": "quả mận khô; dùng để chửi người khó tính, cau có",
+   "ctx": "Hagrid mắng dượng Vernon là đồ mận khô."
+  },
+  {
+   "ts": "0:18:26",
+   "word": "Muggle",
+   "vi": "người không có phép thuật (từ do tác giả đặt ra)",
+   "ctx": "Lần đầu Harry nghe từ này."
+  },
+  {
+   "ts": "0:20:11",
+   "word": "crikey",
+   "vi": "trời đất ơi (cảm thán kiểu Anh, Úc)",
+   "ctx": "Hagrid thốt lên khi nhắc đến rồng."
+  },
+  {
+   "ts": "0:22:59",
+   "word": "bits and bobs",
+   "vi": "đồ lặt vặt",
+   "ctx": "Hagrid chỉ các cửa hàng ở Hẻm Xéo."
+  },
+  {
+   "ts": "0:32:34",
+   "word": "codswallop",
+   "vi": "chuyện nhảm nhí",
+   "ctx": "Hagrid gạt đi lời đồn Voldemort đã chết."
+  },
+  {
+   "ts": "0:33:12",
+   "word": "blimey",
+   "vi": "trời ơi (cảm thán kiểu Anh)",
+   "ctx": "Hagrid giật mình vì đã trễ giờ."
+  },
+  {
+   "ts": "0:36:49",
+   "word": "wicked",
+   "vi": "đỉnh, tuyệt (lóng tuổi teen Anh)",
+   "ctx": "Ron phản ứng khi thấy vết sẹo."
+  },
+  {
+   "ts": "0:37:55",
+   "word": "rotten luck",
+   "vi": "xui thật",
+   "ctx": "Ron tiếc khi con ếch sô-cô-la nhảy mất."
+  },
+  {
+   "ts": "0:42:56",
+   "word": "hand-me-down",
+   "vi": "đồ dùng lại của anh chị",
+   "ctx": "Draco chê áo choàng cũ của Ron."
+  },
+  {
+   "ts": "0:45:11",
+   "word": "mental",
+   "vi": "điên, khùng (lóng Anh)",
+   "ctx": "Ron nhận xét về Hermione."
+  },
+  {
+   "ts": "0:48:57",
+   "word": "fancy",
+   "vi": "thích, mê (một thứ hoặc một người)",
+   "ctx": "Percy nói Snape mê Nghệ thuật Hắc ám."
+  },
+  {
+   "ts": "0:56:26",
+   "word": "cheek",
+   "vi": "sự hỗn láo",
+   "ctx": "Snape trừ điểm vì câu đáp của Harry."
+  },
+  {
+   "ts": "1:14:03",
+   "word": "pea brain",
+   "vi": "đồ óc bã đậu",
+   "ctx": "Ron gọi con quỷ khổng lồ."
+  },
+  {
+   "ts": "1:28:25",
+   "word": "meddle",
+   "vi": "xen vào chuyện không phải của mình",
+   "ctx": "Hagrid cảnh cáo bộ ba."
+  },
+  {
+   "ts": "1:49:35",
+   "word": "a sorry lot",
+   "vi": "một đám thảm hại",
+   "ctx": "Filch nói về bốn học sinh bị phạt."
+  },
+  {
+   "ts": "1:50:10",
+   "word": "have your wits about you",
+   "vi": "giữ đầu óc tỉnh táo, cảnh giác",
+   "ctx": "Filch dặn trước khi vào rừng."
+  },
+  {
+   "ts": "1:59:31",
+   "word": "up to something",
+   "vi": "đang toan tính chuyện gì đó",
+   "ctx": "Snape nói với bộ ba trước đêm cuối."
+  }
+ ],
+ "stats": {
+  "lines": 1339,
+  "cues": 50,
+  "dialogMin": 74.0,
+  "words": 9009,
+  "endMin": 158.7
+ }
+}

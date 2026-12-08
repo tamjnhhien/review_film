@@ -1,0 +1,20 @@
+{
+ "films": [
+  {
+   "id": "p1",
+   "title": "Harry Potter và Hòn đá Phù thủy",
+   "short": "Hòn đá Phù thủy",
+   "year": 2001,
+   "part": 1,
+   "series": "harry-potter"
+  },
+  {
+   "id": "p2",
+   "title": "Harry Potter và Phòng chứa Bí mật",
+   "short": "Phòng chứa Bí mật",
+   "year": 2002,
+   "part": 2,
+   "series": "harry-potter"
+  }
+ ]
+}

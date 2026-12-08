@@ -1,0 +1,1133 @@
+{
+ "id": "p2",
+ "title": "Harry Potter và Phòng chứa Bí mật",
+ "meta": "Harry Potter and the Chamber of Secrets · 2002 · đạo diễn Chris Columbus · kịch bản Steve Kloves · nhạc John Williams",
+ "lede": "Năm thứ hai, Hogwarts không còn là nơi trú ẩn. Một giọng nói thì thầm trong tường, học sinh lần lượt hóa đá, và cả trường bắt đầu nghi ngờ chính Harry. Bộ phim đặt câu hỏi mà phần 1 mới chạm tới: nếu mình giống kẻ thù đến vậy, điều gì làm mình khác hắn?",
+ "figs": [
+  [
+   "~30 phút",
+   "thời gian đọc phần này"
+  ],
+  [
+   "1.530",
+   "câu thoại, cộng 50 mô tả âm thanh"
+  ],
+  [
+   "76 phút",
+   "có thoại trên ~161 phút phim"
+  ],
+  [
+   "10.326",
+   "từ tiếng Anh được nói ra"
+  ]
+ ],
+ "chartNote": "Hai đỉnh 127 và 129 câu: phút 40–50 (Máu bùn, giọng nói, dòng chữ máu) và phút 90–100 (nhật ký Riddle, Hermione hóa đá). Đáy 60 câu ở phút 130–140: trận chiến với Tử xà gần như không lời.",
+ "chartSub": "Chỉ đếm câu có lời; mô tả âm thanh trong ngoặc vuông được tách riêng.",
+ "summary": [
+  "Mùa hè năm 12 tuổi, Harry bị nhốt ở nhà Dursley và nhận được lời cảnh báo kỳ lạ từ gia tinh Dobby: đừng quay lại Hogwarts. Ron và hai anh sinh đôi giải cứu Harry bằng chiếc ô tô bay của ông Weasley. Ở trường, một dòng chữ viết bằng máu xuất hiện: Phòng chứa Bí mật đã được mở. Học sinh gốc Muggle bị hóa đá từng người một, và vì Harry nói được Xà ngữ, ngôn ngữ của loài rắn và của người sáng lập nhà Slytherin, cả trường tin cậu là Người thừa kế Slytherin.",
+  "Ba người bạn điều tra bằng thuốc Đa dịch, bằng một cuốn nhật ký biết trả lời, bằng cách đi theo bầy nhện vào Rừng Cấm. Hermione bị hóa đá ngay trước khi tìm ra lời giải; Hagrid bị đưa đi Azkaban; Dumbledore bị đình chỉ. Cuối cùng Harry xuống Phòng chứa để cứu Ginny, em gái Ron, và gặp ký ức 16 tuổi của Tom Riddle, chính là Voldemort thời đi học. Cậu giết con Tử xà bằng thanh gươm Gryffindor và hủy cuốn nhật ký bằng nanh của nó."
+ ],
+ "tldr": [
+  [
+   "Thể loại",
+   "Trinh thám học đường, kinh dị nhẹ, phiêu lưu kỳ ảo"
+  ],
+  [
+   "Hợp với ai",
+   "Từ khoảng 10 tuổi; có nhện khổng lồ, rắn và cảnh hóa đá có thể làm trẻ nhỏ sợ"
+  ],
+  [
+   "Cảm xúc chính",
+   "Nghi ngờ, bị cô lập, hồi hộp, hài hước nhờ Lockhart"
+  ],
+  [
+   "Điểm của trang này",
+   "7,5/10 · bí ẩn hay hơn phần 1, nhưng dài và lặp khuôn"
+  ]
+ ],
+ "castIntro": "Số bên phải là số lần tên nhân vật được nhắc trong thoại. Dobby (56 lần) đứng thứ hai sau Harry, chủ yếu vì cậu ta luôn tự gọi mình bằng tên. Lockhart chỉ được gọi tên 6 lần dù xuất hiện liên tục: người ta gọi ông là “giáo sư”, còn ông tự giới thiệu bằng danh hiệu. Tên diễn viên lấy từ thông tin phim, không có trong phụ đề.",
+ "plotIntro": "Mốc thời gian lấy từ phụ đề (giờ:phút). Phần này nhiều hồi hơn phần 1 vì bí ẩn được rải đều suốt phim, mỗi hồi thêm một manh mối và một nghi phạm. Nhãn <span class=\"vis\">ngoài phụ đề</span> đánh dấu chi tiết lấy từ hình ảnh hoặc hiểu biết về phim chứ không có trong lời thoại; bấm vào nhãn để xem chi tiết đó là gì.",
+ "acts": [
+  {
+   "label": "Hồi 1",
+   "from": "00:01",
+   "to": "00:11",
+   "color": "#8f6bb0",
+   "title": "Lời cảnh báo của gia tinh",
+   "paras": [
+    {
+     "ts": "00:01",
+     "add": false,
+     "html": "Harry ngồi trong phòng ngủ ở Privet Drive, không thể thả cú Hedwig ra vì học sinh không được dùng phép thuật ngoài trường. Cả mùa hè cậu không nhận được lá thư nào từ bạn bè. Dượng Vernon chuẩn bị đón vợ chồng Mason, một vụ làm ăn lớn nhất đời, và giao cho Harry vai diễn duy nhất: ở trong phòng, không gây tiếng động, giả vờ mình không tồn tại."
+    },
+    {
+     "ts": "00:03",
+     "add": false,
+     "html": "Trên giường Harry là một sinh vật nhỏ tai to: gia tinh Dobby. Khi Harry mời cậu ta ngồi, Dobby khóc òa, vì chưa phù thủy nào đối xử với cậu ta như người ngang hàng. Dobby nói phải phục vụ một gia đình phù thủy mãi mãi, mỗi lần lỡ nói xấu chủ thì tự trừng phạt bằng cách đập đầu. Cậu ta đến để báo rằng có một âm mưu khiến những chuyện khủng khiếp xảy ra ở Hogwarts năm nay, và Harry không được quay lại."
+    },
+    {
+     "ts": "00:06",
+     "add": false,
+     "html": "Harry nói Hogwarts là nơi duy nhất cậu có bạn. Dobby lỡ lời: hóa ra chính cậu ta đã giữ lại toàn bộ thư của Ron và Hermione, để Harry tưởng bạn bè quên mình mà không muốn đi học. Khi Harry vẫn từ chối, Dobby dùng phép thả một chiếc bánh kem lên đầu bà Mason. Vụ làm ăn đổ vỡ; dượng Vernon lắp song sắt vào cửa sổ.",
+     "vis": "Chiếc bánh kem rơi là hình ảnh; phụ đề chỉ có lời xin lỗi của dì Petunia."
+    },
+    {
+     "ts": "00:08",
+     "add": false,
+     "html": "Nửa đêm, một chiếc Ford Anglia màu xanh bay lơ lửng ngoài cửa sổ: Ron, Fred và George đến giải cứu. Họ móc dây kéo bật song sắt, chuyển rương, và giằng Harry khỏi tay dượng Vernon trong gang tấc. Trên xe, Ron chúc Harry sinh nhật vui vẻ, lời chúc đầu tiên trong năm.",
+     "vis": "Mẫu xe và màu xe lấy từ hình ảnh."
+    }
+   ],
+   "why": "Hồi mở màn đặt câu hỏi “ai đang âm mưu?” và trao cho khán giả một nhân chứng không thể nói thật. Đồng thời, nó gieo hai chi tiết lớn: Dobby chỉ được tự do khi chủ tặng quần áo, và Harry đối xử tử tế với một kẻ thấp cổ bé họng.",
+   "name": "Dobby & giải cứu",
+   "fromMin": 0,
+   "toMin": 11,
+   "audio": "audio/p2-hoi-1.mp3"
+  },
+  {
+   "label": "Hồi 2",
+   "from": "00:11",
+   "to": "00:23",
+   "color": "#c8322a",
+   "title": "Nhà Weasley, bột Floo và hai người lớn đối lập",
+   "paras": [
+    {
+     "ts": "00:11",
+     "add": false,
+     "html": "Lần đầu tiên Harry bước vào một ngôi nhà phù thủy: xiêu vẹo, chật chội, bát đĩa tự rửa. Bà Weasley mắng các con vì lấy trộm xe, nhưng quay sang Harry thì dịu giọng và dọn bữa sáng. Ginny, em gái út của Ron, nhìn thấy Harry thì luống cuống bỏ chạy. Ông Arthur Weasley làm ở Văn phòng Lạm dụng Đồ tạo tác của Muggle thuộc Bộ Pháp thuật, mê mẩn mọi thứ của Muggle, và hỏi Harry con vịt cao su dùng để làm gì."
+    },
+    {
+     "ts": "00:14",
+     "add": false,
+     "html": "Thư nhập học đến, kèm danh sách sách đắt đỏ. Cả nhà đi Hẻm Xéo bằng bột Floo qua lò sưởi. Harry nói không rõ tên điểm đến và rơi xuống một lò sưởi khác ở Hẻm Knockturn, con phố chuyên đồ hắc ám. Trong cửa hàng ở đó, cậu nấp và thấy cha con nhà Malfoy đến bán đồ. Hagrid tìm thấy Harry và dẫn cậu về Hẻm Xéo; Hermione sửa kính cho cậu."
+    },
+    {
+     "ts": "00:18",
+     "add": false,
+     "html": "Ở hiệu sách Flourish and Blotts, Gilderoy Lockhart, tác giả nổi tiếng với nụ cười đoạt giải, đang ký tặng sách. Thấy Harry, ông kéo cậu lên chụp ảnh chung cho trang nhất Nhật báo Tiên tri và tuyên bố sẽ tặng Harry trọn bộ sách của mình. Draco Malfoy mỉa Harry không thể vào hiệu sách mà không lên báo."
+    },
+    {
+     "ts": "00:20",
+     "add": false,
+     "html": "Lucius Malfoy xuất hiện, ông bố tóc bạch kim cầm gậy đầu rắn. Ông nhìn vết sẹo của Harry và gọi nó là huyền thoại, cũng như phù thủy đã gây ra nó. Harry nói thẳng tên Voldemort, kẻ giết cha mẹ mình. Hermione nói một câu mà Dumbledore từng dạy: sợ một cái tên chỉ làm nỗi sợ thứ đó lớn hơn. Lucius chế giễu cha mẹ Muggle của Hermione và gia cảnh nhà Weasley, nhặt cuốn sách cũ trong vạc của Ginny lên, rồi trả lại. Cảnh này trôi qua rất nhanh, nhưng đó là lúc tội ác được thực hiện ngay trước mắt khán giả.",
+     "vis": "Cử chỉ của Lucius chỉ thấy trên hình; lời buộc tội chỉ có ở cuối phim."
+    }
+   ],
+   "why": "Hai người cha được đặt cạnh nhau: Arthur nghèo nhưng tò mò và bao dung, Lucius giàu có, thuần chủng và khinh người. Phim dựng cuộc xung đột thuần chủng – gốc Muggle bằng chính hai gia đình này, và giấu hành vi then chốt trong một cử chỉ tưởng như vô nghĩa.",
+   "name": "Nhà Weasley, Hẻm Xéo",
+   "fromMin": 11,
+   "toMin": 23,
+   "audio": "audio/p2-hoi-2.mp3"
+  },
+  {
+   "label": "Hồi 3",
+   "from": "00:22",
+   "to": "00:35",
+   "color": "#e0884a",
+   "title": "Ô tô bay, cây Liễu Roi và lá Thư Sấm",
+   "paras": [
+    {
+     "ts": "00:22",
+     "add": false,
+     "html": "Ở ga King's Cross, cả nhà Weasley đi qua bức tường sang sân ga 9¾, nhưng đến lượt Harry và Ron thì bức tường hóa cứng. Tàu rời đi đúng 11 giờ. Ron nảy ra ý tưởng: lấy chiếc ô tô bay. Bộ phận tàng hình hỏng, bảy Muggle nhìn thấy họ. Hai đứa bay theo đoàn tàu tốc hành, suýt bị đâm, và đến được Hogwarts thì xe chết máy, rơi thẳng vào cây Liễu Roi. Cây quật tơi bời; chiếc xe hất hai đứa ra rồi tự lái vào Rừng Cấm. Cây đũa của Ron gãy đôi."
+    },
+    {
+     "ts": "00:29",
+     "add": false,
+     "html": "Snape bắt gặp hai đứa, liệt kê tội trạng: bị Muggle nhìn thấy, nguy cơ làm lộ thế giới phù thủy, phá hỏng một cây cổ thụ. Ông nói nếu chúng thuộc nhà Slytherin thì tối nay đã lên tàu về nhà. Dumbledore xuất hiện, để McGonagall, chủ nhiệm Gryffindor, quyết định. Bà không đuổi học, nhưng viết thư về nhà và phạt cấm túc."
+    },
+    {
+     "ts": "00:31",
+     "add": false,
+     "html": "Lớp Thảo dược của giáo sư Sprout học thay chậu cây Khóc Nhè. Hermione trả lời rằng rễ cây này giải được tình trạng hóa đá, và tiếng khóc của nó có thể gây chết người. Neville ngất vì không đội bịt tai đúng cách. Ở Đại Sảnh Đường, cú Errol của nhà Weasley đâm sầm vào bát ngũ cốc, mang theo lá Thư Sấm: giọng bà Weasley gầm lên trước cả trường vì Ron lấy trộm xe, khiến bố cậu bị điều tra ở Bộ. Câu cuối dịu hẳn: chúc mừng Ginny vào nhà Gryffindor."
+    }
+   ],
+   "why": "Hồi này trông như chuỗi hài, nhưng ba chi tiết đều quay lại: cây đũa gãy của Ron sẽ cứu Harry khỏi bùa của Lockhart, cây Khóc Nhè sẽ chữa các nạn nhân, và chiếc xe trong rừng sẽ cứu cả hai khỏi bầy nhện.",
+   "name": "Ô tô bay, Thư Sấm",
+   "fromMin": 23,
+   "toMin": 35,
+   "audio": "audio/p2-hoi-3.mp3"
+  },
+  {
+   "label": "Hồi 4",
+   "from": "00:35",
+   "to": "00:48",
+   "color": "#d6b23a",
+   "title": "Máu bùn, giọng nói trong tường và dòng chữ máu",
+   "paras": [
+    {
+     "ts": "00:35",
+     "add": false,
+     "html": "Lockhart ra mắt với tư cách giáo viên Phòng chống Nghệ thuật Hắc ám bằng cách đọc danh hiệu của chính mình. Ông thả một lồng yêu tinh Cornwall “bắt tươi” ra lớp; lũ yêu tinh treo Neville lên đèn chùm, xé sách, và Lockhart, sau một câu thần chú không có tác dụng, chui ra khỏi phòng, giao cho bộ ba dọn dẹp. Hermione phải tự dùng bùa đóng băng."
+    },
+    {
+     "ts": "00:38",
+     "add": false,
+     "html": "Đội Quidditch Slytherin chiếm sân tập nhờ giấy phép của Snape. Tầm thủ mới của họ là Draco Malfoy, và cả đội cưỡi chổi Nimbus 2001, quà của Lucius. Hermione nói đội Gryffindor được tuyển bằng tài năng, không phải bằng tiền. Draco gọi cô là “Máu bùn”. Ron vung đũa nguyền rủa, nhưng cây đũa gãy bắn ngược: Ron ọe ra sên suốt buổi chiều."
+    },
+    {
+     "ts": "00:40",
+     "add": false,
+     "html": "Ở nhà Hagrid, Hermione giải thích: Máu bùn là từ tục tĩu dành cho người có cha mẹ không phải phù thủy, như cô. Hagrid kể có những gia đình như nhà Malfoy tin mình hơn người vì thuần chủng, nhưng thực ra gần như chẳng còn phù thủy nào thuần chủng, và chưa có câu thần chú nào Hermione không làm được."
+    },
+    {
+     "ts": "00:41",
+     "add": false,
+     "html": "Harry chịu phạt bằng cách giúp Lockhart trả lời thư người hâm mộ. Lockhart dạy rằng danh tiếng là người bạn hay thay lòng. Rồi Harry nghe thấy một giọng nói từ trong tường gọi cậu đến, đòi máu, đòi giết. Lockhart không nghe thấy gì. Trên hành lang, Harry lại nghe thấy giọng nói và đuổi theo; Ron và Hermione chạy sau mà không nghe gì cả. Nước tràn trên sàn, một hàng nhện bò qua khe cửa sổ như chạy trốn. Trên tường có dòng chữ viết bằng máu: Phòng chứa Bí mật đã được mở, kẻ thù của Người thừa kế hãy coi chừng. Bên dưới, bà Norris, con mèo của thầy Filch, treo cứng đơ."
+    },
+    {
+     "ts": "00:45",
+     "add": false,
+     "html": "Draco nói câu khiến mọi chuyện thành nghiêm trọng: lần tới là bọn Máu bùn. Filch buộc tội Harry. Dumbledore khám và kết luận con mèo chỉ bị hóa đá, sẽ chữa được bằng thuốc từ cây Khóc Nhè khi cây trưởng thành. Snape gợi ý Harry đáng ngờ vì vắng mặt ở bữa tối; Lockhart vô tình làm chứng ngoại phạm cho cậu. Hermione suýt nói ra chuyện giọng nói rồi đổi ý. Sau đó cô khuyên Harry giữ kín: ngay cả trong thế giới phù thủy, nghe thấy giọng nói không phải dấu hiệu tốt."
+    }
+   ],
+   "why": "Đây là hồi phim chuyển từ phiêu lưu sang kinh dị. Mọi manh mối của lời giải đã có mặt ở cùng một cảnh: nước trên sàn, nhện chạy trốn, giọng nói chỉ Harry nghe được. Khán giả nhìn thấy chúng nhưng chưa có “bộ khung” để hiểu.",
+   "name": "Máu bùn, chữ máu",
+   "fromMin": 35,
+   "toMin": 48,
+   "audio": "audio/p2-hoi-4.mp3"
+  },
+  {
+   "label": "Hồi 5",
+   "from": "00:48",
+   "to": "01:04",
+   "color": "#4f9a83",
+   "title": "Truyền thuyết, kế hoạch Đa dịch và quả Bludger điên",
+   "paras": [
+    {
+     "ts": "00:49",
+     "add": false,
+     "html": "Trong lớp Biến hình, Hermione xin McGonagall kể về Phòng chứa Bí mật. Hogwarts do bốn phù thủy vĩ đại lập ra hơn một nghìn năm trước. Salazar Slytherin muốn chỉ nhận học trò từ gia đình thuần chủng, không thuyết phục được ba người còn lại nên bỏ đi. Truyền thuyết kể ông đã xây một căn phòng bí mật trong lâu đài, niêm phong nó cho đến khi người thừa kế thật sự quay lại, và chỉ người đó mở được, thả con quái vật bên trong ra để thanh lọc ngôi trường khỏi những kẻ không xứng đáng học phép thuật: người gốc Muggle. Trường đã được lục soát nhiều lần, không tìm thấy gì."
+    },
+    {
+     "ts": "00:51",
+     "add": false,
+     "html": "Ron chắc chắn Người thừa kế là Draco: cả dòng họ đều ở Slytherin hàng thế kỷ, và hắn vừa đe dọa Máu bùn. Hermione đề xuất pha thuốc Đa dịch, thứ cho phép biến thành người khác trong một giờ, để Harry và Ron giả làm Crabbe và Goyle, hai tay chân của Draco. Thuốc cần một tháng để pha, và họ sẽ phạm khoảng 50 nội quy."
+    },
+    {
+     "ts": "00:53",
+     "add": false,
+     "html": "Trận Quidditch với Slytherin: chổi mới giúp đối thủ dẫn 90–30. Một quả Bludger chỉ đuổi theo Harry, đập vỡ khán đài, bám theo cậu qua cả gầm sân. Trong lúc né, Harry và Draco cùng đuổi theo quả Snitch; Draco ngã, Harry bắt được bằng một tay, nhưng cánh tay kia đã bị Bludger đánh gãy. Lockhart nhanh nhảu “chữa” bằng một câu thần chú, và rút sạch xương trong cánh tay Harry. Bà Pomfrey phải cho cậu uống thuốc mọc xương qua đêm."
+    },
+    {
+     "ts": "00:59",
+     "add": false,
+     "html": "Đêm ấy giọng nói lại vang lên. Dobby hiện ra bên giường bệnh, thú nhận chính cậu ta đã khóa cổng sân ga và làm phép quả Bludger, tất cả để Harry phải về nhà. Dobby kể rằng trước khi Harry đánh bại Voldemort, gia tinh bị đối xử như sâu bọ, và đến giờ Dobby vẫn vậy. Cậu ta chỉ được tự do nếu chủ tặng quần áo. Rồi Dobby lỡ lời: lịch sử sắp lặp lại. Có tiếng bước chân, Dobby biến mất."
+    },
+    {
+     "ts": "01:02",
+     "add": false,
+     "html": "Dumbledore và McGonagall mang vào một học sinh bị hóa đá: Colin Creevey, cậu bé năm nhất lúc nào cũng cầm máy ảnh. Dumbledore nói với McGonagall điều cụ sợ đã thành sự thật: Phòng chứa Bí mật đã được mở lại."
+    }
+   ],
+   "why": "Chữ “lại” trong câu của Dumbledore và câu “lịch sử lặp lại” của Dobby mở thêm một tầng thời gian: vụ án hiện tại có một vụ án tiền thân 50 năm trước. Từ đây cuộc điều tra chạy song song ở hai mốc thời gian.",
+   "name": "Truyền thuyết, Bludger",
+   "fromMin": 48,
+   "toMin": 63,
+   "audio": "audio/p2-hoi-5.mp3"
+  },
+  {
+   "label": "Hồi 6",
+   "from": "01:03",
+   "to": "01:18",
+   "color": "#3f7ec2",
+   "title": "Myrtle khóc nhè, câu lạc bộ đấu tay đôi và Xà ngữ",
+   "paras": [
+    {
+     "ts": "01:03",
+     "add": false,
+     "html": "Ba đứa pha thuốc Đa dịch trong nhà vệ sinh nữ tầng hai, nơi không ai lui tới vì có Myrtle khóc nhè, hồn ma một cô gái hay than thân, chui vào bồn cầu mỗi khi tủi thân."
+    },
+    {
+     "ts": "01:04",
+     "add": false,
+     "html": "Lockhart mở Câu lạc bộ đấu tay đôi và mời Snape làm trợ lý. Snape bắn bùa Giải giới, hất Lockhart văng khỏi sân khấu. Đến lượt học sinh, Snape chọn Draco đấu với Harry. Draco gọi ra một con rắn. Lockhart định đuổi nó đi nhưng chỉ khiến nó nổi giận và trườn về phía Justin, một học sinh nhà Hufflepuff. Harry bước tới và nói gì đó với con rắn. Con rắn dừng lại. Cả phòng nhìn Harry trong im lặng."
+    },
+    {
+     "ts": "01:09",
+     "add": false,
+     "html": "Ron và Hermione cho Harry biết cậu vừa nói Xà ngữ, một năng lực rất hiếm. Harry tưởng mình chỉ nói tiếng Anh, và nghĩ mình đã ngăn con rắn tấn công Justin; nhưng với người khác, nghe như cậu đang xúi nó. Hermione giải thích: biểu tượng của nhà Slytherin là con rắn vì Salazar Slytherin nói được Xà ngữ. Giờ cả trường sẽ nghĩ Harry là hậu duệ của ông ta. Hermione còn nói thêm, rất bình thản, rằng ông ta sống từ một nghìn năm trước, nên biết đâu Harry thật sự là hậu duệ."
+    },
+    {
+     "ts": "01:11",
+     "add": false,
+     "html": "Một mình trên hành lang, Harry lại nghe thấy giọng nói đòi máu. Cậu đến nơi thì đã thấy hai nạn nhân: Justin và Nick Suýt Mất Đầu, con ma nhà Gryffindor, cùng bị hóa đá. Filch bắt gặp cậu đứng cạnh hiện trường. McGonagall đưa Harry đến văn phòng hiệu trưởng."
+    },
+    {
+     "ts": "01:14",
+     "add": false,
+     "html": "Trong lúc chờ, Harry hỏi chiếc Mũ Phân loại liệu nó có xếp cậu đúng nhà không. Chiếc mũ không rút lời: cậu có thể đã làm tốt ở Slytherin. Con phượng hoàng Fawkes của Dumbledore bốc cháy thành tro trước mặt Harry. Dumbledore bước vào, giải thích phượng hoàng tái sinh từ tro, mang được vật cực nặng, và nước mắt của chúng chữa lành vết thương. Hagrid xông vào bênh Harry; Dumbledore trấn an rằng cụ không tin Harry tấn công ai. Rồi cụ hỏi: có điều gì con muốn nói với ta không? Harry trả lời: không, thưa thầy."
+    }
+   ],
+   "why": "Hồi này đảo vị trí của Harry: từ người điều tra thành nghi phạm. Phim cũng giới thiệu Fawkes kèm đúng hai tính năng sẽ cứu Harry ở cao trào, và để Harry giấu Dumbledore một bí mật, chi tiết sẽ được lặp lại theo cách rất đáng sợ ở hồi sau.",
+   "name": "Xà ngữ, Fawkes",
+   "fromMin": 63,
+   "toMin": 78,
+   "audio": "audio/p2-hoi-6.mp3"
+  },
+  {
+   "label": "Hồi 7",
+   "from": "01:17",
+   "to": "01:37",
+   "color": "#6b78d6",
+   "title": "Hai khuôn mặt mượn, một cuốn nhật ký biết trả lời",
+   "paras": [
+    {
+     "ts": "01:17",
+     "add": false,
+     "html": "Thuốc Đa dịch đã xong. Hermione nhét thuốc ngủ vào hai chiếc bánh nướng, treo lơ lửng giữa hành lang; Crabbe và Goyle ăn và ngủ gục. Hermione đã lấy được sợi tóc của Millicent Bulstrode, một nữ sinh Slytherin. Ba đứa uống thuốc. Harry và Ron biến thành Crabbe và Goyle, Harry vẫn đeo kính, còn Hermione nhốt mình trong buồng vệ sinh, bảo hai cậu đi trước."
+    },
+    {
+     "ts": "01:21",
+     "add": false,
+     "html": "Draco dẫn “Crabbe và Goyle” vào phòng sinh hoạt chung của Slytherin. Hắn chê nhà Weasley, chê Dumbledore là điều tệ nhất từng xảy ra với Hogwarts. Harry suýt lộ khi buột miệng bênh Dumbledore, nhưng cứu vãn bằng cách nói Harry Potter còn tệ hơn. Đến chỗ quan trọng: Draco không phải Người thừa kế, hắn cũng không biết là ai. Bố hắn chỉ kể rằng Phòng chứa được mở 50 năm trước, người mở bị đuổi học, và lần đó một học sinh gốc Muggle đã chết. Thuốc hết tác dụng; hai đứa bỏ chạy."
+    },
+    {
+     "ts": "01:25",
+     "add": false,
+     "html": "Hermione không chịu ra: sợi tóc là lông mèo của Millicent, và thuốc Đa dịch không dành cho biến hình thành động vật. Cô phải nằm bệnh thất vì mặt đầy lông và còn ho ra búi lông."
+    },
+    {
+     "ts": "01:26",
+     "add": false,
+     "html": "Nhà vệ sinh của Myrtle bị ngập: ai đó ném một cuốn sổ xuyên qua người cô. Harry nhặt lên. Đó là cuốn nhật ký trống trơn, chủ nhân tên Tom Marvolo Riddle. Đêm đó Harry viết lên trang giấy; mực thấm mất và chữ trả lời hiện ra. Harry hỏi về Phòng chứa Bí mật. Nhật ký đáp: không thể kể, nhưng có thể cho xem."
+    },
+    {
+     "ts": "01:30",
+     "add": false,
+     "html": "Harry bị hút vào trang giấy, rơi vào Hogwarts 50 năm trước. Một nam sinh trẻ, Tom Riddle, được giáo sư Dumbledore thời trẻ nhắc không nên lang thang ban đêm. Riddle nói cậu không có nhà để về nếu trường đóng cửa. Dumbledore hỏi: có điều gì con muốn nói với ta không? Riddle trả lời: không, thưa thầy. Sau đó Riddle bắt quả tang Hagrid lúc còn là học sinh, đang giấu một con nhện khổng lồ trong hộp. Riddle buộc tội Hagrid mở Phòng chứa; con nhện tên Aragog trốn thoát."
+    },
+    {
+     "ts": "01:33",
+     "add": false,
+     "html": "Harry kể lại cho hai bạn: Hagrid là người đã mở Phòng chứa 50 năm trước. Hermione không tin. Ron gọi Riddle là kẻ mách lẻo. Harry thì lý luận rằng một người đã chết, ai cũng sẽ làm như Riddle. Hagrid xuất hiện, tay cầm thuốc trừ sên cho cây Khóc Nhè, sắp thu hoạch được."
+    },
+    {
+     "ts": "01:34",
+     "add": false,
+     "html": "Phòng ngủ của Harry bị lục tung. Cuốn nhật ký biến mất, và theo Hermione, kẻ lấy chỉ có thể là người nhà Gryffindor biết mật khẩu. Trước trận đấu với Hufflepuff, McGonagall hủy trận và dẫn Harry, Ron đến bệnh thất: Hermione bị hóa đá gần thư viện, cầm theo một chiếc gương nhỏ. Lệnh giới nghiêm được ban hành; trường có thể sẽ bị đóng cửa."
+    }
+   ],
+   "why": "Hồi dài nhất và cũng là hồi “lừa” khéo nhất. Ký ức của Riddle được trình bày như một đoạn phim tài liệu khách quan, nhưng thực ra là lời khai của chính hung thủ. Đoạn hội thoại giống hệt giữa Dumbledore với Harry và với Riddle là manh mối sớm nhất, nhưng phải xem lại mới thấy rõ.",
+   "name": "Đa dịch, nhật ký",
+   "fromMin": 78,
+   "toMin": 97,
+   "audio": "audio/p2-hoi-7.mp3"
+  },
+  {
+   "label": "Hồi 8",
+   "from": "01:37",
+   "to": "01:51",
+   "color": "#b0447e",
+   "title": "Hagrid bị bắt, Dumbledore bị đình chỉ, và bầy nhện",
+   "paras": [
+    {
+     "ts": "01:37",
+     "add": false,
+     "html": "Harry và Ron trùm áo tàng hình đến nhà Hagrid. Hagrid đang cầm nỏ chờ ai đó. Trước khi ông kịp giải thích, có tiếng gõ cửa: Dumbledore cùng Cornelius Fudge, Bộ trưởng Bộ Pháp thuật. Fudge nói đã có ba vụ tấn công học sinh gốc Muggle, Bộ phải hành động, và hồ sơ cũ bất lợi cho Hagrid. Ông đưa Hagrid đi Azkaban, nhà tù phù thủy, dù Dumbledore nói Hagrid được cụ hoàn toàn tin tưởng."
+    },
+    {
+     "ts": "01:39",
+     "add": false,
+     "html": "Lucius Malfoy đến với lệnh đình chỉ chức hiệu trưởng có đủ 12 chữ ký của hội đồng quản trị. Hagrid phẫn nộ: đưa Dumbledore đi thì học sinh gốc Muggle sẽ không còn cơ hội. Dumbledore chấp nhận ra đi, nhưng nói câu mà về sau sẽ thành sự thật: ở Hogwarts, ai cần sự giúp đỡ thì sẽ luôn được giúp. Hagrid, trước khi bị dẫn đi, nói vọng vào khoảng không: ai muốn tìm hiểu chuyện thì cứ đi theo bầy nhện. Và nhớ cho chó Fang ăn."
+    },
+    {
+     "ts": "01:42",
+     "add": false,
+     "html": "Harry, Ron và Fang theo hàng nhện vào Rừng Cấm, đến tận hang của Aragog, nay đã già và mù, sống cùng con cháu đông đúc. Aragog khẳng định Hagrid vô tội: con quái vật sinh ra trong lâu đài, còn Aragog đến từ một vùng đất xa, nằm trong túi một lữ khách. Loài nhện sợ con quái vật hơn mọi sinh vật khác và không nhắc tên nó. Cô gái chết 50 năm trước được tìm thấy trong một nhà vệ sinh. Nói xong, Aragog tuyên bố không thể ngăn con cháu ăn thịt tươi tự dẫn xác đến."
+    },
+    {
+     "ts": "01:47",
+     "add": false,
+     "html": "Hàng trăm con nhện bao vây. Harry chỉ biết một câu thần chú đuổi nhện. Đúng lúc đó chiếc Ford Anglia hoang dã lao tới, mở cửa đón hai đứa và chở chúng ra khỏi rừng. Ron, vốn sợ nhện, nói nếu Hagrid ra khỏi Azkaban, cậu sẽ giết ông. Harry tóm lại điều duy nhất họ biết: Hagrid vô tội."
+    }
+   ],
+   "why": "Đây là hồi về thể chế. Bộ Pháp thuật cần một thủ phạm thấy được, hội đồng quản trị bị ép ký, và cả hai đều chọn đúng sai người. Về mặt trinh thám, Aragog đưa thêm hai mảnh ghép: nhện sợ con quái vật, và nạn nhân chết trong nhà vệ sinh.",
+   "name": "Hagrid, Aragog",
+   "fromMin": 97,
+   "toMin": 111,
+   "audio": "audio/p2-hoi-8.mp3"
+  },
+  {
+   "label": "Hồi 9",
+   "from": "01:51",
+   "to": "02:04",
+   "color": "#2f8f9d",
+   "title": "Tờ giấy trong tay Hermione",
+   "paras": [
+    {
+     "ts": "01:51",
+     "add": false,
+     "html": "Harry ngồi bên giường Hermione và phát hiện một tờ giấy xé từ sách thư viện trong bàn tay đông cứng của cô. Đó là trang viết về Tử xà: con rắn khổng lồ sống hàng trăm năm, ai nhìn vào mắt nó sẽ chết ngay, và nhện chạy trốn trước nó. Mọi mảnh ghép khớp vào nhau. Harry nghe được giọng nói vì đó là tiếng rắn. Không ai chết vì không ai nhìn thẳng vào mắt nó: Colin nhìn qua máy ảnh, Justin nhìn qua Nick, Nick là ma nên không chết lần nữa, Hermione dùng gương nhìn quanh góc, còn bà Norris thấy hình phản chiếu trong vũng nước. Con rắn di chuyển qua đường ống nước. Và cô gái chết trong nhà vệ sinh 50 năm trước có lẽ chưa từng rời khỏi đó: Myrtle."
+    },
+    {
+     "ts": "01:53",
+     "add": false,
+     "html": "Loa thông báo: mọi giáo viên đến hành lang tầng hai. Một dòng chữ mới trên tường: hài cốt của cô gái sẽ nằm trong Phòng chứa mãi mãi. McGonagall nói nỗi sợ lớn nhất đã thành sự thật, một học sinh bị bắt vào Phòng chứa, và đây là kết thúc của Hogwarts. Lockhart đến muộn; các giáo viên, chán ngấy sự khoác lác của ông, giao luôn nhiệm vụ cho ông. Nạn nhân là Ginny Weasley."
+    },
+    {
+     "ts": "01:55",
+     "add": false,
+     "html": "Harry và Ron đến báo những gì mình biết cho Lockhart, và bắt gặp ông đang xếp vali bỏ trốn. Lockhart thừa nhận toàn bộ chiến công trong sách là của phù thủy khác; tài năng duy nhất của ông là bùa Lú để xóa trí nhớ họ. Ông định xóa trí nhớ hai đứa, nhưng Harry nhanh tay hơn và giải giới ông."
+    },
+    {
+     "ts": "01:56",
+     "add": false,
+     "html": "Trong nhà vệ sinh, Myrtle kể cái chết của mình: cô trốn trong buồng vì bị trêu chọc về cặp kính, nghe một cậu con trai nói thứ tiếng kỳ lạ, mở cửa ra đuổi đi, và chỉ nhớ một đôi mắt to màu vàng gần bồn rửa. Trên vòi nước có khắc hình con rắn. Harry nói Xà ngữ, bồn rửa tách ra, để lộ một đường ống sâu hun hút. Ba người trượt xuống, Lockhart bị ép đi đầu."
+    },
+    {
+     "ts": "02:00",
+     "add": false,
+     "html": "Dưới hầm có lớp da rắn lột dài khoảng 60 bộ (gần 20 mét). Lockhart giật cây đũa gãy của Ron và tuyên bố sẽ kể với thế giới rằng hai đứa phát điên khi thấy xác cô bé, rồi tung bùa Lú. Cây đũa gãy nổ ngược; trần hầm sập xuống chia đôi nhóm, và Lockhart mất trí nhớ, hỏi Ron “tôi là ai”. Ron ở lại dọn đá; Harry đi tiếp một mình."
+    }
+   ],
+   "why": "Hồi “giải mã” này cho thấy giá trị của Hermione ngay cả khi cô vắng mặt: cô đã giải xong câu đố, chỉ chưa kịp nói. Lockhart bị trừng phạt bởi đúng phép thuật ông dùng để ăn cắp danh tiếng của người khác.",
+   "name": "Lời giải, Lockhart",
+   "fromMin": 111,
+   "toMin": 124,
+   "audio": "audio/p2-hoi-9.mp3"
+  },
+  {
+   "label": "Hồi 10",
+   "from": "02:04",
+   "to": "02:17",
+   "color": "#9b6b3a",
+   "title": "Người thừa kế",
+   "paras": [
+    {
+     "ts": "02:04",
+     "add": false,
+     "html": "Trong Phòng chứa, giữa những cột đá chạm hình rắn và tượng đầu Slytherin khổng lồ, Ginny nằm bất động. Một thiếu niên đứng gần đó: Tom Riddle, không phải ma, mà là ký ức được lưu trong nhật ký suốt 50 năm. Riddle nói Ginny yếu đi bao nhiêu, hắn mạnh lên bấy nhiêu. Chính Ginny đã mở Phòng chứa, thả Tử xà, viết chữ trên tường, trong trạng thái bị thôi miên vì đã trút lòng mình vào cuốn nhật ký. Khi sợ hãi, cô bé tìm cách vứt nó trong nhà vệ sinh, và Harry nhặt được."
+    },
+    {
+     "ts": "02:06",
+     "add": false,
+     "html": "Riddle thừa nhận đã cho Harry xem cảnh bắt Hagrid để lấy lòng tin. Năm xưa chỉ Dumbledore tin Hagrid vô tội, và từ đó theo dõi Riddle sát sao, nên hắn để lại cuốn nhật ký lưu giữ bản thân 16 tuổi để một ngày khác có người hoàn tất “sự nghiệp” của Slytherin. Giờ mục tiêu của hắn là Harry: làm sao một đứa bé không có tài năng gì đặc biệt lại đánh bại được phù thủy vĩ đại nhất?"
+    },
+    {
+     "ts": "02:08",
+     "add": false,
+     "html": "Riddle dùng đũa của Harry viết tên mình lên không trung: TOM MARVOLO RIDDLE, rồi xáo trộn các chữ cái thành I AM LORD VOLDEMORT. Hắn không muốn giữ cái tên của người cha Muggle nên tự tạo một cái tên khiến cả thế giới không dám gọi. Harry đáp rằng Dumbledore mới là phù thủy vĩ đại nhất, và Dumbledore sẽ không bao giờ thật sự rời đi chừng nào còn người trung thành với cụ.",
+     "vis": "Dòng chữ xếp lại là hình ảnh; phụ đề chỉ có lời Riddle."
+    },
+    {
+     "ts": "02:09",
+     "add": false,
+     "html": "Tiếng chim vang lên. Fawkes bay vào, thả chiếc Mũ Phân loại xuống. Riddle cười nhạo một con chim hót và một chiếc mũ cũ, rồi gọi Tử xà bằng Xà ngữ. Fawkes mổ mù hai mắt con rắn; nhưng nó vẫn nghe được. Harry chạy qua đường ống, rút ra từ chiếc mũ một thanh gươm bằng bạc khảm hồng ngọc. Cậu leo lên tượng Slytherin, đâm xuyên vòm miệng Tử xà, nhưng một chiếc nanh cắm vào cánh tay."
+    },
+    {
+     "ts": "02:14",
+     "add": false,
+     "html": "Nọc độc lan nhanh. Riddle bình thản đếm: còn khoảng một phút. Harry nhìn cuốn nhật ký, rút chiếc nanh ra khỏi tay và đâm vào trang giấy. Mực tuôn ra như máu, Riddle gào lên và tan rã. Ginny tỉnh dậy, khóc, nói em không cố ý. Fawkes nhỏ nước mắt lên vết thương của Harry; vết thương lành lại."
+    }
+   ],
+   "why": "Cao trào này được thiết kế rõ hơn phần 1: mỗi “công cụ” đã được giới thiệu từ trước (Xà ngữ, Fawkes, nước mắt phượng hoàng, chiếc mũ, lời hứa của Dumbledore). Ít người để ý rằng Harry cũng hủy cuốn nhật ký bằng một vật lấy từ con quái vật, tức là biến vũ khí của kẻ thù thành vũ khí của mình.",
+   "name": "Phòng chứa",
+   "fromMin": 124,
+   "toMin": 137,
+   "audio": "audio/p2-hoi-10.mp3"
+  },
+  {
+   "label": "Hồi 11",
+   "from": "02:17",
+   "to": "02:30",
+   "color": "#c65aa0",
+   "title": "Lựa chọn, chiếc tất và người giữ khóa trở về",
+   "paras": [
+    {
+     "ts": "02:18",
+     "add": false,
+     "html": "Dumbledore đã trở lại. Cụ nói Harry và Ron đã phạm cả chục nội quy, đủ để đuổi học, nên đáng nhận Giải thưởng Đặc biệt vì Phục vụ Nhà trường. Ron gửi giấy thả Hagrid đến Azkaban. Dumbledore cảm ơn Harry: chỉ lòng trung thành thực sự mới gọi được Fawkes đến."
+    },
+    {
+     "ts": "02:19",
+     "add": false,
+     "html": "Harry nói điều cậu băn khoăn: cậu và Tom Riddle giống nhau quá nhiều. Dumbledore giải thích Harry nói được Xà ngữ vì Voldemort đã vô tình truyền một phần năng lực sang cậu vào đêm để lại vết sẹo. Đúng, Harry có nhiều phẩm chất mà Voldemort coi trọng: quyết tâm, tháo vát, xem nhẹ luật lệ. Nhưng chiếc mũ xếp cậu vào Gryffindor vì cậu đã yêu cầu. Câu kết luận của Dumbledore là câu quan trọng nhất của cả phim: năng lực không cho biết ta thật sự là ai, lựa chọn mới làm điều đó. Thanh gươm khắc tên Godric Gryffindor, và chỉ một người Gryffindor thực thụ mới rút được nó ra khỏi chiếc mũ."
+    },
+    {
+     "ts": "02:21",
+     "add": false,
+     "html": "Lucius Malfoy xông vào, Dobby lủi thủi theo sau. Harry hiểu ra: gia đình mà Dobby phục vụ là nhà Malfoy. Dumbledore cho biết một số thành viên hội đồng đã ký lệnh đình chỉ vì Lucius dọa nguyền rủa gia đình họ. Cụ nói thủ phạm là Voldemort, lần này hành động qua một cuốn nhật ký, và mong rằng không còn đồ dùng học tập cũ nào của hắn lọt vào tay người vô tội. Harry đuổi theo Lucius, trả lại cuốn nhật ký và nói thẳng: ông đã bỏ nó vào vạc của Ginny ở Hẻm Xéo. Lucius thách cậu chứng minh, rồi ném cuốn nhật ký cho Dobby. Bên trong có một chiếc tất của Harry. Chủ đã trao quần áo; Dobby được tự do. Lucius rút đũa định nguyền Harry, Dobby hất ông ngã ngửa. Dobby hỏi làm sao trả ơn; Harry chỉ xin cậu ta đừng bao giờ cứu mạng mình nữa."
+    },
+    {
+     "ts": "02:26",
+     "add": false,
+     "html": "Tiệc cuối năm: Nick và các nạn nhân hồi phục nhờ thuốc từ cây Khóc Nhè. Hermione chạy tới ôm Harry, bắt tay Ron một cách ngượng ngập. Kỳ thi bị hủy để mừng (Hermione là người duy nhất thất vọng). Hagrid bước vào, lỗi cũng tại cú Errol lạc đường. Ông cảm ơn ba đứa, và Harry nói không có Hagrid thì không có Hogwarts. Cả Đại Sảnh Đường đứng lên vỗ tay.",
+     "vis": "Cái ôm và cái bắt tay là hình ảnh; phụ đề chỉ có lời chào."
+    }
+   ],
+   "why": "Phần kết trả lời cả hai câu hỏi của phim: hung thủ là ai (Voldemort, qua tay Lucius và Ginny) và Harry là ai (người chọn khác). Việc giải phóng Dobby bằng chiếc tất là phiên bản thu nhỏ của luận đề: Harry thắng Lucius không bằng sức mạnh, mà bằng việc hiểu luật của kẻ yếu.",
+   "name": "Lựa chọn & kết",
+   "fromMin": 137,
+   "toMin": 170,
+   "audio": "audio/p2-hoi-11.mp3"
+  }
+ ],
+ "sdh": {
+  "title": "Phụ đề SDH kể gì mà phụ đề thường không kể",
+  "intro": [
+   "Bản phụ đề cho người khiếm thính (SDH) có hai lớp thông tin mà bản thường bỏ qua: nhãn người nói (HARRY:, VOICE:…) khi người nói ở ngoài khung hình, và 50 mô tả âm thanh trong ngoặc vuông. Với một phim về giọng nói vô hình, hai lớp này hóa ra kể được cả cấu trúc phim.",
+   "Chi tiết đáng giá nhất: lần đầu Harry nói với con rắn ở câu lạc bộ đấu tay đôi (01:08), phụ đề ghi “đang nói một ngôn ngữ lạ”. Chỉ sau khi Ron và Hermione dạy Harry từ “Xà ngữ”, những lần sau phụ đề mới ghi “nói Xà ngữ”. Người làm phụ đề đã để khán giả khiếm thính học từ mới cùng lúc với nhân vật. Còn giọng của Tử xà luôn được gắn nhãn “VOICE”, một giọng nói không có tên, cho đến khi cuốn sách trong tay Hermione đặt tên cho nó."
+  ],
+  "notes": [
+   "Giọng nói trong tường xuất hiện ở các phút 42, 43, 59, 71 và luôn ngay trước hoặc sau một vụ tấn công. Xà ngữ dồn vào 20 phút cuối, khi Harry chủ động dùng năng lực mà cậu từng sợ.",
+   "Nhãn chỉ xuất hiện khi người nói khó nhận ra trên hình (ngoài khung, trong bóng tối, giọng vọng). Aragog có 8 nhãn, ngang Hagrid, vì nó nói từ trong bóng tối."
+  ],
+  "h3": [
+   "Bản đồ âm thanh theo phút phim",
+   "Ai được gắn nhãn người nói nhiều nhất"
+  ]
+ },
+ "themesTitle": "Sáu chủ đề lớn",
+ "themesIntro": "Phần 1 hỏi “điều gì làm nên một con người”. Phần 2 đặt câu hỏi đó vào một xã hội: khi cả hệ thống tin vào dòng máu, sợ hãi và danh tiếng, một cá nhân giữ lựa chọn của mình bằng cách nào?",
+ "themes": [
+  {
+   "title": "1. Dòng máu hay lựa chọn",
+   "html": "<p>Toàn bộ xung đột dựa trên một ý niệm: dòng máu quyết định giá trị. Salazar Slytherin muốn loại người gốc Muggle, nhà Malfoy gọi Hermione là Máu bùn, Người thừa kế được định nghĩa bằng huyết thống. Phim trả lời bằng chính Riddle: kẻ đề cao dòng máu thuần chủng nhất lại là con của một người cha Muggle mà hắn ghê tởm.</p><p>Và câu kết của Dumbledore đặt lựa chọn lên trên năng lực bẩm sinh, kể cả năng lực Harry thừa hưởng từ kẻ thù.</p>"
+  },
+  {
+   "title": "2. Harry và Riddle: hai đứa trẻ soi gương",
+   "html": "<p>Cả hai mồ côi, cùng mang dòng máu lai, cùng nói Xà ngữ, cùng coi Hogwarts là nhà duy nhất (Harry nói vậy với Dobby; Riddle nói “con không có nhà để về” với Dumbledore). Cả hai được Dumbledore hỏi cùng một câu và cùng nói dối.</p><p>Khác biệt duy nhất nằm ở hướng đi: Riddle dùng bí mật để giành quyền lực, Harry giữ bí mật vì sợ bị nghi ngờ. Phim cố ý không cho Harry vô tội tuyệt đối, để chiến thắng của cậu là một lựa chọn chứ không phải số mệnh.</p>"
+  },
+  {
+   "title": "3. Danh tiếng giả và danh tiếng thật",
+   "html": "<p>Lockhart là bức chân dung trào phúng về người nổi tiếng: viết sách về chiến công của người khác, xóa trí nhớ nhân chứng, kéo Harry vào khung ảnh để lên trang nhất. Ông nói danh tiếng là người bạn hay thay lòng, và đó là câu thật nhất của ông.</p><p>Phim kết thúc ông bằng chính bùa Lú: kẻ đánh cắp ký ức của người khác rốt cuộc mất ký ức của chính mình.</p>"
+  },
+  {
+   "title": "4. Tự do và kẻ bị trói buộc",
+   "html": "<p>Ba nhân vật bị trói buộc theo ba cách: Harry bị song sắt nhà Dursley, Dobby bị khế ước gia tinh, Ginny bị cuốn nhật ký chiếm ý chí. Cả ba được giải phóng bởi những hành động nhỏ của người khác: một chiếc ô tô bay, một chiếc tất, một chiếc nanh rắn.</p><p>Harry là người đầu tiên mời Dobby ngồi xuống “như người ngang hàng”. Sự tử tế ấy là nguyên nhân của mọi rắc rối Dobby gây ra, và cũng là lý do cậu ta trở thành đồng minh.</p>"
+  },
+  {
+   "title": "5. Thể chế dưới áp lực sợ hãi",
+   "html": "<p>Nhìn theo tư duy hệ thống, Bộ Pháp thuật và hội đồng quản trị hành xử rất “người”: khi sợ hãi lan rộng, cần một thủ phạm thấy được ngay. Hagrid có hồ sơ cũ, nên bị bắt dù không có bằng chứng mới. Lucius dùng đe dọa để có 12 chữ ký. Phim cho thấy sai lầm 50 năm trước được lặp lại gần như y hệt vì hệ thống chưa bao giờ kiểm tra lại kết luận cũ.</p>"
+  },
+  {
+   "title": "6. Ký ức như vũ khí",
+   "html": "<p>Hai kẻ phản diện của phim đều thao túng ký ức. Riddle biến ký ức của mình thành một “đoạn phim chứng cứ” để định hướng Harry; Lockhart xóa ký ức người khác để dựng lịch sử của mình. Bài học cho người xem: một lời kể dù sống động đến đâu vẫn là lời kể của ai đó, và cần hỏi người kể được lợi gì.</p>"
+  }
+ ],
+ "setupsIntro": "Phần 2 có nhiều chi tiết cài cắm hơn phần 1, và nhiều chi tiết được gài lẫn trong những cảnh hài để khán giả không đề phòng.",
+ "compare": {
+  "intro": "Đặt hai phim cạnh nhau sẽ thấy chúng dùng cùng một bộ khung. Đây vừa là điểm mạnh (người xem biết mình đang ở đâu trong câu chuyện) vừa là điểm yếu lớn nhất của phần 2 (đoán trước được nhịp).",
+  "head": [
+   "Nhịp kể",
+   "Phần 1 · Hòn đá Phù thủy",
+   "Phần 2 · Phòng chứa Bí mật"
+  ],
+  "rows": [
+   [
+    "Mở đầu ở Privet Drive",
+    "Thư mời tràn ngập, Hagrid phá cửa",
+    "Dobby cảnh báo, ô tô bay phá song sắt"
+   ],
+   [
+    "Người lớn mới ở Hẻm Xéo",
+    "Quirrell né cái bắt tay",
+    "Lucius cầm sách của Ginny"
+   ],
+   [
+    "Đường đến trường",
+    "Tàu tốc hành, gặp Ron và Hermione",
+    "Ô tô bay, đâm vào Liễu Roi"
+   ],
+   [
+    "Giáo viên Phòng chống Nghệ thuật Hắc ám",
+    "Quirrell nhút nhát, thực ra là kẻ thù",
+    "Lockhart hào nhoáng, thực ra là kẻ lừa đảo"
+   ],
+   [
+    "Nghi phạm sai",
+    "Snape",
+    "Draco, rồi Hagrid, rồi chính Harry"
+   ],
+   [
+    "Trận Quidditch có phá hoại",
+    "Chổi bị ếm",
+    "Bludger bị làm phép"
+   ],
+   [
+    "Lời đồn từ quá khứ",
+    "Nicholas Flamel",
+    "Vụ án 50 năm trước"
+   ],
+   [
+    "Vào Rừng Cấm",
+    "Bóng đen uống máu kỳ lân",
+    "Đi theo bầy nhện"
+   ],
+   [
+    "Hermione vắng ở cao trào",
+    "Ở lại với Ron sau ván cờ",
+    "Bị hóa đá, để lại tờ giấy"
+   ],
+   [
+    "Thứ nằm dưới trường",
+    "Cửa sập và các thử thách",
+    "Đường ống và Phòng chứa"
+   ],
+   [
+    "Gương mặt Voldemort",
+    "Sau gáy Quirrell",
+    "Ký ức 16 tuổi trong nhật ký"
+   ],
+   [
+    "Vũ khí cuối cùng",
+    "Tình yêu của mẹ trong da",
+    "Lòng trung thành gọi Fawkes, gươm và nanh rắn"
+   ],
+   [
+    "Lời giải thích của Dumbledore",
+    "Muốn tìm mà không muốn dùng",
+    "Lựa chọn quan trọng hơn năng lực"
+   ],
+   [
+    "Tiệc cuối năm",
+    "Điểm thưởng phút chót, thắng Cúp Nhà",
+    "Hủy thi, Hagrid trở về"
+   ],
+   [
+    "Số câu thoại · thời lượng",
+    "1.339 câu · ~159 phút (bản có cảnh bổ sung)",
+    "1.530 câu · ~161 phút"
+   ]
+  ]
+ },
+ "reviewTitle": "Review: bí ẩn hay hơn, bộ phim dài hơn",
+ "review": [
+  "Phòng chứa Bí mật là phần mà Chris Columbus tự tin nhất. Không còn phải giới thiệu thế giới, phim dồn sức vào một vụ án thật sự với manh mối công bằng, nghi phạm thay đổi liên tục và một lời giải gọn gàng: Tử xà, đường ống, những hình ảnh phản chiếu. Cảnh Hermione bị hóa đá với tờ giấy trong tay là một trong những cách “trao manh mối” thông minh nhất của cả loạt phim. Không khí cũng tối hơn hẳn: dòng chữ máu, con mèo treo cứng đơ, giọng nói trong tường, hang nhện. Phim gần với thể loại kinh dị học đường hơn là cổ tích.",
+  "Kenneth Branagh (Lockhart) là món quà của phim: mỗi lần xuất hiện là một tràng cười, và sự hèn nhát của ông ở hồi 9 được chuẩn bị kỹ đến mức vừa buồn cười vừa đáng ghét. Jason Isaacs biến Lucius Malfoy thành một phản diện chỉ cần đi ngang là thấy lạnh. Christian Coulson đóng Tom Riddle với vẻ lịch thiệp đáng sợ. Đây cũng là vai diễn cuối cùng của Richard Harris trong vai Dumbledore; ông mất trước khi phim ra rạp ít tuần. Bộ ba diễn viên nhí đã tự nhiên hơn, đặc biệt Rupert Grint với khả năng diễn hài bằng nét mặt.",
+  "Điểm yếu là độ dài. Hơn 160 phút cho một vụ án học đường là quá nhiều; khung phút 50–70 (Quidditch, bệnh thất) có thể cắt gọn mà không mất gì. Phim bám sát cấu trúc phần 1 đến mức người xem quen sẽ đoán trước được nhịp: một chuyến vào Rừng Cấm, một trận Quidditch bị phá, một cuộc đối đầu dưới lòng trường, một bài giảng trong văn phòng hiệu trưởng. Kỹ xảo Dobby đôi lúc trông như nhân vật hoạt hình dán vào cảnh thật, dù con Tử xà và Aragog vẫn giữ được sức nặng nhờ kết hợp mô hình thật."
+ ],
+ "pros": [
+  "Bí ẩn được dựng chặt, manh mối rải đều và lời giải thỏa mãn.",
+  "Chủ đề rõ ràng và người lớn hơn: phân biệt dòng máu, thể chế sợ hãi.",
+  "Harry có nội tâm thật sự: nỗi sợ mình giống Voldemort.",
+  "Lockhart, Lucius và Riddle là ba phản diện khác nhau, mỗi người một màu.",
+  "Cao trào dùng lại mọi công cụ đã giới thiệu, không có “phép màu từ trên trời rơi xuống”."
+ ],
+ "cons": [
+  "Quá dài, nhiều đoạn giữa phim chậm.",
+  "Lặp khuôn phần 1 gần như từng nhịp.",
+  "Ginny, nhân vật trung tâm của vụ án, gần như không được xây dựng trước cao trào.",
+  "Dobby bằng CGI chưa thuyết phục.",
+  "Kết thúc bằng một tràng vỗ tay cho Hagrid hơi gượng và kéo dài."
+ ],
+ "verdict": "<b>Tổng kết 7,5/10.</b> Một phim trinh thám học đường hấp dẫn, tối và có ý nghĩa hơn phần 1, nhưng cần một nhát kéo mạnh tay hơn. Nên xem ngay sau phần 1 để thấy hai phim soi chiếu nhau, và xem lại để nhận ra những lần Ginny thoáng xuất hiện, lo lắng và lặng lẽ, trước khi vụ án được giải.",
+ "questions": [
+  "Nếu Harry kể cho Dumbledore về giọng nói ngay từ đầu, câu chuyện sẽ thay đổi thế nào? Vì sao cả Harry và Riddle đều chọn im lặng?",
+  "Fudge đưa Hagrid đi Azkaban “vì Bộ phải hành động”. Trong đời thật, bạn đã thấy tổ chức nào hành động để tỏ ra đang làm gì đó hơn là để giải quyết vấn đề chưa?",
+  "Lockhart nổi tiếng nhờ kể câu chuyện của người khác. Ranh giới giữa “kể lại” và “đánh cắp” nằm ở đâu?",
+  "Dobby gây hại cho Harry vì muốn bảo vệ cậu. Ý định tốt có làm giảm trách nhiệm cho hậu quả xấu không?",
+  "Bạn có một năng lực nào thừa hưởng (từ gia đình, hoàn cảnh) mà bạn không chọn? Bạn đang dùng nó theo hướng nào?"
+ ],
+ "spoilerFrom": 5,
+ "bins": [
+  110,
+  112,
+  89,
+  112,
+  127,
+  90,
+  112,
+  89,
+  99,
+  129,
+  99,
+  100,
+  96,
+  60,
+  106
+ ],
+ "cast": [
+  {
+   "name": "Harry Potter",
+   "actor": "Daniel Radcliffe",
+   "count": 100,
+   "desc": "Mười hai tuổi, bị cô lập cả ở nhà lẫn ở trường. Năm nay cậu không chỉ đối đầu kẻ thù mà còn đối đầu nỗi nghi ngờ về chính mình khi phát hiện mình nói được Xà ngữ."
+  },
+  {
+   "name": "Dobby",
+   "actor": "Toby Jones (lồng tiếng)",
+   "count": 56,
+   "desc": "Gia tinh phục vụ một gia đình phù thủy giấu tên, tự trừng phạt mỗi lần lỡ lời. Muốn cứu Harry bằng mọi cách, kể cả những cách suýt giết cậu."
+  },
+  {
+   "name": "Rubeus Hagrid",
+   "actor": "Robbie Coltrane",
+   "count": 43,
+   "desc": "Bị nghi là người mở Phòng chứa 50 năm trước, bị đưa đi Azkaban. Để lại manh mối “đi theo bầy nhện”.",
+   "safe": "Người giữ khóa và sân trường, người bạn lớn của Harry."
+  },
+  {
+   "name": "Ron Weasley",
+   "actor": "Rupert Grint",
+   "count": 27,
+   "desc": "Mang cây đũa gãy suốt cả năm, sợ nhện nhất đời nhưng vẫn theo Harry vào hang Aragog và xuống Phòng chứa để cứu em gái."
+  },
+  {
+   "name": "Hermione Granger",
+   "actor": "Emma Watson",
+   "count": 22,
+   "desc": "Bị gọi là Máu bùn, pha thuốc Đa dịch, giải được bí ẩn Tử xà nhưng bị hóa đá trước khi kịp nói.",
+   "safe": "Bị gọi là Máu bùn, lên kế hoạch pha thuốc Đa dịch để điều tra."
+  },
+  {
+   "name": "Albus Dumbledore",
+   "actor": "Richard Harris",
+   "count": 22,
+   "desc": "Bị hội đồng quản trị đình chỉ giữa năm. Vai diễn cuối cùng của Richard Harris trong loạt phim.",
+   "safe": "Hiệu trưởng Hogwarts. Vai diễn cuối cùng của Richard Harris trong loạt phim."
+  },
+  {
+   "name": "Ginny Weasley",
+   "actor": "Bonnie Wright",
+   "count": 20,
+   "desc": "Em út nhà Weasley, năm nhất, ngượng ngùng trước Harry. Nhân vật ít thoại nhưng là chìa khóa của toàn bộ vụ án.",
+   "safe": "Em út nhà Weasley, năm nhất, ngượng ngùng trước Harry."
+  },
+  {
+   "name": "Draco Malfoy",
+   "actor": "Tom Felton",
+   "count": 18,
+   "desc": "Tầm thủ mới của Slytherin nhờ chổi của bố. Nghi phạm số một, nhưng thật ra không biết gì.",
+   "safe": "Tầm thủ mới của Slytherin nhờ chổi của bố, nghi phạm số một của bộ ba."
+  },
+  {
+   "name": "Tom Riddle",
+   "actor": "Christian Coulson",
+   "count": 20,
+   "desc": "Ký ức 16 tuổi của Voldemort trong một cuốn nhật ký. Lịch thiệp, kiên nhẫn và tự nhận là Người thừa kế Slytherin.",
+   "safe": "Một học sinh Hogwarts 50 năm trước, chủ nhân của một cuốn nhật ký bí ẩn."
+  },
+  {
+   "name": "Gilderoy Lockhart",
+   "actor": "Kenneth Branagh",
+   "count": 6,
+   "desc": "Giáo viên Phòng chống Nghệ thuật Hắc ám, tác giả sách bán chạy, năm lần đoạt giải nụ cười quyến rũ nhất. Tài năng thật duy nhất là bùa xóa trí nhớ.",
+   "safe": "Giáo viên Phòng chống Nghệ thuật Hắc ám, tác giả sách bán chạy, năm lần đoạt giải nụ cười quyến rũ nhất."
+  },
+  {
+   "name": "Lucius Malfoy",
+   "actor": "Jason Isaacs",
+   "count": 4,
+   "desc": "Cha của Draco, thành viên hội đồng quản trị, khinh miệt người gốc Muggle. Kẻ đứng sau mọi chuyện mà không ai chứng minh được.",
+   "safe": "Cha của Draco, thành viên hội đồng quản trị, khinh miệt người gốc Muggle."
+  },
+  {
+   "name": "Myrtle khóc nhè",
+   "actor": "Shirley Henderson",
+   "count": 10,
+   "desc": "Hồn ma trong nhà vệ sinh nữ tầng hai. Nạn nhân của Phòng chứa 50 năm trước, và nhân chứng duy nhất.",
+   "safe": "Hồn ma trong nhà vệ sinh nữ tầng hai, hay than thân trách phận."
+  },
+  {
+   "name": "Gia đình Weasley",
+   "actor": "Julie Walters · Mark Williams",
+   "count": null,
+   "desc": "Bà Molly nghiêm khắc mà ấm áp, ông Arthur mê đồ Muggle. Đối trọng với nhà Malfoy: nghèo nhưng hào phóng."
+  },
+  {
+   "name": "Severus Snape",
+   "actor": "Alan Rickman",
+   "count": 6,
+   "desc": "Ít đất diễn hơn phần 1, vẫn luôn tìm cách buộc tội Harry, nhưng chính ông làm Lockhart bẽ mặt ở câu lạc bộ đấu tay đôi."
+  },
+  {
+   "name": "Aragog",
+   "actor": "Julian Glover (lồng tiếng)",
+   "count": 5,
+   "desc": "Con nhện khổng lồ Hagrid nuôi từ thời đi học. Chứng nhân cho sự vô tội của Hagrid, và không phải người dẫn đường thân thiện.",
+   "safe": "Con nhện khổng lồ Hagrid nuôi từ thời đi học."
+  },
+  {
+   "name": "Fawkes",
+   "actor": "Phượng hoàng của Dumbledore",
+   "count": 4,
+   "desc": "Bốc cháy rồi tái sinh, mổ mù Tử xà, nhỏ nước mắt chữa vết nanh độc. Đến khi có người trung thành cần giúp.",
+   "safe": "Phượng hoàng của Dumbledore, bốc cháy rồi tái sinh từ tro."
+  }
+ ],
+ "setups": [
+  [
+   "Lucius cầm cuốn sách cũ trong vạc của Ginny",
+   "00:21",
+   "Harry buộc tội Lucius đã bỏ nhật ký vào vạc của Ginny",
+   "02:24"
+  ],
+  [
+   "Dobby chỉ được tự do khi chủ tặng quần áo",
+   "01:01",
+   "Chiếc tất giấu trong cuốn nhật ký giải phóng Dobby",
+   "02:25"
+  ],
+  [
+   "Cây đũa của Ron gãy khi đâm vào Liễu Roi",
+   "00:27",
+   "Bùa Lú của Lockhart dội ngược, cứu trí nhớ của hai đứa",
+   "02:02"
+  ],
+  [
+   "Chiếc ô tô bay chạy vào Rừng Cấm",
+   "00:28",
+   "Chiếc xe cứu Harry và Ron khỏi bầy nhện",
+   "01:48"
+  ],
+  [
+   "Cây Khóc Nhè giải được tình trạng hóa đá",
+   "00:31",
+   "Mọi nạn nhân hồi phục ở tiệc cuối năm",
+   "02:28"
+  ],
+  [
+   "Nước tràn trên sàn đêm bà Norris bị tấn công",
+   "00:44",
+   "Bà Norris chỉ thấy hình phản chiếu nên không chết",
+   "01:53"
+  ],
+  [
+   "Hàng nhện bò đi như chạy trốn",
+   "00:44",
+   "Sách ghi nhện chạy trốn trước Tử xà",
+   "01:52"
+  ],
+  [
+   "Giọng nói chỉ Harry nghe được",
+   "00:42",
+   "Đó là tiếng rắn, và Harry nói được Xà ngữ",
+   "01:52"
+  ],
+  [
+   "Harry nói chuyện với rắn ở sở thú (phần 1)",
+   "01:08",
+   "Xà ngữ mở cửa Phòng chứa",
+   "01:58"
+  ],
+  [
+   "Fawkes mang được vật nặng, nước mắt chữa lành",
+   "01:16",
+   "Mang chiếc mũ đến và chữa vết nanh Tử xà",
+   "02:17"
+  ],
+  [
+   "Mũ nói Harry có thể làm tốt ở Slytherin",
+   "01:14",
+   "Dumbledore: chính lựa chọn làm nên con người",
+   "02:20"
+  ],
+  [
+   "Ai cần giúp thì sẽ được giúp ở Hogwarts",
+   "01:41",
+   "Fawkes và chiếc mũ đến khi Harry trung thành với Dumbledore",
+   "02:09"
+  ],
+  [
+   "Hermione bị hóa đá cầm theo chiếc gương",
+   "01:36",
+   "Tờ giấy trong tay cô giải mã con quái vật",
+   "01:51"
+  ],
+  [
+   "Aragog: cô gái chết trong một nhà vệ sinh",
+   "01:46",
+   "Myrtle kể về đôi mắt vàng gần bồn rửa",
+   "01:57"
+  ],
+  [
+   "Cái tên Tom Marvolo Riddle trên bìa nhật ký",
+   "01:27",
+   "Các chữ cái xếp lại thành I AM LORD VOLDEMORT",
+   "02:08"
+  ],
+  [
+   "Dumbledore hỏi Harry và Riddle cùng một câu",
+   "01:17",
+   "Hai đứa trẻ giống nhau, chỉ khác ở lựa chọn",
+   "02:20"
+  ],
+  [
+   "Lockhart: tài năng duy nhất là xóa trí nhớ",
+   "01:56",
+   "Lockhart mất trí nhớ của chính mình",
+   "02:02"
+  ],
+  [
+   "Cú Errol luôn đâm sầm khi đưa thư",
+   "00:13",
+   "Hagrid về trễ vì Errol lạc đường",
+   "02:29"
+  ]
+ ],
+ "score": [
+  [
+   "Dựng thế giới",
+   9
+  ],
+  [
+   "Bí ẩn và kịch bản",
+   8.5
+  ],
+  [
+   "Diễn xuất",
+   8
+  ],
+  [
+   "Nhạc và không khí",
+   8.5
+  ],
+  [
+   "Nhịp phim",
+   6
+  ],
+  [
+   "Kỹ xảo nhìn lại hôm nay",
+   7
+  ],
+  [
+   "Giá trị xem lại",
+   8
+  ]
+ ],
+ "quotes": [
+  [
+   "Fear of a name only increases fear of the thing itself.",
+   "Hermione, 00:20 · Lời đáp cho Lucius, và cũng là lý do Harry luôn gọi thẳng tên Voldemort."
+  ],
+  [
+   "Celebrity is as celebrity does.",
+   "Lockhart, 00:41 · Câu “triết lý” rỗng nhất phim, nói bởi kẻ sống nhờ danh tiếng vay mượn."
+  ],
+  [
+   "Help will always be given at Hogwarts to those who ask for it.",
+   "Dumbledore, 01:41 · Lời hứa được giữ đúng ở Phòng chứa."
+  ],
+  [
+   "It is not our abilities that show what we truly are. It is our choices.",
+   "Dumbledore, 02:21 · Câu trả lời cho mọi nỗi sợ của Harry trong phim."
+  ],
+  [
+   "Dobby is free.",
+   "Dobby, 02:25 · Ba chữ khép lại mạch truyện về nô lệ và tử tế."
+  ]
+ ],
+ "lanes": [
+  [
+   "Giọng trong tường",
+   "#c8322a",
+   [
+    42,
+    43,
+    59,
+    71
+   ]
+  ],
+  [
+   "Xà ngữ",
+   "#2f8f9d",
+   [
+    68,
+    119,
+    124,
+    129,
+    130
+   ]
+  ],
+  [
+   "Fawkes kêu",
+   "#d6a23a",
+   [
+    129,
+    130,
+    137
+   ]
+  ],
+  [
+   "Cây Khóc Nhè, Thư Sấm",
+   "#8f6bb0",
+   [
+    32,
+    34
+   ]
+  ],
+  [
+   "Tiếng sập, rung chuyển",
+   "#6b78d6",
+   [
+    103,
+    122,
+    129
+   ]
+  ]
+ ],
+ "speakers": [
+  [
+   "HARRY",
+   27
+  ],
+  [
+   "HERMIONE",
+   18
+  ],
+  [
+   "RON",
+   14
+  ],
+  [
+   "DUMBLEDORE",
+   10
+  ],
+  [
+   "LOCKHART",
+   9
+  ],
+  [
+   "HAGRID",
+   8
+  ],
+  [
+   "ARAGOG",
+   8
+  ],
+  [
+   "RIDDLE",
+   7
+  ],
+  [
+   "BÀ WEASLEY",
+   6
+  ],
+  [
+   "MCGONAGALL",
+   6
+  ]
+ ],
+ "vocab": [
+  {
+   "ts": "0:17:01",
+   "word": "skulk",
+   "vi": "lảng vảng lén lút",
+   "ctx": "Hagrid bắt gặp Harry ở Hẻm Knockturn."
+  },
+  {
+   "ts": "0:17:01",
+   "word": "dodgy",
+   "vi": "mờ ám, đáng ngờ (lóng Anh)",
+   "ctx": "Hagrid nói về Hẻm Knockturn."
+  },
+  {
+   "ts": "0:17:07",
+   "word": "up to no good",
+   "vi": "có ý đồ xấu",
+   "ctx": "Hagrid sợ người ta nghĩ xấu về Harry."
+  },
+  {
+   "ts": "0:21:07",
+   "word": "tatty",
+   "vi": "cũ nát, sờn rách",
+   "ctx": "Lucius chê cuốn sách cũ của nhà Weasley."
+  },
+  {
+   "ts": "0:30:19",
+   "word": "flout",
+   "vi": "cố ý coi thường (luật lệ)",
+   "ctx": "Snape kể tội Harry và Ron trước Dumbledore."
+  },
+  {
+   "ts": "0:30:24",
+   "word": "bylaws",
+   "vi": "quy chế, điều lệ",
+   "ctx": "Dumbledore đáp rằng chính cụ viết nhiều điều trong đó."
+  },
+  {
+   "ts": "0:34:02",
+   "word": "menace",
+   "vi": "mối họa, đồ phá hoại",
+   "ctx": "Ron nói về con cú Errol."
+  },
+  {
+   "ts": "0:36:32",
+   "word": "blighter",
+   "vi": "đồ ranh con, đồ quỷ (lóng Anh)",
+   "ctx": "Lockhart nói về lũ yêu tinh Cornwall."
+  },
+  {
+   "ts": "0:41:04",
+   "word": "to boot",
+   "vi": "thêm nữa, hơn nữa",
+   "ctx": "Hagrid bác bỏ ý niệm dòng máu “bẩn”."
+  },
+  {
+   "ts": "0:41:47",
+   "word": "fickle",
+   "vi": "hay thay lòng, thất thường",
+   "ctx": "Lockhart nói về danh tiếng."
+  },
+  {
+   "ts": "0:52:01",
+   "word": "thick",
+   "vi": "ngu, đần (lóng Anh)",
+   "ctx": "Hermione nói về Crabbe và Goyle."
+  },
+  {
+   "ts": "1:10:04",
+   "word": "egg someone on",
+   "vi": "xúi giục ai",
+   "ctx": "Ron mô tả cách Harry nói với con rắn."
+  },
+  {
+   "ts": "1:14:26",
+   "word": "a bee in your bonnet",
+   "vi": "bứt rứt vì một ý nghĩ",
+   "ctx": "Chiếc Mũ Phân loại hỏi Harry."
+  },
+  {
+   "ts": "1:22:07",
+   "word": "pig out",
+   "vi": "ăn lấy ăn để",
+   "ctx": "Draco hỏi “Crabbe và Goyle” đi đâu."
+  },
+  {
+   "ts": "1:33:44",
+   "word": "snitch",
+   "vi": "kẻ mách lẻo (chơi chữ với quả Snitch)",
+   "ctx": "Ron nói về Tom Riddle."
+  },
+  {
+   "ts": "1:36:04",
+   "word": "a wee bit",
+   "vi": "một chút (cách nói Scotland)",
+   "ctx": "McGonagall chuẩn bị tinh thần cho Harry và Ron."
+  },
+  {
+   "ts": "1:54:24",
+   "word": "doze off",
+   "vi": "ngủ gật",
+   "ctx": "Lockhart đến muộn cuộc họp giáo viên."
+  },
+  {
+   "ts": "1:56:11",
+   "word": "fraud",
+   "vi": "kẻ lừa đảo",
+   "ctx": "Harry nói thẳng với Lockhart."
+  },
+  {
+   "ts": "1:56:23",
+   "word": "blab",
+   "vi": "bép xép, nói lộ chuyện",
+   "ctx": "Lockhart giải thích vì sao phải xóa trí nhớ người khác."
+  },
+  {
+   "ts": "2:26:05",
+   "word": "a sticky end",
+   "vi": "một kết cục thê thảm",
+   "ctx": "Lời đe dọa của Lucius ở cuối phim."
+  }
+ ],
+ "stats": {
+  "lines": 1530,
+  "cues": 50,
+  "dialogMin": 76.5,
+  "words": 10326,
+  "endMin": 160.9
+ },
+ "verdictSafe": "<b>Tổng kết 7,5/10.</b> Một phim trinh thám học đường hấp dẫn, tối và có ý nghĩa hơn phần 1, nhưng cần một nhát kéo mạnh tay hơn. Nên xem ngay sau phần 1."
+}

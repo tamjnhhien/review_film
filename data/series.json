@@ -1,0 +1,36 @@
+{
+ "id": "harry-potter",
+ "title": "Harry Potter: các mạch xuyên suốt",
+ "intro": "Mỗi phần phim là một vụ án khép kín, nhưng nhiều sợi chỉ chạy qua cả loạt. Trang này đặt các phần đã có trên kệ cạnh nhau để thấy từng mạch tiến triển ra sao. Mỗi khi thêm một phần mới, bảng sẽ có thêm một cột. Lưu ý: trang này tiết lộ nội dung của mọi phần đã có.",
+ "threads": [
+  {"name": "Voldemort mang hình dạng nào", "cells": {"p1": "Một linh hồn ký sinh sau gáy Quirrell, sống nhờ máu kỳ lân, cần Hòn đá để có lại thân thể.", "p2": "Ký ức 16 tuổi trong một cuốn nhật ký, lớn mạnh bằng cách hút sức sống của Ginny."}, "note": "Hai phần, hai cách Voldemort sống nhờ người khác. Phần 2 cũng cho biết cái tên “Voldemort” là do Tom Riddle tự đặt."},
+  {"name": "Harry mang gì của Voldemort", "cells": {"p1": "Nói chuyện được với con trăn ở sở thú; cây đũa của Harry là anh em với cây đũa đã gây ra vết sẹo.", "p2": "Biết mình nói Xà ngữ; Dumbledore giải thích Voldemort đã vô tình truyền một phần năng lực sang Harry."}, "note": "Chi tiết ở sở thú phần 1 không được giải thích cho đến phần 2."},
+  {"name": "Chiếc Mũ và quyền được chọn", "cells": {"p1": "Mũ thấy Harry có thể vĩ đại ở Slytherin; Harry xin “không phải Slytherin” và được chấp nhận.", "p2": "Mũ không rút lời. Dumbledore kết luận: chính lựa chọn, không phải năng lực, cho biết ta là ai. Gươm Gryffindor rút ra từ chiếc mũ."}, "note": "Luận đề trung tâm của cả loạt được đặt ra ở phần 1 và phát biểu thành lời ở phần 2."},
+  {"name": "Snape", "cells": {"p1": "Nghi phạm số một suốt cả phim; hóa ra đang đọc thần chú cứu Harry và theo dõi Quirrell.", "p2": "Ít đất diễn, vẫn tìm cách buộc tội Harry; làm Lockhart bẽ mặt ở câu lạc bộ đấu tay đôi."}, "note": "Hai phần đầu cho thấy Snape vừa ghét Harry vừa bảo vệ cậu, nhưng chưa cho biết vì sao."},
+  {"name": "Dumbledore vắng mặt ở cao trào", "cells": {"p1": "Bị gọi gấp về Bộ Pháp thuật đúng đêm Quirrell xuống cửa sập.", "p2": "Bị hội đồng quản trị đình chỉ; chỉ trở lại sau khi Harry đã ra khỏi Phòng chứa."}, "note": "Cả hai lần, cụ để Harry tự đối mặt rồi giải thích sau, trong một căn phòng yên tĩnh."},
+  {"name": "Hagrid và những sinh vật nguy hiểm", "cells": {"p1": "Lỡ lời ba lần; nuôi chó ba đầu Fluffy, ấp trứng rồng Norbert.", "p2": "Bị oan vì con nhện Aragog từ 50 năm trước, bị đưa đi Azkaban."}, "note": "Tình yêu dành cho quái vật vừa là nguồn rắc rối, vừa là nguồn manh mối của Hagrid."},
+  {"name": "Dòng máu và nhà Malfoy", "cells": {"p1": "Draco nói có những gia đình phù thủy “tốt hơn” và chê nhà Weasley.", "p2": "Draco gọi Hermione là Máu bùn; Lucius đứng sau cuốn nhật ký và lệnh đình chỉ Dumbledore."}, "note": "Từ lời chê bai của một cậu bé thành chính sách của người lớn."},
+  {"name": "Hermione", "cells": {"p1": "Từ “cơn ác mộng” bị cả lớp xa lánh thành bạn thân sau đêm con quỷ khổng lồ; giải Lưới Quỷ.", "p2": "Pha thuốc Đa dịch; giải được câu đố Tử xà rồi bị hóa đá, để lại tờ giấy trong tay."}, "note": "Cả hai phần đều đưa Hermione ra khỏi trận cuối, nhưng lời giải luôn là của cô."},
+  {"name": "Neville", "cells": {"p1": "Bị ếm bùa Khóa chân, được khuyên phải biết đứng lên; cuối năm dám chặn bạn bè và mang về 10 điểm quyết định.", "p2": "Ngất ở lớp cây Khóc Nhè, bị yêu tinh treo lên đèn chùm; gần như chỉ là vai phụ hài."}, "note": "Mạch của Neville tạm lặng ở phần 2."},
+  {"name": "Thứ đánh bại Voldemort", "cells": {"p1": "Tình yêu của người mẹ đã hy sinh, sống trong da Harry.", "p2": "Lòng trung thành với Dumbledore gọi Fawkes đến; Harry hủy cuốn nhật ký bằng nanh Tử xà."}, "note": "Không lần nào chiến thắng đến từ sức mạnh phép thuật của chính Harry."}
+ ],
+ "characters": [
+  ["Harry", {"p1": 75, "p2": 100}],
+  ["Hagrid", {"p1": 25, "p2": 43}],
+  ["Ron", {"p1": 25, "p2": 27}],
+  ["Hermione", {"p1": 17, "p2": 22}],
+  ["Dumbledore", {"p1": 21, "p2": 22}],
+  ["Snape", {"p1": 21, "p2": 6}],
+  ["Voldemort", {"p1": 10, "p2": 13}],
+  ["Malfoy (cả nhà)", {"p1": 8, "p2": 18}],
+  ["Neville", {"p1": 7, "p2": 1}],
+  ["McGonagall", {"p1": 6, "p2": 5}],
+  ["Quirrell", {"p1": 8, "p2": 0}],
+  ["Dobby", {"p1": 0, "p2": 56}],
+  ["Ginny", {"p1": 0, "p2": 20}],
+  ["Tom Riddle", {"p1": 0, "p2": 20}],
+  ["Myrtle", {"p1": 0, "p2": 10}],
+  ["Lockhart", {"p1": 0, "p2": 6}]
+ ],
+ "charNote": "Số lần tên được nhắc trong lời thoại, đếm bằng cùng một script trên phụ đề SDH của từng phần. Tom Riddle gộp “Tom” và “Riddle”, nên các lần nhắc cả họ tên được tính hai lần."
+}
