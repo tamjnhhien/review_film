@@ -24,12 +24,12 @@ for f in films:
         for p in a.get("paras", []):
             if p.get("ts") and not TS.match(p["ts"]):
                 errors.append(f"{f['id']} hồi {i+1}: mốc sai {p['ts']}")
-        if a.get("audio") and not os.path.exists(os.path.join(ROOT, a["audio"])):
+        if a.get("audio") and not os.path.exists(os.path.join(ROOT, "public", a["audio"])):
             errors.append(f"{f['id']} hồi {i+1}: không thấy {a['audio']}")
     for v in d.get("vocab", []):
         if not TS.match(v["ts"]):
             errors.append(f"{f['id']}: mốc từ vựng sai {v['ts']}")
-json.load(open(os.path.join(ROOT, "data/series.json"), encoding="utf-8"))
+json.load(open(os.path.join(ROOT, "data/series/harry-potter.json"), encoding="utf-8"))
 
 if errors:
     print("\n".join(errors))

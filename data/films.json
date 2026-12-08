@@ -15,6 +15,14 @@
    "year": 2002,
    "part": 2,
    "series": "harry-potter"
+  },
+  {
+   "id": "p3",
+   "title": "Harry Potter và Tên tù nhân ngục Azkaban",
+   "short": "Tên tù nhân ngục Azkaban",
+   "year": 2004,
+   "part": 3,
+   "series": "harry-potter"
   }
  ]
 }

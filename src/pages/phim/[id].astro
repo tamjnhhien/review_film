@@ -1,0 +1,190 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { url, readingMinutes, toMin, stripTags } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const films = await getCollection('films');
+  return films.map(f => ({ params: { id: f.data.id }, props: { film: f } }));
+}
+const { film } = Astro.props as { film: CollectionEntry<'films'> };
+const d = film.data;
+const f = d.id;
+const A = d.acts;
+const sp = d.spoilerFrom;
+const mins = readingMinutes(d);
+const mx = Math.max(...d.bins);
+const actAt = (m: number) => { const k = A.findIndex(a => m >= a.fromMin && m < a.toMin); return k < 0 ? A.length - 1 : k; };
+// đoạn kể gần nhất trước một phút cho bản đồ âm thanh
+const paraAt = (m: number) => {
+  const k = actAt(m); let j = 0;
+  A[k].paras.forEach((p, i) => { if (p.ts && toMin(p.ts) <= m + 0.5) j = i; });
+  return `${f}-hoi-${k + 1}-${j + 1}`;
+};
+const lim = A[sp].fromMin;
+const secs = [
+  ['tom-tat', 'Tóm tắt nhanh', false],
+  ['nhan-vat', 'Nhân vật', false],
+  ['cot-truyen', `Cốt truyện ${A.length} hồi`, false],
+  ...(d.sdh ? [['am-thanh', 'Phụ đề SDH', true]] : []),
+  ['chu-de', 'Chủ đề', true],
+  ['cai-cam', 'Cài cắm và trả lời', true],
+  ...(d.compare ? [['so-sanh', 'So với phần trước', true]] : []),
+  ['tu-vung', 'Từ vựng', false],
+  ['review', 'Review', false],
+  ['cau-thoai', 'Câu thoại', true],
+  ['suy-ngam', 'Suy ngẫm', true],
+] as [string, string, boolean][];
+const alt = (key: string) => secs.findIndex(s => s[0] === key) % 2 === 1;
+const desc = stripTags(d.summary[0]).slice(0, 155);
+---
+<Base title={`${d.title} · Phim Trong 30 Phút`} description={desc} current={f}>
+<main class="film" id={f} data-kind="film" data-title={d.title}>
+  <header class="hero band"><div class="wrap"><div class="hgrid">
+    <div>
+      <h1>{d.title}</h1>
+      <p class="meta">{d.meta}</p>
+      <p class="lede">{d.lede}</p>
+      <div class="figs">
+        {d.figs.map((x, i) => <div><strong>{i === 0 ? `~${mins} phút` : x[0]}</strong>{x[1]}</div>)}
+      </div>
+    </div>
+    <div class="chart" aria-label="Biểu đồ số câu thoại mỗi 10 phút">
+      <h3>Nhịp thoại theo từng 10 phút</h3>
+      <p>{d.chartSub} Bấm một cột để nhảy tới hồi đó.</p>
+      <div class="cols">
+        {d.bins.map((v, i) => { const k = actAt(i * 10 + 5); const a = A[k]; return (
+          <a class="col" href={`#${f}-hoi-${k + 1}`} title={`Phút ${i * 10}–${i * 10 + 10}: ${v} câu · ${a.label}`} aria-label={`Phút ${i * 10}–${i * 10 + 10}: ${v} câu, ${a.name}`}>
+            <i style={`height:${v / mx * 88}%;background:${a.color};animation-delay:${i * 40}ms`}></i>
+            <span style={`bottom:${v / mx * 88}%;top:auto;transform:translateY(-4px)`}>{v}</span>
+          </a>); })}
+      </div>
+      <div class="axis">{d.bins.map((_, i) => <div>{i * 10}</div>)}</div>
+      <div class="legend">{A.map(a => <span><em style={`background:${a.color}`}></em>{a.name}</span>)}</div>
+      <div class="note" data-spoil>{d.chartNote}</div>
+    </div>
+  </div></div></header>
+
+  <nav class="toc"><div class="scroll">
+    {secs.map(s => <a href={`#${f}-${s[0]}`} data-spoil={s[2] ? '' : undefined}>{s[1]}</a>)}
+  </div></nav>
+
+  <section class:list={['band', { alt: alt('tom-tat') }]} id={`${f}-tom-tat`}>
+    <div class="read"><h2>Phim kể gì, trong một phút</h2>
+      {d.summary.map((p, i) => <p data-spoil={i > 0 ? '' : undefined} set:html={p} />)}
+    </div>
+    <div class="tldr">{d.tldr.map(t => <div><b>{t[0]}</b>{t[1]}</div>)}</div>
+  </section>
+
+  <section class:list={['band', { alt: alt('nhan-vat') }]} id={`${f}-nhan-vat`}>
+    <div class="read"><h2>Nhân vật và người đóng</h2><p set:html={d.castIntro} /></div>
+    <div class="cast">
+      {d.cast.map(c => (
+        <article>
+          {c.count ? <span class="cnt">{c.count} lần</span> : null}
+          <h3>{c.safeName ? <><span class="full">{c.name}</span><span class="safe">{c.safeName}</span></> : c.name}</h3>
+          <div class="who">{c.actor}</div>
+          <p>{c.safe ? <><span class="full">{c.desc}</span><span class="safe">{c.safe}</span></> : c.desc}</p>
+        </article>))}
+    </div>
+  </section>
+
+  <section class:list={['band', { alt: alt('cot-truyen') }]} id={`${f}-cot-truyen`}>
+    <div class="acts">
+      <h2>Cốt truyện, kể lại theo {A.length} hồi</h2>
+      <p set:html={d.plotIntro} />
+      {A.map((a, i) => (
+        <div class="act" id={`${f}-hoi-${i + 1}`} data-spoil={i >= sp ? '' : undefined}>
+          <div class="lab"><i style={`background:${a.color}`}></i>{a.label} · {a.from} – {a.to}</div>
+          <h3>{a.title}</h3>
+          {a.audio && <button class="listen" data-src={url(a.audio)}><b>▶</b> Nghe hồi này <small>(giọng máy)</small></button>}
+          {a.paras.map((p, j) => (
+            <p id={`${f}-hoi-${i + 1}-${j + 1}`}>
+              {p.ts && <span class="ts">{p.ts}</span>}
+              {p.add && <span class="add">cảnh bổ sung</span>}
+              <Fragment set:html={p.html} />
+              {p.vis && <> <button class="vis" aria-expanded="false">ngoài phụ đề</button><span class="visnote" hidden>{p.vis}</span></>}
+            </p>))}
+          <p class="why"><b>Vì sao quan trọng:</b> <Fragment set:html={a.why} /></p>
+        </div>))}
+    </div>
+    <div class="spoilnote">Từ {A[sp].label.toLowerCase()} trở đi, cốt truyện đã được ẩn để không lộ nội dung. Tắt <b>Chưa xem phim</b> ở thanh trên cùng để đọc đầy đủ.</div>
+  </section>
+
+  {d.sdh && (
+    <section class:list={['band', { alt: alt('am-thanh') }]} id={`${f}-am-thanh`} data-spoil>
+      <div class="read"><h2>{d.sdh.title}</h2>{d.sdh.intro.map(p => <p set:html={p} />)}</div>
+      {d.sdh.table && (
+        <div class="tw"><table class="stack" style="background:var(--bg);border-radius:12px">
+          <thead><tr>{d.sdh.table.head.map(h => <th>{h}</th>)}</tr></thead>
+          <tbody>{d.sdh.table.rows.map(r => <tr>{r.map(c => <td set:html={c} />)}</tr>)}</tbody>
+        </table></div>)}
+      <div class="sdh">
+        <h3 style="margin:0 0 6px;font-size:19px">{d.sdh.h3[0]}</h3>
+        {d.sdh.notes.length > 2 && <p style="font-size:14.5px;color:var(--mute);margin:0 0 14px" set:html={d.sdh.notes[0]} />}
+        <div class="lanes">
+          {d.lanes.map(l => (
+            <div class="lane"><span class="n">{l[0]}</span>
+              {l[2].map(m => <a href={`#${paraAt(m)}`} title={`Phút ${m}: bấm để đọc đoạn này`} aria-label={`${l[0]}, phút ${m}`} style={`left:${m / 150 * 100}%`}><i style={`background:${l[1]}`}></i></a>)}
+            </div>))}
+        </div>
+        <div class="ticks">{[0, 30, 60, 90, 120, 150].map(m => <b style={`left:${m / 150 * 100}%`}>{m}′</b>)}</div>
+        <p class="note" style="color:var(--mute);margin:14px 0 0" set:html={d.sdh.notes[d.sdh.notes.length > 2 ? 1 : 0]} />
+        <h3 style="margin:24px 0 4px;font-size:19px">{d.sdh.h3[1]}</h3>
+        <p style="font-size:14.5px;color:var(--mute);margin:0 0 6px" set:html={d.sdh.notes[d.sdh.notes.length - 1]} />
+        <div class="spk">{d.speakers.map(x => <div class="row"><span>{x[0]}</span><div class="track"><i style={`width:${x[1] / d.speakers[0][1] * 100}%`}></i></div><b>{x[1]}</b></div>)}</div>
+      </div>
+    </section>)}
+
+  <section class:list={['band', { alt: alt('chu-de') }]} id={`${f}-chu-de`} data-spoil>
+    <div class="read"><h2>{d.themesTitle}</h2><p set:html={d.themesIntro} /></div>
+    <div class="themes">{d.themes.map(t => <article><h3>{t.title}</h3><Fragment set:html={t.html} /></article>)}</div>
+  </section>
+
+  <section class:list={['band', { alt: alt('cai-cam') }]} id={`${f}-cai-cam`} data-spoil>
+    <div class="read"><h2>Cài cắm và trả lời</h2><p set:html={d.setupsIntro} /></div>
+    <div class="tw"><table class="stack">
+      <thead><tr><th>Chi tiết được cài</th><th>Lúc gài</th><th>Được trả lời khi</th><th>Lúc trả</th></tr></thead>
+      <tbody>{d.setups.map(r => <tr>{r.map(c => <td>{c}</td>)}</tr>)}</tbody>
+    </table></div>
+  </section>
+
+  {d.compare && (
+    <section class:list={['band', { alt: alt('so-sanh') }]} id={`${f}-so-sanh`} data-spoil>
+      <div class="read"><h2>{d.compare.title || 'Hai phần, một khuôn'}</h2><p set:html={d.compare.intro} /></div>
+      <div class="tw scroll"><table class="stack cmp">
+        <thead><tr>{d.compare.head.map(h => <th>{h}</th>)}</tr></thead>
+        <tbody>{d.compare.rows.map(r => <tr>{r.map(c => <td set:html={c} />)}</tr>)}</tbody>
+      </table></div>
+    </section>)}
+
+  <section class:list={['band', { alt: alt('tu-vung') }]} id={`${f}-tu-vung`}>
+    <div class="read"><h2>Học tiếng Anh từ thoại phim</h2><p>{d.vocab.length} từ và cụm từ tiếng Anh–Anh xuất hiện trong phim, chủ yếu là lóng và cách nói thân mật mà sách giáo khoa ít dạy. Mốc thời gian dạng giờ:phút:giây để tua lại nghe đúng chỗ. Ở chế độ chưa xem phim, những từ thuộc các hồi đã ẩn cũng được ẩn.</p></div>
+    <div class="tw"><table class="stack vocab">
+      <thead><tr><th>Lúc</th><th>Từ</th><th>Nghĩa</th><th>Ngữ cảnh trong phim</th></tr></thead>
+      <tbody>{d.vocab.map(v => <tr data-spoil={toMin(v.ts) >= lim ? '' : undefined}><td class="t">{v.ts}</td><td class="w">{v.word}</td><td>{v.vi}</td><td>{v.ctx}</td></tr>)}</tbody>
+    </table></div>
+  </section>
+
+  <section class:list={['band', { alt: alt('review') }]} id={`${f}-review`}>
+    <div class="read"><h2>{d.reviewTitle}</h2><div data-spoil>{d.review.map(p => <p set:html={p} />)}</div></div>
+    <div class="rv" data-spoil>
+      <article><h3>Điểm mạnh</h3><ul>{d.pros.map(x => <li set:html={x} />)}</ul></article>
+      <article><h3>Điểm yếu</h3><ul>{d.cons.map(x => <li set:html={x} />)}</ul></article>
+    </div>
+    <div class="score"><h3 style="margin:0 0 6px">Bảng điểm của trang</h3>
+      {d.score.map(s => <div class="row"><span>{s[0]}</span><div class="track"><i style={`width:${s[1] * 10}%`}></i></div><b>{String(s[1]).replace('.', ',')}</b></div>)}
+      <p class="verdict">{d.verdictSafe ? <><span class="full" set:html={d.verdict} /><span class="safe" set:html={d.verdictSafe} /></> : <Fragment set:html={d.verdict} />}</p>
+    </div>
+  </section>
+
+  <section class:list={['band', { alt: alt('cau-thoai') }]} id={`${f}-cau-thoai`} data-spoil>
+    <div class="read"><h2>Năm câu thoại nên nhớ</h2><p>Chỉ trích những câu ngắn, kèm ý nghĩa của chúng trong mạch phim.</p></div>
+    <div class="qs">{d.quotes.map(q => <blockquote><div class="en">“{q[0]}”</div><div class="vi">{q[1]}</div></blockquote>)}</div>
+  </section>
+
+  <section class:list={['band', { alt: alt('suy-ngam') }]} id={`${f}-suy-ngam`} data-spoil>
+    <div class="ask"><h2>Câu hỏi để suy ngẫm sau khi đọc</h2><ol>{d.questions.map(q => <li set:html={q} />)}</ol></div>
+  </section>
+</main>
+</Base>

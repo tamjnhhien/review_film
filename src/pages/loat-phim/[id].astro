@@ -1,0 +1,53 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { FILMS } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const series = await getCollection('series');
+  return series.map(s => ({ params: { id: s.data.id }, props: { s } }));
+}
+const { s } = Astro.props as { s: CollectionEntry<'series'> };
+const S = s.data;
+const films = await getCollection('films');
+const F = FILMS.filter(f => f.series === S.id);
+const stats = Object.fromEntries(films.map(x => [x.data.id, x.data.stats]));
+const max = Math.max(...S.characters.flatMap(c => Object.values(c[1])));
+const colr = ['#8f6bb0', '#c8322a', '#4f9a83', '#3f7ec2', '#d6b23a', '#c65aa0', '#2f8f9d', '#9b6b3a'];
+---
+<Base title={`${S.title} · Phim Trong 30 Phút`} description={S.intro.slice(0, 155)} current={S.id}>
+<main class="film" id="loat-phim" data-kind="series">
+  <header class="hero band"><div class="wrap"><h1>{S.title}</h1><p class="lede" style="max-width:68ch">{S.intro}</p></div></header>
+
+  <section class="band">
+    <div class="spoilnote">Trang này tiết lộ nội dung mọi phần. Bạn đang bật <b>Chưa xem phim</b>, nên nội dung bên dưới đã được ẩn.</div>
+    <div data-spoil>
+      <div class="read"><h2>Các mạch xuyên suốt</h2><p>Mỗi dòng là một mạch truyện; mỗi cột là một phần phim đã có trên kệ.</p></div>
+      <div class="tw scroll"><table class="series">
+        <thead><tr><th>Mạch</th>{F.map(f => <th>Phần {f.part} · {f.short}</th>)}<th>Nhận xét</th></tr></thead>
+        <tbody>{S.threads.map(t => <tr><td>{t.name}</td>{F.map(f => <td>{t.cells[f.id] || '—'}</td>)}<td>{t.note}</td></tr>)}</tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <section class="band alt" data-spoil>
+    <div class="read"><h2>Ai được nhắc tên nhiều nhất, qua từng phần</h2><p>{S.charNote}</p>
+      <div class="legend" style="color:var(--mute)">{F.map((f, i) => <span><em style={`background:${colr[i % 8]}`}></em>Phần {f.part}</span>)}</div>
+    </div>
+    <div class="sdh"><div class="chars">
+      {S.characters.map(c => (
+        <div class="crow"><span>{c[0]}</span><div class="bars">
+          {F.map((f, i) => <div class="bar"><div class="track"><i style={`width:${(c[1][f.id] || 0) / max * 100}%;background:${colr[i % 8]}`}></i></div><b>{c[1][f.id] || 0}</b></div>)}
+        </div></div>))}
+    </div></div>
+  </section>
+
+  <section class="band">
+    <div class="read"><h2>Số liệu phụ đề, cùng một cách đếm</h2></div>
+    <div class="tw scroll"><table>
+      <thead><tr><th>Phần</th><th>Câu thoại</th><th>Mô tả âm thanh</th><th>Phút có thoại</th><th>Số từ</th><th>Câu cuối ở phút</th></tr></thead>
+      <tbody>{F.map(f => { const st = stats[f.id]; return <tr><td>Phần {f.part} · {f.short}</td><td>{st.lines}</td><td>{st.cues}</td><td>{st.dialogMin}</td><td>{st.words}</td><td>{st.endMin}</td></tr>; })}</tbody>
+    </table></div>
+  </section>
+</main>
+</Base>

@@ -31,7 +31,7 @@ def main():
     ap.add_argument("--length-scale", type=float, default=1.08)
     a = ap.parse_args()
     films = json.load(open(os.path.join(ROOT, "data/films.json"), encoding="utf-8"))["films"]
-    os.makedirs(os.path.join(ROOT, "audio"), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, "public", "audio"), exist_ok=True)
     for f in films:
         if a.film and f["id"] not in a.film:
             continue
@@ -46,7 +46,7 @@ def main():
                 wav = os.path.join(tmp, "a.wav")
                 synth(text, wav, a)
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ac", "1",
-                                "-ar", "22050", "-b:a", "48k", os.path.join(ROOT, out)], check=True)
+                                "-ar", "22050", "-b:a", "48k", os.path.join(ROOT, "public", out)], check=True)
             act["audio"] = out
             print(out)
         json.dump(d, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
