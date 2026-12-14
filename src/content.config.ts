@@ -105,7 +105,12 @@ const stories = defineCollection({
     intro: z.string(),
     audio: z.string().optional(),
     duration: z.number().optional(),
-    chapters: z.array(z.object({ title: z.string(), paras: z.array(z.string()).min(1), start: z.number().optional() })).min(1),
+    // đoạn kể là chuỗi; đoạn chèn thêm là { k: 'sach' (chi tiết từ sách) | 'binh' (bình luận), t: nội dung }
+    chapters: z.array(z.object({
+      title: z.string(),
+      start: z.number().optional(),
+      paras: z.array(z.union([z.string(), z.object({ k: z.enum(['sach', 'binh']), t: z.string() })])).min(1),
+    })).min(1),
   }),
 });
 

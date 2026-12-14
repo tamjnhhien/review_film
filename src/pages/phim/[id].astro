@@ -1,5 +1,6 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { existsSync } from 'node:fs';
 import Base from '../../layouts/Base.astro';
 import { url, readingMinutes, toMin, stripTags } from '../../lib/site';
 
@@ -11,7 +12,11 @@ const { film } = Astro.props as { film: CollectionEntry<'films'> };
 const d = film.data;
 const story = (await getCollection('stories')).find(s => s.data.id === film.data.id)?.data;
 const clock = (t = 0) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
-const storyMin = story?.duration ? Math.round(story.duration / 60) : 0;
+// MP3 kể chuyện do người dùng tự tạo: chỉ cần đặt tệp vào public/audio/<id>-truyen.mp3
+const storyAudio = story ? (story.audio ?? (existsSync(`public/audio/${film.data.id}-truyen.mp3`) ? `audio/${film.data.id}-truyen.mp3` : undefined)) : undefined;
+const ptext = (p: string | { k: string; t: string }) => typeof p === 'string' ? p : p.t;
+const storyMin = story ? (story.duration ? Math.round(story.duration / 60) : Math.round(story.chapters.reduce((n, c) => n + c.paras.map(ptext).join(' ').split(' ').length, 0) / 210)) : 0;
+const LABEL: Record<string, string> = { sach: 'Trong sách', binh: 'Bình luận' };
 const f = d.id;
 const A = d.acts;
 const sp = d.spoilerFrom;
@@ -84,27 +89,28 @@ const desc = stripTags(d.summary[0]).slice(0, 155);
   <section class:list={['band', 'story', { alt: alt('nghe-truyen') }]} id={`${f}-nghe-truyen`} data-spoil data-story={f}>
     <div class="read">
       <h2>Nghe kể chuyện, khoảng {storyMin} phút</h2>
-      <p>Cả bộ phim được kể lại thành một câu chuyện liền mạch, không mốc thời gian hay phân tích, để nghe lúc rảnh hoặc trước khi ngủ. Giọng đọc là giọng máy; trang nhớ chỗ bạn đang nghe dở.</p>
-      {story.audio && (
+      <p>Cả bộ phim được kể lại thành một câu chuyện liền mạch, xen những đoạn bình luận và những chi tiết lấy từ sách để dễ hiểu và cuốn hút hơn. Không có mốc thời gian hay bảng biểu, hợp để nghe lúc rảnh hoặc trước khi ngủ. Các đoạn chèn thêm được đánh dấu <span class="tag sach">Trong sách</span> và <span class="tag binh">Bình luận</span> khi đọc, còn khi nghe thì chúng nối liền với lời kể. Phần này tiết lộ nội dung các tập sau của bộ truyện.</p>
+      {storyAudio ? (
         <div class="player">
-          <audio controls preload="none" src={url(story.audio)} data-title={story.title}></audio>
+          <audio controls preload="none" src={url(storyAudio)} data-title={story.title}></audio>
           <div class="sleep">Hẹn tắt:
             {[0, 15, 30, 45].map(m => <button type="button" data-sleep={m} class:list={{ on: m === 0 }}>{m ? `${m} phút` : 'Không'}</button>)}
             <span class="left" aria-live="polite"></span>
           </div>
           <p class="tip">Trên iPhone, khi khóa màn hình trình duyệt có thể không chạy hẹn tắt; hãy dùng ứng dụng Đồng hồ › Hẹn giờ › Khi hẹn giờ kết thúc: Dừng phát.</p>
-        </div>)}
+        </div>) : (
+        <p class="noaudio">Chưa có bản ghi âm. Tải văn bản bên dưới, đọc bằng giọng bạn thích rồi đặt tệp MP3 vào <code>public/audio/{f}-truyen.mp3</code>; trình phát sẽ tự hiện ở lần đăng trang tiếp theo.</p>)}
       <ol class="chaps">
         {story.chapters.map((c, i) => (
-          <li><button type="button" class="chap" data-t={c.start ?? ''} disabled={c.start == null}><span>Chương {i + 1}</span> {c.title}{c.start != null && <small>{clock(c.start)}</small>}</button></li>))}
+          <li><button type="button" class="chap" data-t={c.start ?? ''} data-target={`${f}-chuong-${i + 1}`}><span>Chương {i + 1}</span> {c.title}{c.start != null && <small>{clock(c.start)}</small>}</button></li>))}
       </ol>
       <p class="dl">
-        {story.audio && <a href={url(story.audio)} download>Tải MP3</a>}
-        <a href={url(`truyen/${f}.txt`)} download>Tải văn bản .txt</a> <small>(để đọc bằng giọng khác, như VieNeu-TTS hay Siri)</small>
+        <a href={url(`truyen/${f}.txt`)} download>Tải văn bản .txt</a> <small>(để đọc bằng VieNeu-TTS, Siri hay giọng khác)</small>
+        {storyAudio && <a href={url(storyAudio)} download>Tải MP3</a>}
       </p>
       <details class="fulltext"><summary>Đọc toàn văn</summary>
         <p><i>{story.intro}</i></p>
-        {story.chapters.map((c, i) => <><h3>Chương {i + 1}. {c.title}</h3>{c.paras.map(p => <p>{p}</p>)}</>)}
+        {story.chapters.map((c, i) => <><h3 id={`${f}-chuong-${i + 1}`}>Chương {i + 1}. {c.title}</h3>{c.paras.map(p => typeof p === 'string' ? <p>{p}</p> : <aside class:list={['ins', p.k]}><b>{LABEL[p.k]}</b>{p.t}</aside>)}</>)}
       </details>
     </div>
   </section>)}

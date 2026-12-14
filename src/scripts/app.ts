@@ -91,7 +91,14 @@ $('resumeGo')!.addEventListener('click', () => { $('resume')!.hidden = true; });
 document.querySelectorAll<HTMLElement>('[data-story]').forEach(sec => {
   const au = sec.querySelector('audio');
   const chaps = [...sec.querySelectorAll<HTMLButtonElement>('.chap')];
-  if (!au) return;
+  // chương chưa có mốc giây trong MP3: mở toàn văn và cuộn tới chương đó
+  const toText = (c: HTMLButtonElement) => {
+    const h = document.getElementById(c.dataset.target || '');
+    const det = sec.querySelector<HTMLDetailsElement>('details.fulltext');
+    if (det) det.open = true;
+    h?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+  if (!au) { chaps.forEach(c => c.addEventListener('click', () => toText(c))); return; }
   const key = `p30.story.${sec.dataset.story}`;
   let restored = false;
   const restore = () => {
@@ -111,7 +118,7 @@ document.querySelectorAll<HTMLElement>('[data-story]').forEach(sec => {
     if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: au.dataset.title || document.title, artist: 'Phim Trong 30 Phút' });
   });
   chaps.forEach(c => c.addEventListener('click', () => {
-    if (c.dataset.t === '') return;
+    if (c.dataset.t === '') { toText(c); return; }
     restored = true;
     const go = () => { au.currentTime = Number(c.dataset.t); au.play(); };
     if (au.readyState >= 1) go(); else { au.addEventListener('loadedmetadata', go, { once: true }); au.load(); }

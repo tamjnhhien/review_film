@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Tạo bản kể chuyện liền mạch (một tệp MP3 dài) cho từng phim từ data/stories/<id>.json.
+"""Xuất bản kể chuyện từ data/stories/<id>.json thành văn bản .txt, và (tùy chọn) tạo một MP3 dài bằng Piper.
 
+    python3 tools/build_story_audio.py                       # chỉ xuất public/truyen/<id>.txt
     pip install piper-tts
     python3 tools/build_story_audio.py --model vi_VN-vais1000-medium.onnx [--film p1] [--length-scale 1.25]
+
+Nếu tự tạo MP3 bằng giọng khác (VieNeu-TTS…), chỉ cần đặt tệp vào public/audio/<id>-truyen.mp3;
+trang phim tự nhận ra tệp đó khi dựng. Muốn danh sách chương tua được trong MP3, thêm "start" (giây) cho từng chương.
 
 Kết quả:
   public/audio/<id>-truyen.mp3   một tệp duy nhất, mono 40 kbps, đọc chậm, nghỉ giữa các chương
@@ -34,16 +38,20 @@ def dur(path):
         return w.getnframes() / w.getframerate()
 
 
+def text(p):
+    return p if isinstance(p, str) else p["t"]
+
+
 def plain(st):
     out = [st["title"], "", st["intro"], ""]
     for i, c in enumerate(st["chapters"]):
-        out += [f"Chương {i + 1}. {c['title']}", ""] + [p + "\n" for p in c["paras"]]
+        out += [f"Chương {i + 1}. {c['title']}", ""] + [text(p) + "\n" for p in c["paras"]]
     return "\n".join(out).strip() + "\n"
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", required=True)
+    ap.add_argument("--model", help="mô hình Piper .onnx; bỏ trống để chỉ xuất .txt")
     ap.add_argument("--film", nargs="*")
     ap.add_argument("--length-scale", type=float, default=1.25)
     ap.add_argument("--pause", type=float, default=0.7, help="nghỉ giữa các câu (giây)")
@@ -58,6 +66,9 @@ def main():
         path = os.path.join(sdir, name)
         st = json.load(open(path, encoding="utf-8"))
         open(os.path.join(ROOT, "public", "truyen", fid + ".txt"), "w", encoding="utf-8").write(plain(st))
+        print(f"public/truyen/{fid}.txt")
+        if not a.model:
+            continue
         with tempfile.TemporaryDirectory() as tmp:
             parts, t = [], 0.0
             head = os.path.join(tmp, "head.wav")
@@ -67,7 +78,7 @@ def main():
             for i, c in enumerate(st["chapters"]):
                 c["start"] = round(t, 1)
                 w = os.path.join(tmp, f"c{i}.wav")
-                synth(f"Chương {i + 1}. {c['title']}.\n" + "\n".join(c["paras"]), w, a)
+                synth(f"Chương {i + 1}. {c['title']}.\n" + "\n".join(text(p) for p in c["paras"]), w, a)
                 parts += [w, gap]; t += dur(w) + a.gap
             lst = os.path.join(tmp, "list.txt")
             open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))

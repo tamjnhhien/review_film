@@ -1,18 +1,25 @@
 {
  "id": "p1",
  "title": "Harry Potter và Hòn đá Phù thủy",
- "intro": "Đây là bản kể liền mạch của cả bộ phim, viết để nghe, không có mốc thời gian hay phân tích. Hãy tắt đèn, thả lỏng, và nghe câu chuyện về một cậu bé sống dưới gầm cầu thang.",
+ "intro": "Đây là bản kể liền mạch của cả bộ phim, viết để nghe, không có mốc thời gian hay phân tích. Hãy tắt đèn, thả lỏng, và nghe câu chuyện về một cậu bé sống dưới gầm cầu thang. Xen giữa lời kể là những đoạn bình luận và những chi tiết lấy từ sách, để câu chuyện dễ hiểu hơn và sâu hơn bộ phim.",
  "chapters": [
   {
    "title": "Đứa trẻ trên bậc cửa",
    "paras": [
     "Câu chuyện bắt đầu vào một đêm khuya, trên con đường Privet Drive yên tĩnh, nơi mọi ngôi nhà đều giống hệt nhau và mọi bãi cỏ đều được cắt tỉa cẩn thận. Một ông già có bộ râu bạc dài tới thắt lưng bước ra từ bóng tối. Ông giơ lên một vật nhỏ giống chiếc bật lửa, và từng ngọn đèn đường lần lượt tắt phụt, ánh sáng bay vào lòng bàn tay ông như những đốm đom đóm. Ông là cụ Albus Dumbledore, hiệu trưởng trường Phù thủy và Pháp sư Hogwarts.",
+    {
+     "k": "sach",
+     "t": "Trong sách, chiếc bật lửa ấy có tên là Bộ Tắt Đèn. Và một chi tiết nhỏ mà phim bỏ qua: cả ngày hôm đó, khắp nước Anh, người ta thấy cú bay giữa ban ngày và mưa sao băng rơi khắp nơi. Thế giới phù thủy đang ăn mừng không kiềm chế được, ăn mừng đến mức người thường cũng nhận ra có gì đó bất thường."
+    },
     "Trên bức tường gần đó, một con mèo mướp ngồi chờ từ chiều. Khi cụ Dumbledore cất lời chào, con mèo biến thành một người phụ nữ nghiêm nghị đội mũ chóp nhọn: giáo sư Minerva McGonagall. Bà hỏi những lời đồn có thật không. Cụ Dumbledore gật đầu. Có tin tốt, và có tin rất xấu.",
     "Rồi từ trên trời vang lên tiếng động cơ. Một người đàn ông to lớn như một con gấu, râu tóc bờm xờm, cưỡi một chiếc mô tô bay hạ xuống mặt đường. Đó là Rubeus Hagrid, người giữ khóa của Hogwarts. Trong vòng tay ông là một bọc chăn nhỏ, và trong bọc chăn là một đứa bé đang ngủ. Trên trán đứa bé có một vết sẹo mảnh hình tia chớp.",
     "Đứa bé ấy là Harry Potter. Cha mẹ cậu vừa bị giết bởi một phù thủy hắc ám đáng sợ đến mức người ta không dám gọi tên. Nhưng khi hắn chĩa đũa vào đứa bé, lời nguyền đã dội ngược lại, và chính hắn biến mất. Cả thế giới phù thủy đang ăn mừng. Còn đứa bé thì không còn ai, ngoài người dì ruột sống trong ngôi nhà số bốn.",
-    "Giáo sư McGonagall lo lắng. Bà đã quan sát gia đình ấy cả ngày, và họ là những người tệ nhất mà bà từng thấy. Nhưng cụ Dumbledore nói đó là gia đình duy nhất của Harry. Và cậu bé nên lớn lên xa khỏi danh tiếng, xa khỏi một thế giới mà ai cũng biết tên cậu. Cụ đặt Harry xuống bậc cửa, nhét một lá thư vào chăn, rồi nói khẽ: chúc may mắn, Harry Potter."
-   ],
-   "start": 14.0
+    "Giáo sư McGonagall lo lắng. Bà đã quan sát gia đình ấy cả ngày, và họ là những người tệ nhất mà bà từng thấy. Nhưng cụ Dumbledore nói đó là gia đình duy nhất của Harry. Và cậu bé nên lớn lên xa khỏi danh tiếng, xa khỏi một thế giới mà ai cũng biết tên cậu. Cụ đặt Harry xuống bậc cửa, nhét một lá thư vào chăn, rồi nói khẽ: chúc may mắn, Harry Potter.",
+    {
+     "k": "binh",
+     "t": "Hãy để ý lựa chọn của cụ Dumbledore. Một đứa trẻ nổi tiếng nhất thế giới phù thủy lại bị gửi tới chính ngôi nhà ghét phép thuật nhất. Nghe như một sự tàn nhẫn. Nhưng đến tập năm của bộ truyện, ta mới biết lý do thật: khi Lily chết để cứu con, bà để lại một phép bảo vệ nằm trong máu. Chừng nào Harry còn gọi nơi ở của người dì ruột, người cùng dòng máu với mẹ cậu, là nhà, thì Voldemort không thể chạm vào cậu ở đó. Ngôi nhà lạnh lẽo nhất lại là nơi an toàn nhất. Cả bộ truyện sẽ còn nhiều nghịch lý như thế."
+    }
+   ]
   },
   {
    "title": "Mười năm dưới gầm cầu thang",
@@ -20,13 +27,20 @@
     "Mười năm trôi qua. Harry giờ là một cậu bé gầy gò, đeo cặp kính tròn dán băng keo, và ngủ trong cái tủ chật chội dưới gầm cầu thang. Mỗi sáng, dì Petunia gõ cửa gọi cậu dậy nấu bữa sáng. Dượng Vernon, một người đàn ông béo phì không có cổ, coi Harry như một gánh nặng. Còn Dudley, đứa em họ được nuông chiều đến hư hỏng, thì coi Harry như một bao cát để đấm.",
     "Trong ngôi nhà số bốn, không có một tấm ảnh nào của Harry. Trên bệ lò sưởi chỉ có ảnh Dudley: Dudley cưỡi xe đạp, Dudley chơi đu quay, Dudley ôm một đống quà. Nhìn vào đó, không ai đoán được trong nhà còn một đứa trẻ khác. Harry đã quen với điều ấy. Cậu biết cách không hỏi, không mong, và không làm điều gì lạ. Nhưng đôi khi, điều lạ vẫn cứ xảy ra quanh cậu, và cậu không bao giờ hiểu vì sao.",
     "Sáng hôm ấy là sinh nhật Dudley. Cậu ta đếm quà và nổi cơn vì chỉ có ba mươi sáu món, ít hơn năm ngoái một món. Bố mẹ lập tức hứa mua thêm hai món nữa để dỗ dành. Harry đứng bên bếp, lặng lẽ lật thịt xông khói, quen với cảnh mình không bao giờ được nhắc đến.",
+    {
+     "k": "binh",
+     "t": "Rowling bắt đầu câu chuyện theo khuôn cổ tích Lọ Lem: một đứa trẻ mồ côi bị gia đình nuôi đối xử như người hầu, ngủ dưới gầm cầu thang thay vì trong bếp tro, chờ một phép màu đến gõ cửa. Khuôn quen thuộc đến mức ai cũng nhận ra, và chính vì thế mà người đọc đứng về phía Harry ngay từ trang đầu. Nhưng khác với Lọ Lem, phép màu của Harry không đến để cho cậu một cuộc đời êm đềm. Nó đến để giao cho cậu một cuộc chiến."
+    },
     "Cả nhà đi sở thú, và vì không có ai trông Harry, cậu được đi cùng. Trong nhà kính bò sát, Dudley đập vào kính đòi con trăn lớn phải nhúc nhích. Khi cả nhà bỏ đi, Harry ở lại và nói chuyện với con trăn như với một người bạn. Cậu xin lỗi thay cho em họ. Con trăn ngẩng đầu, nháy mắt với cậu. Nó kể nó sinh ra trong sở thú, chưa từng thấy quê hương của mình. Harry hiểu cảm giác ấy. Cậu cũng chưa từng biết cha mẹ mình là ai.",
     "Dudley xô Harry ngã ra để chen vào nhìn. Và trong khoảnh khắc Harry tức giận, tấm kính bỗng biến mất. Dudley rơi tõm vào chuồng, con trăn trườn ra ngoài, thì thầm cảm ơn Harry rồi bò thẳng ra cửa. Tấm kính hiện lại, nhốt Dudley ở bên trong. Tối hôm đó, Harry bị nhốt trong tủ, không được ăn. Dượng Vernon gầm lên rằng không có cái gọi là phép thuật.",
+    {
+     "k": "sach",
+     "t": "Trong sách, Harry nói chuyện với con trăn mà không hề biết mình đang dùng một thứ tiếng khác. Phải đến năm thứ hai, cậu mới biết đó là Xà ngữ, một năng lực cực hiếm. Chi tiết nhỏ ở sở thú này là viên gạch đầu tiên của một bí mật lớn, mà mãi đến tập cuối của bộ truyện mới được trả lời trọn vẹn."
+    },
     "Ít lâu sau, Dudley được nhận vào một trường tư danh giá. Cậu ta diện bộ đồng phục mới, áo đuôi tôm màu nâu đỏ, mũ rơm cứng và một cây gậy để đánh bạn bè khi thầy cô không nhìn. Dượng Vernon nghẹn ngào nói đó là khoảnh khắc tự hào nhất đời mình. Harry hỏi mình có được mặc như vậy không. Cả nhà cười phá lên. Harry sẽ vào trường công, mặc lại quần áo cũ của Dudley, nhuộm xám cho giống đồng phục.",
     "Rồi những lá thư bắt đầu đến. Phong bì bằng giấy da dày, mực xanh lục, gửi đích danh cho cậu Harry Potter, cái tủ dưới gầm cầu thang. Dượng Vernon giật lấy và xé vụn. Hôm sau có ba lá. Hôm sau nữa có mười hai lá. Dượng đóng đinh khe thư, nhưng thư tuồn vào qua khe cửa sổ, qua ống khói, đến khi hàng trăm lá thư bay xoáy khắp phòng khách như một cơn bão giấy, đúng vào ngày Chủ nhật, ngày không có bưu điện.",
     "Dượng Vernon hoảng loạn, kéo cả nhà chạy trốn tới một căn chòi lụp xụp trên mỏm đá giữa biển. Đêm đó gió gào, sóng vỗ. Harry nằm trên sàn, vẽ chiếc bánh sinh nhật lên lớp bụi, và khi đồng hồ chỉ nửa đêm, cậu thì thầm chúc mừng sinh nhật chính mình, mười một tuổi."
-   ],
-   "start": 127.0
+   ]
   },
   {
    "title": "Cậu là phù thủy, Harry",
@@ -34,28 +48,50 @@
     "Đúng lúc đó, có tiếng gõ cửa nặng nề. Cánh cửa bật khỏi bản lề, và Hagrid khom người bước vào. Ông nhìn Harry, mỉm cười, nói cậu giống cha như đúc, trừ đôi mắt, đôi mắt là của mẹ. Ông lấy từ trong áo ra một chiếc bánh kem tự làm, hơi bẹp vì lỡ ngồi đè lên, trên mặt viết dòng chữ chúc mừng sinh nhật, chữ viết hơi nguệch ngoạc.",
     "Rồi Hagrid nói câu làm thay đổi cả cuộc đời Harry: cậu là một phù thủy. Harry không tin. Cậu chỉ là Harry thôi. Nhưng Hagrid hỏi cậu đã bao giờ làm được điều gì không giải thích nổi, khi tức giận hay sợ hãi chưa. Harry nhớ lại tấm kính ở sở thú, nhớ lại những lần tóc cậu bị cắt trụi rồi mọc lại sau một đêm. Cậu im lặng.",
     "Dì Petunia bật ra sự thật. Bà biết hết. Em gái bà, Lily, cũng là phù thủy, và cả nhà bà coi Lily là niềm tự hào, còn bà chỉ thấy em mình là một kẻ quái dị. Lily gặp James Potter, sinh ra Harry, rồi bị nổ tung. Đó là điều nhà Dursley vẫn kể: rằng cha mẹ Harry chết trong một tai nạn xe hơi. Hagrid nổi giận. Một tai nạn xe hơi ư? Ông chĩa cây ô hồng vào Dudley đang ăn vụng bánh, và một cái đuôi lợn nhỏ xíu mọc ra sau mông cậu ta.",
+    {
+     "k": "sach",
+     "t": "Ở tập cuối của bộ truyện, ta biết thêm một điều cảm động về dì Petunia. Khi còn nhỏ, bà từng viết thư cho cụ Dumbledore, xin được vào Hogwarts cùng em gái. Cụ trả lời từ chối, nhẹ nhàng. Lòng căm ghét phép thuật của bà, hóa ra, bắt đầu từ một nỗi ghen tị và một vết thương bị bỏ rơi. Kẻ ác trong truyện cổ tích ở đây cũng có một câu chuyện của riêng mình."
+    },
     "Hagrid đưa Harry tới London, vào một quán rượu nhỏ cũ kỹ mà người thường đi ngang không hề thấy, tên là Cái Vạc Lủng. Cả quán đứng dậy, ai cũng muốn bắt tay Harry. Một người thầy giáo trẻ đội khăn xếp, nói lắp bắp, tự giới thiệu là giáo sư Quirrell, người sẽ dạy môn Phòng chống Nghệ thuật Hắc ám. Ông không bắt tay Harry.",
+    {
+     "k": "sach",
+     "t": "Còn cây ô hồng của Hagrid thì sao? Trong tập hai, ta biết Hagrid bị đuổi khỏi Hogwarts từ năm thứ ba, và cây đũa phép của ông bị bẻ gãy làm đôi. Không ai nói thẳng, nhưng người đọc đoán được ông đã giấu hai mảnh đũa gãy bên trong cây ô ấy. Ông vẫn lén làm phép, dù không được phép."
+    },
     "Phía sau quán, Hagrid gõ cây ô vào những viên gạch trên tường. Bức tường tách ra thành một cổng vòm, và trước mắt Harry là Hẻm Xéo, một con phố đông đúc, cong queo, đầy những cửa hàng bán vạc, áo choàng, chổi bay, cú và sách phép. Ở ngân hàng Gringotts do yêu tinh quản lý, Harry biết cha mẹ để lại cho mình cả một hầm vàng. Hagrid còn lấy ra từ một hầm khác, số bảy trăm mười ba, một gói nhỏ được bọc kỹ, và dặn Harry đó là chuyện của Hogwarts, đừng hỏi.",
     "Ở Gringotts, một yêu tinh đeo kính dẫn họ xuống lòng đất bằng một chiếc xe goòng lao vun vút qua những đường ray quanh co, qua những hang động sâu thẳm và những dòng sông ngầm. Khi cánh cửa hầm của Harry mở ra, bên trong là những đống tiền vàng, bạc, đồng chất cao như núi nhỏ. Hagrid nhắc cậu chỉ cần lấy đủ dùng cho một năm học. Harry đứng nhìn rất lâu. Cả đời cậu chưa từng có một đồng xu nào của riêng mình.",
     "Ở tiệm đũa phép của cụ Ollivander, hai cây đũa đầu tiên làm vỡ cả kệ đồ. Cây thứ ba vừa chạm tay, một luồng gió ấm thổi qua và ánh sáng bừng lên. Cụ Ollivander nói thật kỳ lạ: con phượng hoàng cho chiếc lông trong cây đũa này chỉ cho thêm đúng một chiếc nữa. Và chiếc lông kia nằm trong cây đũa đã để lại vết sẹo trên trán Harry.",
+    {
+     "k": "binh",
+     "t": "Cụ Ollivander nói một câu mà cả bộ truyện sẽ xoay quanh: cây đũa chọn phù thủy, chứ không phải phù thủy chọn cây đũa. Đũa của Harry làm bằng gỗ nhựa ruồi, dài mười một inch. Đũa của Voldemort làm bằng gỗ thủy tùng, dài mười ba inch rưỡi. Hai cây đũa là anh em, cùng mang lông đuôi của một con phượng hoàng. Rowling gieo chi tiết này ở cuốn đầu tiên, và phải đến cuốn thứ tư, nó mới cứu mạng Harry trong một nghĩa địa."
+    },
     "Tối đó, Hagrid tặng Harry một con cú tuyết trắng muốt, tên là Hedwig, rồi kể cho cậu nghe về kẻ không ai dám gọi tên. Hắn tên là Voldemort. Hắn đã giết rất nhiều người. Hắn giết cha mẹ Harry. Rồi hắn định giết Harry, và không làm được. Đó là lý do vì sao ai cũng biết cậu. Cậu là đứa bé đã sống sót."
-   ],
-   "start": 315.1
+   ]
   },
   {
    "title": "Sân ga chín ba phần tư",
    "paras": [
     "Hagrid đưa cho Harry một tấm vé tàu ghi sân ga chín ba phần tư rồi biến mất, để cậu đứng một mình giữa nhà ga King's Cross nhộn nhịp. Không ai biết sân ga ấy. Rồi Harry nghe một bà mẹ tóc đỏ nói về những người Muggle, tức là người không có phép thuật. Bà Weasley dẫn theo cả một bầy con tóc đỏ, và bà chỉ cho Harry: cứ chạy thẳng vào bức tường giữa sân ga chín và sân ga mười, đừng dừng lại, đừng sợ. Harry nhắm mắt chạy, và khi mở mắt ra, một đoàn tàu hơi nước màu đỏ tươi đang chờ cậu.",
+    {
+     "k": "sach",
+     "t": "Rowling kể rằng ý tưởng về Harry đến với bà vào năm 1990, trên một chuyến tàu bị trễ từ Manchester về London. Bà ngồi nhìn ra cửa sổ, và một cậu bé gầy, đeo kính, không biết mình là phù thủy, cứ thế bước vào đầu bà. Ga cuối của chuyến tàu ấy chính là King's Cross. Có lẽ vì vậy mà trong truyện, cánh cổng giữa hai thế giới nằm ở một sân ga."
+    },
     "Trên tàu, một cậu bé tóc đỏ, mặt đầy tàn nhang, xin ngồi chung vì toa nào cũng kín. Đó là Ron Weasley, con trai út trong năm anh em trai. Khi xe đẩy đồ ngọt đi qua, Harry mua hết, đổ đầy lên ghế: kẹo đủ vị, ếch sô cô la, bánh bí ngô. Lần đầu tiên trong đời, Harry có tiền và có một người bạn để chia.",
     "Một cô bé tóc xù, giọng nói nhanh và hơi tự tin quá mức, đẩy cửa toa hỏi có ai thấy con cóc của bạn Neville không. Cô tên là Hermione Granger, sinh ra trong gia đình không có phép thuật, và đã học thuộc lòng mọi cuốn sách giáo khoa. Rồi một cậu bé tóc bạch kim xuất hiện, kèm hai tên to xác: Draco Malfoy. Cậu ta chìa tay ra, nói Harry sẽ sớm biết có những gia đình phù thủy tốt hơn những gia đình khác, đừng kết bạn với loại người sai. Harry nhìn bàn tay đó và nói cậu tự biết ai là loại người sai.",
     "Ron thì ngạc nhiên vì người bạn mới chẳng biết gì về thế giới phù thủy. Cậu giải thích ếch sô cô la có kèm thẻ hình các phù thủy nổi tiếng, rằng hình trên thẻ biết cử động và có thể bỏ đi. Harry lật tấm thẻ đầu tiên và thấy chính cụ Dumbledore mỉm cười với mình. Ron cho Harry xem con chuột già Scabbers của cậu, rồi thử đọc một câu thần chú vớ vẩn mà anh em sinh đôi dạy để biến nó thành màu vàng. Dĩ nhiên chẳng có gì xảy ra.",
     "Đêm xuống, Hagrid dẫn học sinh năm nhất ngồi thuyền qua hồ. Và rồi, sau một khúc quanh, tòa lâu đài Hogwarts hiện ra trên vách đá, hàng trăm ô cửa sổ sáng đèn phản chiếu xuống mặt nước đen. Không ai nói được lời nào.",
     "Trong Đại Sảnh Đường, trần nhà được phù phép giống hệt bầu trời đêm, hàng nghìn ngọn nến lơ lửng giữa không trung. Giáo sư McGonagall đặt một chiếc mũ cũ rách lên ghế, và từng học sinh lần lượt đội nó để được chia vào bốn nhà: Gryffindor của lòng dũng cảm, Hufflepuff của sự chăm chỉ, Ravenclaw của trí tuệ, và Slytherin của tham vọng. Hermione vào Gryffindor. Ron vào Gryffindor. Malfoy vừa chạm mũ đã vào Slytherin.",
     "Đến lượt Harry. Chiếc mũ thì thầm vào tai cậu: khó đấy, rất khó. Có lòng can đảm, có đầu óc không tệ, có tài năng, và có một khát khao muốn chứng tỏ bản thân. Slytherin sẽ giúp cậu đi tới sự vĩ đại. Harry nhắm mắt thì thầm: không phải Slytherin, làm ơn, không phải Slytherin. Chiếc mũ ngẫm nghĩ. Nếu cậu chắc chắn như vậy, thì: Gryffindor. Cả bàn Gryffindor vỡ òa.",
+    {
+     "k": "sach",
+     "t": "Trong sách, chiếc mũ cũng phân vân rất lâu với Hermione, nó suýt xếp cô vào Ravenclaw, nhà của trí tuệ. Và cuộc trò chuyện của Harry với chiếc mũ còn có hậu quả về sau: đến năm thứ hai, khi nghi ngờ chính mình, Harry sẽ quay lại hỏi chiếc mũ ấy một lần nữa. Lời thì thầm xin đừng vào Slytherin hôm nay sẽ trở thành bằng chứng quan trọng nhất về con người cậu."
+    },
     "Khi bữa tiệc bắt đầu, những chiếc đĩa vàng tự đầy thức ăn. Harry nhìn lên bàn giáo viên và bắt gặp ánh mắt của một người đàn ông tóc đen, mũi khoằm, mặc áo choàng đen như một con dơi. Vết sẹo trên trán cậu nhói lên. Người đó là giáo sư Severus Snape, dạy môn Độc dược.",
+    {
+     "k": "sach",
+     "t": "Vì sao vết sẹo nhói lên đúng lúc Harry nhìn về phía thầy Snape? Ai đọc lần đầu cũng nghĩ là vì Snape. Thật ra, người đứng ngay cạnh Snape lúc đó là giáo sư Quirrell, quay lưng lại với Harry. Và phía sau chiếc khăn xếp của Quirrell có một thứ mà ta sẽ chỉ biết ở cuối năm học. Rowling đặt manh mối ngay trước mắt, rồi để người đọc nhìn nhầm chỗ."
+    },
     "Đêm đầu tiên, Harry nằm trên chiếc giường bốn cọc có rèm nhung đỏ trong tòa tháp Gryffindor. Bên ngoài cửa sổ, mặt hồ lấp lánh dưới trăng. Ron đã ngáy khò khò ở giường bên cạnh. Harry nhìn lên trần, nghe tiếng gió thổi qua những ngọn tháp, và nghĩ về cái tủ chật hẹp dưới gầm cầu thang, giờ đã xa như một giấc mơ khác. Cậu không biết điều gì đang chờ mình, nhưng lần đầu tiên, cậu không sợ ngày mai."
-   ],
-   "start": 502.5
+   ]
   },
   {
    "title": "Con chó ba đầu và con quỷ khổng lồ",
@@ -64,12 +100,19 @@
     "Buổi học bay đầu tiên, Neville Longbottom vụng về bị chổi hất văng và gãy cổ tay. Malfoy nhặt quả cầu nhỏ mà bà nội Neville gửi cho cậu, bay lên cao trêu tức. Harry chưa từng cưỡi chổi, nhưng cậu nhảy lên và bay theo như thể đã sinh ra để làm việc đó. Malfoy ném quả cầu đi. Harry lao xuống thẳng đứng, bắt gọn nó chỉ cách mặt đất một gang tay. Giáo sư McGonagall nhìn thấy hết. Thay vì phạt, bà đưa Harry vào đội Quidditch của nhà làm Tầm thủ, người trẻ nhất trong cả trăm năm.",
     "Ở lớp Biến hình, giáo sư McGonagall biến từ một con mèo trở lại thành người ngay trên bàn giáo viên, làm Harry và Ron đến muộn đứng sững ở cửa. Bà nói nếu đến muộn lần nữa, bà sẽ biến một trong hai đứa thành chiếc đồng hồ bỏ túi để chúng đến đúng giờ. Còn ở lớp của giáo sư Quirrell, căn phòng nồng mùi tỏi, và ông nói đó là để xua đuổi một con ma cà rồng mà ông từng gặp ở Romania.",
     "Đội trưởng đội Quidditch, Oliver Wood, dẫn Harry ra sân và giải thích luật chơi. Mỗi đội bảy người. Ba Truy thủ chuyền một quả bóng đỏ gọi là Quaffle và ném qua ba vòng gôn. Hai Tấn thủ cầm gậy đánh hai quả Bludger, những quả bóng sắt đen bay loạn xạ và luôn tìm cách hất người khỏi chổi. Một Thủ môn. Và Tầm thủ, người duy nhất có một việc: bắt quả Snitch vàng, nhỏ bằng quả óc chó, có đôi cánh bạc, bay nhanh đến mức gần như không nhìn thấy. Bắt được nó là thêm một trăm năm mươi điểm, và trận đấu kết thúc.",
+    {
+     "k": "sach",
+     "t": "Rowling kể bà nghĩ ra Quidditch sau một trận cãi nhau với bạn trai. Bà muốn tạo ra một môn thể thao mà con trai mê mẩn và cãi nhau om sòm, như bóng đá. Luật chơi có một chỗ khiến người hâm mộ tranh luận mãi: quả Snitch đáng tới một trăm năm mươi điểm, nên gần như cả trận đấu chỉ phụ thuộc vào Tầm thủ. Nhưng chính sự bất công đó lại hợp với câu chuyện, vì nó đặt Harry vào trung tâm mọi trận đấu."
+    },
     "Một đêm, cầu thang đổi hướng và đẩy ba đứa Harry, Ron, Hermione lên tầng ba, nơi cụ Dumbledore đã cấm. Chạy trốn bà mèo của bác giám thị Filch, Hermione mở khóa một cánh cửa bằng phép. Trong bóng tối, có tiếng thở phì phò. Ba cái đầu chó khổng lồ, ba cái mõm nhễu nước dãi, cùng nhìn chằm chằm vào chúng. Ba đứa hét lên và đóng sầm cửa lại. Về tới phòng, Hermione hỏi hai cậu có để ý con chó đứng trên cái gì không. Một cửa sập. Nó đang canh giữ một thứ gì đó.",
     "Trong lớp Bùa chú, Hermione là người đầu tiên làm chiếc lông chim bay lên, còn sửa cả cách Ron đọc thần chú. Ron bực tức, nói với bạn bè rằng chẳng trách sao cô ta không có ai chơi cùng. Hermione nghe thấy. Cô khóc cả buổi chiều trong nhà vệ sinh nữ.",
     "Tối Halloween, giữa bữa tiệc bí ngô, giáo sư Quirrell chạy xộc vào hét lên: có một con quỷ khổng lồ trong hầm. Rồi ông ngất xỉu. Harry nhớ ra Hermione không biết gì cả. Cậu và Ron chạy đi tìm, và thấy con quỷ cao gấp ba người, cầm chùy, đang đập nát nhà vệ sinh nơi Hermione nép mình. Harry nhảy lên lưng nó, chọc cây đũa vào mũi nó. Ron, run rẩy, giơ đũa lên và đọc đúng câu thần chú mà Hermione đã sửa cho cậu. Cây chùy bay lên khỏi tay con quỷ, lơ lửng, rồi rơi thẳng xuống đầu nó.",
-    "Khi các giáo sư chạy tới, Hermione nói dối để nhận lỗi về mình, rằng cô tự đi tìm con quỷ vì tưởng đã đọc đủ sách. Ron và Harry nhìn nhau. Từ hôm đó, ba người là bạn. Có những chuyện cùng trải qua với nhau thì không thể không thân, như hạ gục một con quỷ cao bốn mét."
-   ],
-   "start": 720.0
+    "Khi các giáo sư chạy tới, Hermione nói dối để nhận lỗi về mình, rằng cô tự đi tìm con quỷ vì tưởng đã đọc đủ sách. Ron và Harry nhìn nhau. Từ hôm đó, ba người là bạn. Có những chuyện cùng trải qua với nhau thì không thể không thân, như hạ gục một con quỷ cao bốn mét.",
+    {
+     "k": "binh",
+     "t": "Tình bạn của bộ ba được đặt nền móng ở một khoảnh khắc rất ít anh hùng: một lời nói dối. Hermione, người luôn tuân thủ nội quy, lần đầu tiên nói dối giáo viên để bảo vệ hai cậu bạn vừa làm cô khóc. Còn Ron, người đã chế nhạo cô, lại là người dùng chính câu thần chú cô dạy để cứu cô. Mỗi người đều phải nhường một chút cái tôi của mình. Đó là định nghĩa về tình bạn mà cả bộ truyện sẽ giữ nguyên đến cuối cùng."
+    }
+   ]
   },
   {
    "title": "Quidditch, chiếc áo tàng hình và tấm gương",
@@ -79,23 +122,41 @@
     "Giáng sinh đến. Lâu đài phủ tuyết trắng, và lần đầu tiên trong đời, Harry thức dậy với một chồng quà dưới chân giường: một chiếc áo len bà Weasley tự đan, và một gói nhỏ không ghi tên người gửi. Bên trong là một tấm áo choàng mỏng như nước, khoác vào thì cơ thể biến mất. Một mẩu giấy viết rằng cha cậu đã để lại nó, hãy dùng cho tốt.",
     "Những ngày nghỉ lễ, lâu đài gần như vắng tanh. Harry và Ron ngồi bên lò sưởi chơi cờ phù thủy, thứ cờ mà các quân tự đi khi được ra lệnh, và tự đánh nhau tơi bời khi ăn quân. Ron chơi giỏi đến mức khó tin, chỉ huy những quân cờ như một vị tướng. Harry thua liên tục, nhưng cậu không bận tâm. Bên ngoài tuyết rơi dày, trong phòng thì ấm áp, và lần đầu tiên cậu có một mùa Giáng sinh thật sự.",
     "Đêm đó, Harry khoác áo tàng hình vào khu sách cấm tìm tên Flamel. Một cuốn sách hét lên khi cậu mở ra. Chạy trốn, cậu lạc vào một căn phòng bỏ trống, và trong đó có một tấm gương lớn khung vàng. Harry nhìn vào. Phía sau cậu, trong gương, có một người phụ nữ tóc đỏ với đôi mắt xanh giống hệt mắt cậu, và một người đàn ông đeo kính, tóc rối bù. Họ mỉm cười, đặt tay lên vai cậu. Đó là cha mẹ Harry.",
+    {
+     "k": "sach",
+     "t": "Tấm gương có một dòng chữ khắc trên khung, đọc ngược từng chữ cái sẽ thành câu: tôi không cho bạn thấy khuôn mặt bạn, mà thấy khao khát trong tim bạn. Tên tiếng Anh của nó, Erised, chính là chữ khao khát viết ngược. Rowling thích những trò chơi chữ như thế, và tấm gương sẽ không phải lần cuối bà giấu nghĩa thật của một thứ ngay trong cái tên."
+    },
     "Đêm nào Harry cũng quay lại. Cho tới một đêm, cụ Dumbledore ngồi chờ sẵn. Cụ giải thích đây là tấm gương Ảo ảnh. Người hạnh phúc nhất thế gian nhìn vào sẽ chỉ thấy chính mình. Còn những người khác sẽ thấy khát khao sâu kín nhất của lòng mình. Nhiều người đã ngồi trước nó cả đời, mòn mỏi, có người phát điên. Ngày mai tấm gương sẽ được dời đi, cụ nói, và xin Harry đừng tìm nó nữa. Đắm chìm trong giấc mơ mà quên sống, điều đó không tốt đâu.",
     "Harry chạy về kéo Ron đến xem. Nhưng Ron nhìn vào gương lại chẳng thấy gia đình Harry. Cậu thấy chính mình, lớn hơn, đẹp trai hơn, đeo huy hiệu Thủ lĩnh Nam sinh, tay cầm cúp Quidditch. Là con út trong một gia đình đông anh em xuất sắc, Ron luôn mơ được nổi bật một lần. Những ngày sau đó, Harry chỉ muốn quay lại tấm gương. Cậu không muốn chơi cờ, không muốn đi thăm Hagrid. Ron lo lắng nói tấm gương đó có gì đó không ổn.",
-    "Trước khi đi, Harry hỏi cụ Dumbledore nhìn vào gương thì thấy gì. Cụ nói cụ thấy mình cầm một đôi tất len dày. Người ta không bao giờ có đủ tất, cụ bảo, mỗi dịp Giáng sinh ai cũng tặng sách. Harry mỉm cười, nhưng có lẽ cậu cũng hiểu, đó không hẳn là câu trả lời thật."
-   ],
-   "start": 930.1
+    "Trước khi đi, Harry hỏi cụ Dumbledore nhìn vào gương thì thấy gì. Cụ nói cụ thấy mình cầm một đôi tất len dày. Người ta không bao giờ có đủ tất, cụ bảo, mỗi dịp Giáng sinh ai cũng tặng sách. Harry mỉm cười, nhưng có lẽ cậu cũng hiểu, đó không hẳn là câu trả lời thật.",
+    {
+     "k": "binh",
+     "t": "Có lẽ câu trả lời về đôi tất là lời nói dối dịu dàng nhất của cụ Dumbledore. Đến tập cuối, khi biết về gia đình của cụ, về cô em gái đã chết và người cha bị giam ở Azkaban, ta mới đoán được trong gương cụ thấy gì: một gia đình còn nguyên vẹn. Một ông già và một cậu bé, cả hai cùng đứng trước tấm gương, cùng thấy những người thân không còn nữa. Đó là lý do cụ hiểu Harry đến vậy."
+    }
+   ]
   },
   {
    "title": "Con rồng nhỏ và khu rừng cấm",
    "paras": [
     "Mùa xuân, Hermione tìm ra câu trả lời trong một cuốn sách cũ mà cô gọi là đọc giải trí. Nicholas Flamel là người duy nhất từng tạo ra Hòn đá Phù thủy, một viên đá có thể biến mọi kim loại thành vàng và làm ra thuốc trường sinh. Ông đã sống được sáu trăm sáu mươi lăm năm. Ba đứa hiểu ra: con chó ba đầu đang canh giữ viên đá ấy, và ai đó trong trường muốn có nó.",
+    {
+     "k": "sach",
+     "t": "Nicolas Flamel là một người có thật. Ông là một người chép sách ở Paris thế kỷ mười bốn, và sau khi ông mất, người ta đồn rằng ông đã tìm ra hòn đá phù thủy của thuật giả kim, thứ biến chì thành vàng và cho con người sự bất tử. Rowling lấy một huyền thoại châu Âu cũ và đặt nó vào trung tâm câu chuyện. Ở Mỹ, cuốn sách được đổi tên thành Hòn đá của Pháp sư, vì nhà xuất bản sợ trẻ em Mỹ không biết hòn đá triết gia là gì."
+    },
     "Mùa thi đến gần. Hermione dò bài cho Ron và lo lắng ra mặt, còn Ron thì than thở rằng cô bạn đã ôn bài từ mấy tháng trước. Một tối, Neville nhảy lò cò vào phòng sinh hoạt chung, hai chân dính chặt vào nhau vì bị Malfoy ếm bùa. Mọi người giúp cậu gỡ phép, và Ron khuyên cậu phải học cách đứng lên chống lại Malfoy. Neville gật đầu yếu ớt. Không ai ngờ lời khuyên đó sẽ có ý nghĩa thế nào vào cuối năm.",
     "Ở căn chòi của Hagrid, trong lò sưởi cháy rực, một quả trứng đen đang nứt vỡ. Một chú rồng con chui ra, hắt hơi ra lửa. Hagrid sung sướng đặt tên nó là Norbert. Ông thắng quả trứng trong một ván bài, từ một người lạ trùm kín mặt ở quán rượu. Malfoy nhìn trộm qua cửa sổ và đi mách. Cuối cùng Norbert được gửi đến chỗ anh trai Ron ở Romania, nơi nuôi rồng, nhưng Harry, Ron, Hermione và cả Malfoy đều bị phạt cấm túc.",
+    {
+     "k": "sach",
+     "t": "Trong sách, việc tiễn chú rồng Norbert đi là cả một chương phiêu lưu: Harry và Hermione khiêng chiếc lồng lên tận đỉnh tháp Thiên văn lúc nửa đêm, giao cho bạn của anh Charlie đến đón bằng chổi bay. Họ đã thành công, nhưng quên mất tấm áo tàng hình trên đỉnh tháp, và bị bắt ngay trên đường về. Sự liều lĩnh có giá của nó."
+    },
     "Hình phạt là đi vào Rừng Cấm vào ban đêm cùng Hagrid, tìm một con kỳ lân bị thương. Harry đi cùng Malfoy và chú chó Fang nhát gan. Giữa khu rừng bạc màu ánh trăng, họ thấy xác một con kỳ lân, máu bạc chảy loang trên lá. Một bóng đen trùm áo choàng đang cúi xuống uống máu nó. Bóng đen ngẩng lên, trườn về phía Harry. Malfoy hét lên bỏ chạy. Vết sẹo của Harry đau như bị xé.",
     "Một nhân mã lông trắng phóng tới, xua bóng đen đi. Anh tên là Firenze. Anh nói cho Harry biết: giết một con kỳ lân là tội ác khủng khiếp, máu nó giữ cho người ta sống ngay cả khi sắp chết, nhưng là một kiếp sống nửa vời, bị nguyền rủa. Chỉ có một kẻ đủ tuyệt vọng để làm điều đó, một kẻ đang chờ để quay trở lại. Harry hiểu ra kẻ đó là ai.",
+    {
+     "k": "binh",
+     "t": "Máu kỳ lân là một ý tưởng rất hay: nó cứu được người sắp chết, nhưng cái giá là một cuộc sống bị nguyền rủa, nửa sống nửa chết, từ giây phút máu chạm môi. Đó là hình ảnh chính xác nhất về Voldemort: một kẻ sợ chết đến mức sẵn sàng giết thứ thuần khiết nhất trên đời để kéo dài sự tồn tại của mình. Toàn bộ bộ truyện, xét cho cùng, là câu chuyện về một kẻ sợ chết và một cậu bé học cách không sợ."
+    },
     "Sau kỳ thi, Harry chợt nhận ra một điều lạ. Hagrid muốn một con rồng hơn bất cứ thứ gì, và đúng lúc đó một người lạ tình cờ có sẵn trứng rồng để thua. Ba đứa chạy tới hỏi. Hagrid kể người lạ ấy rất tò mò về Fluffy, và ông đã khoe cách làm cho nó ngủ: chỉ cần chơi một chút nhạc. Ba đứa nhìn nhau. Kẻ trộm đã biết cách vượt qua con chó. Và cụ Dumbledore vừa bị gọi về Bộ Pháp thuật gấp. Đêm nay, viên đá sẽ bị đánh cắp."
-   ],
-   "start": 1119.5
+   ]
   },
   {
    "title": "Bốn thử thách dưới cửa sập",
@@ -105,9 +166,12 @@
     "Phòng thứ hai đầy những chiếc chìa khóa có cánh bay lượn như một đàn chim. Cánh cửa ở cuối phòng không mở được bằng phép. Harry nhìn kỹ và thấy một chiếc chìa cũ có cánh bị gãy. Cậu cưỡi lên cây chổi để sẵn, lao giữa bầy chìa đang lao vào mình như ong vỡ tổ, chộp được chiếc chìa và ném cho Hermione.",
     "Phòng thứ ba là một bàn cờ khổng lồ. Muốn qua, phải chơi một ván cờ thật. Ron, người chơi cờ giỏi nhất trong ba đứa, chỉ huy. Quân bị ăn thì bị đập vỡ tan tành. Rồi Ron nhìn bàn cờ và hiểu ra: chỉ có một cách thắng, là để quân Hậu ăn mình, mở đường cho Harry chiếu tướng. Hermione hét lên phản đối. Ron nói nhẹ nhàng: chính Harry phải đi tiếp, không phải tớ, không phải cậu. Cậu tiến lên một bước. Quân Hậu đá cậu ngã văng khỏi ngựa. Harry bước tới, chiếu tướng. Quân Vua thả kiếm xuống.",
     "Hermione ở lại chăm Ron và gửi cú cho cụ Dumbledore. Trước khi Harry đi tiếp, cô ôm cậu và nói cậu là một phù thủy vĩ đại. Harry nói không bằng cô. Hermione lắc đầu: sách vở và trí thông minh chẳng là gì cả. Có những thứ quan trọng hơn: tình bạn, và lòng dũng cảm.",
+    {
+     "k": "sach",
+     "t": "Phim bỏ đi hai thử thách có trong sách. Một là con quỷ khổng lồ của giáo sư Quirrell, đã bị hạ gục sẵn từ trước. Hai là câu đố của thầy Snape: một bàn đầy những chai thuốc, có chai cho phép đi tiếp, có chai độc chết người, và chỉ có một bài thơ logic để chọn. Hermione giải được trong vài phút. Cô nói nhiều phù thủy vĩ đại chẳng có chút logic nào, họ sẽ kẹt ở đây mãi mãi. Rowling đã cho mỗi đứa trẻ một thử thách hợp với tài năng của mình: Neville can đảm chặn bạn, Hermione dùng kiến thức và logic, Ron dùng chiến thuật và sự hy sinh, Harry dùng bản năng bay lượn. Và cuối cùng, một mình Harry đối mặt với kẻ thù."
+    },
     "Một mình, Harry bước qua những bậc thang đá xuống căn phòng cuối cùng. Ngọn lửa xanh bùng lên sau lưng cậu, chặn đường quay lại. Cậu đã đi quá xa để có thể quay về, và cậu biết ai đang chờ mình ở phía trước. Hay ít nhất, cậu nghĩ là mình biết."
-   ],
-   "start": 1274.0
+   ]
   },
   {
    "title": "Người đứng trước tấm gương",
@@ -117,9 +181,12 @@
     "Quirrell nhìn vào gương và thấy mình đang dâng viên đá cho chủ nhân, nhưng không biết làm sao để lấy nó ra. Một giọng nói rít lên từ đâu đó: dùng thằng bé. Quirrell bắt Harry đứng trước gương. Harry nhìn vào, và thấy hình ảnh của chính mình rút từ trong túi ra một viên đá đỏ như máu, nháy mắt, rồi bỏ nó lại vào túi. Cậu cảm thấy một vật nặng thật sự rơi vào túi quần mình. Harry nói dối: cậu thấy mình bắt tay cụ Dumbledore, cầm cúp nhà.",
     "Giọng nói kia biết cậu đang nói dối. Nó đòi được nói chuyện trực tiếp. Quirrell từ từ tháo khăn xếp. Ở phía sau đầu ông là một khuôn mặt khác, trắng bệch như phấn, với đôi mắt đỏ và cái mũi dẹt như mũi rắn. Đó là Voldemort. Hắn đã sống ký sinh nhờ cơ thể Quirrell, sống nhờ máu kỳ lân, và chỉ còn thiếu viên đá để có lại một thân thể của riêng mình.",
     "Voldemort dụ dỗ Harry. Đưa viên đá cho ta, hắn nói, và cùng nhau chúng ta có thể mang cha mẹ cậu trở lại. Không có cái thiện hay cái ác, chỉ có quyền lực, và những kẻ quá yếu đuối để theo đuổi nó. Harry nhìn vào gương lần cuối, nơi cha mẹ cậu từng mỉm cười. Rồi cậu hét lên: đồ nói dối.",
-    "Quirrell lao vào bóp cổ Harry. Nhưng ngay khi da hắn chạm vào da Harry, bàn tay hắn bỏng rộp lên và vỡ vụn thành tro. Harry áp hai bàn tay lên mặt hắn, và Quirrell hóa thành bụi. Một làn khói đen rít lên, xuyên qua người Harry, và cậu ngất đi."
-   ],
-   "start": 1411.1
+    "Quirrell lao vào bóp cổ Harry. Nhưng ngay khi da hắn chạm vào da Harry, bàn tay hắn bỏng rộp lên và vỡ vụn thành tro. Harry áp hai bàn tay lên mặt hắn, và Quirrell hóa thành bụi. Một làn khói đen rít lên, xuyên qua người Harry, và cậu ngất đi.",
+    {
+     "k": "binh",
+     "t": "Vì sao Quirrell bỏng tay khi chạm vào Harry? Câu trả lời của cụ Dumbledore ở chương sau rất đẹp, nhưng hãy để ý điều nó nói về Voldemort: hắn có thể giết người, chiếm xác người, uống máu kỳ lân, nhưng hắn không thể chạm vào một đứa trẻ được yêu thương. Thứ vũ khí mạnh nhất trong truyện không phải một câu thần chú, mà là một người mẹ đứng chắn trước nôi con."
+    }
+   ]
   },
   {
    "title": "Tình yêu là một dấu ấn",
@@ -128,12 +195,17 @@
     "Harry hỏi vì sao cậu lấy được viên đá. Cụ Dumbledore mỉm cười: chỉ người muốn tìm viên đá, chứ không muốn dùng nó, mới có thể lấy được nó ra khỏi gương. Rồi Harry hỏi câu khó hơn: vì sao Quirrell không thể chạm vào cậu. Cụ trả lời: mẹ cậu đã chết để cứu cậu. Nếu có một thứ mà Voldemort không bao giờ hiểu được, đó là tình yêu. Một tình yêu mạnh mẽ như thế để lại dấu ấn, không phải một vết sẹo hay một dấu hiệu nhìn thấy được, mà nằm ngay trong làn da. Một kẻ đầy hận thù như Quirrell không thể chạm vào một người được bảo vệ bởi tình yêu ấy.",
     "Tối hôm đó là bữa tiệc cuối năm. Đại Sảnh Đường treo cờ xanh bạc của Slytherin, vì Slytherin đang dẫn đầu cúp nhà. Gryffindor đứng cuối bảng. Nhưng cụ Dumbledore đứng dậy, nói có vài điểm cần được cộng vào phút chót. Năm mươi điểm cho Hermione, vì đã dùng trí tuệ lạnh lùng khi người khác gặp nguy. Năm mươi điểm cho Ron, vì ván cờ hay nhất mà Hogwarts từng thấy. Sáu mươi điểm cho Harry, vì lòng can đảm và thần kinh thép.",
     "Gryffindor đã bằng điểm Slytherin. Rồi cụ Dumbledore nói thêm: dũng cảm đứng lên chống lại kẻ thù đã khó, đứng lên chống lại bạn bè còn khó hơn nhiều. Mười điểm cho Neville Longbottom. Cả bàn Gryffindor nổ tung. Cụ vỗ tay một cái, những lá cờ xanh bạc đổi thành đỏ vàng. Neville ngơ ngác giữa vòng tay bạn bè, lần đầu tiên trong đời được tung hô.",
+    {
+     "k": "binh",
+     "t": "Cảnh cộng điểm phút chót này là một trong những cảnh được tranh luận nhiều nhất của bộ truyện. Nhà Slytherin đã thắng công bằng cả năm, rồi bị lật ngược chỉ bằng vài câu nói của hiệu trưởng, ngay trước mặt họ. Nhiều người đọc khi lớn lên thấy cụ Dumbledore thiên vị. Có lẽ đó cũng là một manh mối mà Rowling cố ý để lại: cụ Dumbledore không phải một ông tiên hoàn hảo, và những đứa trẻ Slytherin, bị coi là phe xấu từ ngày đầu, có lý do để cảm thấy cả ngôi trường chống lại mình."
+    },
     "Sáng hôm sau, học sinh lên tàu về nhà. Hagrid chạy tới, đưa cho Harry một cuốn album nhỏ. Bên trong là những tấm ảnh phù thủy, những tấm ảnh biết cử động, của cha mẹ Harry, đang cười và vẫy tay với cậu. Harry ôm Hagrid thật chặt.",
-    "Hermione nói thật lạ khi phải về nhà. Harry nhìn tòa lâu đài lần cuối, rồi nói khẽ: tớ không về nhà. Không hẳn. Cậu bé từng ngủ dưới gầm cầu thang giờ đã có một nơi để gọi là nhà, có bạn bè, và biết rằng mình từng được yêu thương. Đoàn tàu đỏ lăn bánh, chở cậu đi vào mùa hè, và câu chuyện năm thứ nhất khép lại ở đây."
-   ],
-   "start": 1549.5
+    "Hermione nói thật lạ khi phải về nhà. Harry nhìn tòa lâu đài lần cuối, rồi nói khẽ: tớ không về nhà. Không hẳn. Cậu bé từng ngủ dưới gầm cầu thang giờ đã có một nơi để gọi là nhà, có bạn bè, và biết rằng mình từng được yêu thương. Đoàn tàu đỏ lăn bánh, chở cậu đi vào mùa hè, và câu chuyện năm thứ nhất khép lại ở đây.",
+    {
+     "k": "binh",
+     "t": "Hòn đá Phù thủy là cuốn nhẹ nhàng nhất trong bảy cuốn, một câu chuyện trường học ấm áp với một bí ẩn ở giữa. Nhưng gần như mọi hạt giống của cả bộ truyện đã được gieo ở đây: vết sẹo, cây đũa anh em, Xà ngữ, chiếc áo tàng hình của người cha, Snape ghét Harry nhưng lại cứu cậu, và tình yêu của một người mẹ như một phép thuật cổ xưa. Đọc lại sau khi biết kết thúc, ta sẽ thấy cuốn sách thiếu nhi này đã chứa sẵn cả một cuộc chiến."
+    }
+   ]
   }
- ],
- "audio": "audio/p1-truyen.mp3",
- "duration": 1695.2
+ ]
 }
