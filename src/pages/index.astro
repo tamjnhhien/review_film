@@ -6,6 +6,7 @@ import { FILMS, url, readingMinutes, seriesName } from '../lib/site';
 const films = await getCollection('films');
 const byId = Object.fromEntries(films.map(f => [f.data.id, f.data]));
 const series = await getCollection('series');
+const storyOf = Object.fromEntries((await getCollection('stories')).map(s => [s.data.id, s.data]));
 // điểm tổng lấy từ dòng “Điểm của trang này” trong phần tóm tắt nhanh
 const score = (d: { tldr: [string, string][] }) => (d.tldr.find(t => t[0].startsWith('Điểm'))?.[1].match(/([\d,]+)\/10/) || [])[1] || '—';
 ---
@@ -24,7 +25,7 @@ const score = (d: { tldr: [string, string][] }) => (d.tldr.find(t => t[0].starts
           <span class="k">{seriesName(f.series)} · Phần {f.part} · {f.year}</span>
           <h3>{f.short}</h3>
           <div class="spark" aria-hidden="true">{d.bins.map((v, i) => { const a = d.acts.find(x => i * 10 + 5 >= x.fromMin && i * 10 + 5 < x.toMin) || d.acts[d.acts.length - 1]; return <i style={`height:${v / mx * 100}%;background:${a.color}`}></i>; })}</div>
-          <div class="meta2"><span><b>~{readingMinutes(d)} phút</b> đọc</span><span><b>{d.acts.length}</b> hồi</span><span>điểm <b>{score(d)}/10</b></span><span><b>{d.stats.lines}</b> câu thoại</span></div>
+          <div class="meta2"><span><b>~{readingMinutes(d)} phút</b> đọc</span><span><b>{d.acts.length}</b> hồi</span><span>điểm <b>{score(d)}/10</b></span><span><b>{d.stats.lines}</b> câu thoại</span>{storyOf[f.id]?.duration && <span><b>{Math.round(storyOf[f.id].duration / 60)} phút</b> nghe truyện</span>}</div>
         </a>
         {sp && (
         <a class="fcard" href={url(`loat-phim/${sp.data.id}/`)} style="background:var(--card)">

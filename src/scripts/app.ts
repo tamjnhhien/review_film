@@ -86,3 +86,49 @@ if (pos && !location.hash && !(film && film.dataset.kind === 'film' && pos.url =
 }
 $('resumeNo')!.addEventListener('click', () => { $('resume')!.hidden = true; store.set('pos', null); });
 $('resumeGo')!.addEventListener('click', () => { $('resume')!.hidden = true; });
+
+// ---- Nghe kể chuyện: nhảy chương, nhớ chỗ nghe, hẹn tắt, màn hình khóa ----
+document.querySelectorAll<HTMLElement>('[data-story]').forEach(sec => {
+  const au = sec.querySelector('audio');
+  const chaps = [...sec.querySelectorAll<HTMLButtonElement>('.chap')];
+  if (!au) return;
+  const key = `p30.story.${sec.dataset.story}`;
+  let restored = false;
+  const restore = () => {
+    if (restored) return; restored = true;
+    try { const t = Number(localStorage.getItem(key)); if (t > 5 && (!au.duration || t < au.duration - 5)) au.currentTime = t; } catch { /* bỏ qua */ }
+  };
+  au.addEventListener('loadedmetadata', restore);
+  let last = 0;
+  au.addEventListener('timeupdate', () => {
+    const t = au.currentTime;
+    if (Math.abs(t - last) > 5) { last = t; try { localStorage.setItem(key, String(Math.floor(t))); } catch { /* bỏ qua */ } }
+    let k = -1; chaps.forEach((c, i) => { if (c.dataset.t !== '' && Number(c.dataset.t) <= t + 0.5) k = i; });
+    chaps.forEach((c, i) => c.classList.toggle('now', i === k));
+  });
+  au.addEventListener('ended', () => { try { localStorage.removeItem(key); } catch { /* bỏ qua */ } });
+  au.addEventListener('play', () => {
+    if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: au.dataset.title || document.title, artist: 'Phim Trong 30 Phút' });
+  });
+  chaps.forEach(c => c.addEventListener('click', () => {
+    if (c.dataset.t === '') return;
+    restored = true;
+    const go = () => { au.currentTime = Number(c.dataset.t); au.play(); };
+    if (au.readyState >= 1) go(); else { au.addEventListener('loadedmetadata', go, { once: true }); au.load(); }
+  }));
+  // hẹn tắt: dừng phát sau N phút, giảm âm lượng dần trong 20 giây cuối
+  let timer = 0, tick = 0;
+  const left = sec.querySelector<HTMLElement>('.sleep .left');
+  sec.querySelectorAll<HTMLButtonElement>('[data-sleep]').forEach(b => b.addEventListener('click', () => {
+    sec.querySelectorAll('[data-sleep]').forEach(x => x.classList.toggle('on', x === b));
+    clearInterval(tick); clearTimeout(timer); au.volume = 1; if (left) left.textContent = '';
+    const m = Number(b.dataset.sleep); if (!m) return;
+    const end = Date.now() + m * 60000;
+    tick = window.setInterval(() => {
+      const r = end - Date.now();
+      if (left) left.textContent = `còn ${Math.ceil(r / 60000)} phút`;
+      if (r < 20000) au.volume = Math.max(0, r / 20000);
+      if (r <= 0) { au.pause(); au.volume = 1; clearInterval(tick); if (left) left.textContent = 'đã tắt'; sec.querySelectorAll('[data-sleep]').forEach((x, i) => x.classList.toggle('on', i === 0)); }
+    }, 1000);
+  }));
+});

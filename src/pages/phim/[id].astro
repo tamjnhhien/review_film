@@ -9,6 +9,9 @@ export async function getStaticPaths() {
 }
 const { film } = Astro.props as { film: CollectionEntry<'films'> };
 const d = film.data;
+const story = (await getCollection('stories')).find(s => s.data.id === film.data.id)?.data;
+const clock = (t = 0) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+const storyMin = story?.duration ? Math.round(story.duration / 60) : 0;
 const f = d.id;
 const A = d.acts;
 const sp = d.spoilerFrom;
@@ -24,6 +27,7 @@ const paraAt = (m: number) => {
 const lim = A[sp].fromMin;
 const secs = [
   ['tom-tat', 'Tóm tắt nhanh', false],
+  ...(story ? [['nghe-truyen', 'Nghe kể chuyện', true]] : []),
   ['nhan-vat', 'Nhân vật', false],
   ['cot-truyen', `Cốt truyện ${A.length} hồi`, false],
   ...(d.sdh ? [['am-thanh', 'Phụ đề SDH', true]] : []),
@@ -75,6 +79,35 @@ const desc = stripTags(d.summary[0]).slice(0, 155);
     </div>
     <div class="tldr">{d.tldr.map(t => <div><b>{t[0]}</b>{t[1]}</div>)}</div>
   </section>
+
+  {story && (
+  <section class:list={['band', 'story', { alt: alt('nghe-truyen') }]} id={`${f}-nghe-truyen`} data-spoil data-story={f}>
+    <div class="read">
+      <h2>Nghe kể chuyện, khoảng {storyMin} phút</h2>
+      <p>Cả bộ phim được kể lại thành một câu chuyện liền mạch, không mốc thời gian hay phân tích, để nghe lúc rảnh hoặc trước khi ngủ. Giọng đọc là giọng máy; trang nhớ chỗ bạn đang nghe dở.</p>
+      {story.audio && (
+        <div class="player">
+          <audio controls preload="none" src={url(story.audio)} data-title={story.title}></audio>
+          <div class="sleep">Hẹn tắt:
+            {[0, 15, 30, 45].map(m => <button type="button" data-sleep={m} class:list={{ on: m === 0 }}>{m ? `${m} phút` : 'Không'}</button>)}
+            <span class="left" aria-live="polite"></span>
+          </div>
+          <p class="tip">Trên iPhone, khi khóa màn hình trình duyệt có thể không chạy hẹn tắt; hãy dùng ứng dụng Đồng hồ › Hẹn giờ › Khi hẹn giờ kết thúc: Dừng phát.</p>
+        </div>)}
+      <ol class="chaps">
+        {story.chapters.map((c, i) => (
+          <li><button type="button" class="chap" data-t={c.start ?? ''} disabled={c.start == null}><span>Chương {i + 1}</span> {c.title}{c.start != null && <small>{clock(c.start)}</small>}</button></li>))}
+      </ol>
+      <p class="dl">
+        {story.audio && <a href={url(story.audio)} download>Tải MP3</a>}
+        <a href={url(`truyen/${f}.txt`)} download>Tải văn bản .txt</a> <small>(để đọc bằng giọng khác, như VieNeu-TTS hay Siri)</small>
+      </p>
+      <details class="fulltext"><summary>Đọc toàn văn</summary>
+        <p><i>{story.intro}</i></p>
+        {story.chapters.map((c, i) => <><h3>Chương {i + 1}. {c.title}</h3>{c.paras.map(p => <p>{p}</p>)}</>)}
+      </details>
+    </div>
+  </section>)}
 
   <section class:list={['band', { alt: alt('nhan-vat') }]} id={`${f}-nhan-vat`}>
     <div class="read"><h2>Nhân vật và người đóng</h2><p set:html={d.castIntro} /></div>
