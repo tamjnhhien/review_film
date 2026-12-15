@@ -37,6 +37,17 @@ for f in films:
     if f.get("series") and f["series"] not in known:
         errors.append(f"{f['id']}: loạt phim {f['series']} chưa khai báo trong films.json")
 
+stdir = os.path.join(ROOT, "data/stories")
+ids = {f["id"] for f in films}
+for name in (os.listdir(stdir) if os.path.isdir(stdir) else []):
+    st = json.load(open(os.path.join(stdir, name), encoding="utf-8"))
+    if st.get("id") != name[:-5] or st["id"] not in ids:
+        errors.append(f"stories/{name}: id không khớp phim nào")
+    if st.get("audio") and not os.path.exists(os.path.join(ROOT, "public", st["audio"])):
+        errors.append(f"stories/{name}: không thấy {st['audio']}")
+    if not os.path.exists(os.path.join(ROOT, "public/truyen", name[:-5] + ".txt")):
+        errors.append(f"stories/{name}: thiếu public/truyen/{name[:-5]}.txt")
+
 if errors:
     print("\n".join(errors))
     sys.exit(1)

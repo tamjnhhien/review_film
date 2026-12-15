@@ -8,7 +8,9 @@ Thư viện tóm tắt và review phim bằng tiếng Việt, mỗi phim đọc 
 data/films.json             danh sách loạt phim và phim trên kệ (thứ tự, tên ngắn, năm, loạt)
 data/<id>.json              nội dung từng phim (p1…p3 là Harry Potter, dune-2021 là Dune) (hồi, nhân vật, cài cắm, từ vựng, số liệu SDH…)
 data/series/<id>.json       trang mạch xuyên suốt của một loạt phim
-public/audio/               giọng đọc MP3 cho từng hồi
+data/stories/<id>.json      bản kể chuyện liền mạch để nghe, xen bình luận ({"k":"binh"}) và chi tiết từ sách ({"k":"sach"})
+public/audio/               giọng đọc MP3 cho từng hồi; đặt <id>-truyen.mp3 vào đây để trang tự hiện trình phát kể chuyện
+public/truyen/              văn bản thuần của bản kể chuyện, để đọc bằng TTS khác
 src/content.config.ts       schema dữ liệu: build sẽ báo lỗi nếu file phim thiếu trường hoặc sai mốc
 src/pages/index.astro       trang chủ (kệ phim)
 src/pages/phim/[id].astro   trang một phim → /phim/p1/
@@ -18,7 +20,8 @@ src/scripts/app.ts          tương tác: chế độ chưa xem phim, nhớ ch�
 src/styles/global.css       giao diện
 tools/srt_stats.py          đếm số liệu từ tệp .srt
 tools/validate.py           kiểm tra nhanh dữ liệu và file audio
-tools/build_audio.py        tạo giọng đọc bằng Piper
+tools/build_audio.py        tạo giọng đọc từng hồi bằng Piper
+tools/build_story_audio.py  xuất bản kể chuyện ra .txt; thêm --model để tạo MP3 bằng Piper
 ```
 
 ## Chạy trên máy
@@ -34,7 +37,8 @@ npm run build      # xuất ra dist/
 1. Đếm số liệu: `python3 tools/srt_stats.py phim.srt --names Harry Ron … > stats.json`
 2. Tạo `data/<id>.json` theo khuôn của `data/dune-2021.json`, thêm phim vào `data/films.json`. Phim thuộc loạt mới thì khai báo loạt trong mảng `series` của file đó; trang loạt phim (`data/series/<loạt>.json`) là tùy chọn.
 3. (Tùy chọn) Tạo giọng đọc: `python3 tools/build_audio.py --model vi_VN-vais1000-medium.onnx --film <id>`
-4. Kiểm tra: `python3 tools/validate.py && npm run build`
+4. (Tùy chọn) Viết `data/stories/<id>.json`, chạy `python3 tools/build_story_audio.py` để xuất `public/truyen/<id>.txt`, đọc bằng TTS tùy chọn rồi đặt MP3 vào `public/audio/<id>-truyen.mp3`.
+5. Kiểm tra: `python3 tools/validate.py && npm run build`
 
 ## Đăng trang
 

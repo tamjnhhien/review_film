@@ -167,3 +167,30 @@ a.col{text-decoration:none}
 .lane a i{position:absolute;top:4px;left:4px;width:14px;height:14px;border-radius:50%;border:2px solid var(--bg);transform:none}
 .lane a:focus-visible,a.col:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .resume .go{font:600 14px Literata,serif;border-radius:8px;padding:9px 14px;min-height:40px;background:var(--red);color:#fff;text-decoration:none;display:inline-flex;align-items:center}
+/* Nghe kể chuyện */
+.story .player{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:16px 0}
+.story audio{width:100%;display:block}
+.story .sleep{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;font-size:14px;color:var(--mute)}
+.story .sleep button{font:600 13px Literata,serif;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:99px;padding:6px 12px;min-height:36px;cursor:pointer}
+.story .sleep button.on{background:var(--red);border-color:var(--red);color:#fff}
+.story .sleep .left{margin-left:4px}
+.story .chaps{list-style:none;padding:0;margin:10px 0;display:grid;gap:6px}
+.story .chap{width:100%;text-align:left;display:flex;gap:10px;align-items:baseline;font:15px Literata,serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;cursor:pointer}
+.story .chap span{font-weight:600;color:var(--red);white-space:nowrap}
+.story .chap small{margin-left:auto;color:var(--mute);font-variant-numeric:tabular-nums}
+.story .chap.now{border-color:var(--red);box-shadow:0 0 0 1px var(--red) inset}
+.story .chap:disabled{cursor:default;opacity:.8}
+.story .chap:focus-visible,.story .sleep button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.story .dl{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;font-size:15px}
+.story .fulltext{margin-top:12px}.story .fulltext summary{cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center}
+.story .fulltext h3{margin:22px 0 6px;font-size:18px}
+.story .tip{font-size:13px;color:var(--mute);margin:8px 0 0}
+.story .dl a{color:var(--red);font-weight:600}
+.story .tag{display:inline-block;font:600 12px Literata,serif;border-radius:6px;padding:1px 7px;vertical-align:1px}
+.story .tag.sach,.story .ins.sach b{background:#e7eef6;color:#2f5f8f}
+.story .tag.binh,.story .ins.binh b{background:#f6ece3;color:#8a4b1f}
+.story .ins{display:block;margin:14px 0;padding:12px 14px;border-left:3px solid var(--line);background:var(--card);border-radius:0 10px 10px 0;font-size:.96em;line-height:1.7}
+.story .ins.sach{border-left-color:#2f5f8f}.story .ins.binh{border-left-color:#c07a3e}
+.story .ins b{display:inline-block;font-size:12px;border-radius:6px;padding:1px 7px;margin-right:8px;vertical-align:1px}
+.story .noaudio{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+.story .fulltext h3{scroll-margin-top:96px}

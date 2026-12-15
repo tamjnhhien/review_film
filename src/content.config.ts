@@ -96,4 +96,22 @@ const series = defineCollection({
   }),
 });
 
-export const collections = { films, series };
+// Bản kể chuyện liền mạch để nghe (data/stories/<id>.json), id trùng với id phim
+const stories = defineCollection({
+  loader: glob({ pattern: '*.json', base: './data/stories' }),
+  schema: z.object({
+    id: z.string(),
+    title: z.string(),
+    intro: z.string(),
+    audio: z.string().optional(),
+    duration: z.number().optional(),
+    // đoạn kể là chuỗi; đoạn chèn thêm là { k: 'sach' (chi tiết từ sách) | 'binh' (bình luận), t: nội dung }
+    chapters: z.array(z.object({
+      title: z.string(),
+      start: z.number().optional(),
+      paras: z.array(z.union([z.string(), z.object({ k: z.enum(['sach', 'binh']), t: z.string() })])).min(1),
+    })).min(1),
+  }),
+});
+
+export const collections = { films, series, stories };
